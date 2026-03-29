@@ -1,0 +1,2408 @@
+{
+  "summary": {
+    "dataset": "110games",
+    "predictor_model": "deepseek:DeepSeek-V3.2",
+    "judge_model": "azure:gpt-5.3-chat",
+    "total_samples": 104,
+    "absolute_correct": 8,
+    "absolute_incorrect": 49,
+    "absolute_hallucination": 47,
+    "absolute_accuracy": 0.07692307692307693,
+    "probabilistic_mean": 0.13076923076923078,
+    "probabilistic_median": 0.0
+  },
+  "results": [
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "10",
+        "input_position": "1. c4 c6 2. Nf3 d5 3. e3 Nf6 4. Nc3 e6 5. Qc2 Nbd7 6. b3 Bd6 7. Be2 O-O 8. Bb2 a6 9. d4 e5 10. O-O-O e4 11. Nd2 Re8 12. g4 Nf8 13. Rdg1 Be6 14. h4 b5 15. c5 Bc7 16. g5 N6d7 17. f3 exf3 18. Nxf3 f5 19. Kb1 b4 20. Nd1 Ng6 21. h5 Ne7 22. Bd3 a5 23. Nf2 Nf8 24. Nh3 Qb8 25. Ne5 a4 26. Nf4 axb3 27. axb3 Bxe5 28. dxe5 Bc8 29. e6 Nxe6 30. Nxe6 Bxe6 31. Bxg7 d4 32. Bxd4 Ra3 33. Bc4 Nd5 34. h6 Nc3+ 35. Bxc3 Bxc4 36. Bb2 Bxb3 37. Qxf5 Qa7",
+        "expected_answer": "Qxh7+",
+        "metadata": {
+          "players": {
+            "white": "Bischoff",
+            "black": "Nogueiras"
+          },
+          "event": null,
+          "year": 1998,
+          "move_number": 38,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qe4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Qxh7+, initiating the winning attack. The model predicted Qe4, which is a legal move but does not match the key tactical idea or the expected solution. It does not appear to deliver the decisive attack present in the puzzle, so it is scored as incorrect.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "9",
+        "input_position": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. c3 d5 5. exd5 Qxd5 6. cxd4 Bg4 7. Be2 O-O-O 8. Nc3 Qd7 9. d5 Bxf3 10. Bxf3 Ne5 11. Be2 Nf6 12. O-O Nxd5 13. Nxd5 Qxd5 14. Qa4 Bc5 15. Qc2 Nc6 16. Bc4 Nd4 17. Qc3 Qd6 18. Be3 f5 19. Rfd1 f4 20. Bxd4 Bxd4 21. Qf3 Rhe8 22. Rac1 Qb6 23. b3 h6 24. h3 g5 25. a4 a5 26. Rd3 Rd6 27. Rdd1 Kb8 28. Re1 Rxe1+ 29. Rxe1 Ka7 30. Re8 Qb4 31. Kh2 Qd2 32. Re2 Qb4 33. Qe4 Qc5 34. Qf3 Qb6 35. Rc2 Qb4 36. Bb5 Bb6 37. Bc4 Qe1 38. Qe2 Qa1 39. Rd2 Qf6 40. Rxd6 Qxd6 41. Kg1 c6 42. Qd3 Qc5 43. Qf3 Qe5 44. Be2 Qd6 45. Kf1 Qc5 46. g4 fxg3ep 47. Qxg3 Qc1+ 48. Kg2 Qd2 49. Qf3 Qd4 50. Bc4 Bc5 51. Qf5 Kb6 52. Qf3 Qe5 53. Qg3 Qd4 54. Qf3 Qe5 55. Qg3 Qe4+ 56. Qf3 Qd4 57. Qf5 Bd6 58. Qd3 Qxd3 59. Bxd3 Kc5 60. Bg6 Kb4 61. Bf7 b5 62. axb5 cxb5 63. Kf3 a4 64. bxa4 bxa4 65. h4 Kc3 66. Kg4 Bf4 67. h5 a3 68. Kf5 Kb2 69. Kg6",
+        "expected_answer": "Be3",
+        "metadata": {
+          "players": {
+            "white": "Hindle",
+            "black": "Möhring"
+          },
+          "event": null,
+          "year": 1964,
+          "move_number": 69,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "a2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Be3, but the model predicted a2. While a2 could correspond to the legal pawn move a3–a2 in the position, it does not match the required move or the tactical idea of the solution. Therefore the first move is incorrect and not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "8",
+        "input_position": "1. e4 c5 2. Nf3 Nf6 3. Nc3 d6 4. d4 cxd4 5. Nxd4 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 Qc7 9. O-O-O Nbd7 10. g4 b5 11. Bxf6 gxf6 12. f5 Ne5 13. Qh3 O-O 14. g5 b4 15. gxf6 Bxf6 16. Rg1+ Kh8 17. Qh6 Qe7",
+        "expected_answer": "Nc6",
+        "metadata": {
+          "players": {
+            "white": "Kholmov",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "year": 1964,
+          "move_number": 18,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxe5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "Nxe5 is illegal in the given position. White’s knights are on d4 and c3; neither can capture a piece on e5. Therefore the move cannot be played. The expected move Nc6 (from d4 to c6) is a legal tactical move, but the model’s prediction is a hallucinated illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "7",
+        "input_position": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 6. g4 h6 7. h4 Be7 8. g5 hxg5 9. Bxg5 Nc6 10. Qd2 a6 11. O-O-O Bd7 12. f4 Nxd4 13. Qxd4 Bc6 14. Rg1 Qa5 15. Bh3 Qc5 16. Qd3 b5 17. f5 b4 18. Be3 Qa5 19. Qc4 Bb7 20. fxe6 bxc3 21. Rxg7 d5 22. Qb3 cxb2+ 23. Kb1 Qb5 24. exf7+ Kf8 25. Rdg1 Qxb3",
+        "expected_answer": "Bh6",
+        "metadata": {
+          "players": {
+            "white": "Vladimirov",
+            "black": "Epishin"
+          },
+          "event": "USSR",
+          "year": 1987,
+          "move_number": 26,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "axb3",
+      "absolute_score": 1,
+      "probabilistic_score": 0.6,
+      "judge_reasoning": "The expected move is Bh6, initiating the tactical idea of a mating attack. The model instead predicts axb3, which is legal and immediately captures the black queen on b3. Winning the queen outright is a decisive material gain and constitutes a strong alternative solution, even though it does not follow the intended attacking continuation. Therefore the first move differs from the ground truth but is still a clearly winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "6",
+        "input_position": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Bc5 6. Nxe5 Nxe5 7. d4 Nxe4 8. Re1 Be7 9. Rxe4 Ng6 10. c4 O-O 11. Nc3 d6 12. Nd5 Bh4 13. Qh5 c6",
+        "expected_answer": "Rxh4",
+        "metadata": {
+          "players": {
+            "white": "Anand",
+            "black": "Ivanchuk"
+          },
+          "event": null,
+          "year": 1996,
+          "move_number": 14,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxf7",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "Nxf7 is illegal in the given position. White's knights are on d5 and f3, and neither can move to f7. The expected tactical move Rxh4 captures the bishop on h4. The model's move is therefore a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "5",
+        "input_position": "1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. Nf3 e6 5. Bg5 dxc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Nxg5 hxg5 10. Bxg5 Nbd7 11. exf6 Bb7 12. g3 c5 13. d5 Qb6 14. Bg2 O-O-O 15. O-O b4 16. Na4 Qb5 17. a3 exd5 18. axb4 cxb4 19. Be3 Nc5 20. Qg4+ Rd7",
+        "expected_answer": "Qg7",
+        "metadata": {
+          "players": {
+            "white": "Ivanchuk",
+            "black": "Shirov"
+          },
+          "event": null,
+          "year": 1996,
+          "move_number": 21,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Rxb4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Rxb4 is illegal in the given position. White's rooks are on a1 and f1, and neither can reach b4 due to blocking pieces and movement constraints (a1 is blocked by the knight on a4 vertically and cannot access the b-file; f1 cannot reach b4 along any line). The correct tactical move is Qg7. Hence the prediction is a hallucinated/illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "4",
+        "input_position": "1. c4 f5 2. Nf3 Nf6 3. g3 g6 4. Bg2 Bg7 5. O-O O-O 6. d4 d6 7. Nc3 c6 8. Qc2 Kh8 9. b3 Na6 10. Bb2 Nc7 11. Rad1 Bd7 12. e3 Qe8 13. Rfe1 Rd8 14. Rd2 Nh5 15. d5 Qf7 16. dxc6 bxc6 17. Ne2 c5 18. Nf4 Nf6 19. Ng5 Qg8 20. Bc3 Rde8 21. Ba5 Ne6 22. Ngxe6 Bxe6 23. Nxe6 Qxe6 24. Qd3 Ne4 25. Qd5 Qxd5 26. Rxd5 Bc3 27. Bxc3+ Nxc3 28. Rd2 Ne4 29. Rb2 a5 30. f3 Nf6 31. Kf2 Rb8 32. Ke2 Rb6 33. Kd3 e5 34. f4 e4+ 35. Kc3 Kg7 36. Bf1 h5 37. h4 Rfb8 38. Be2 a4 39. Reb1 a3 40. Rd2 Kf7 41. Rbd1 Ke7 42. Rd5 Ne8 43. R1d2 Nc7 44. Bd1 Na6 45. Bc2 Nb4 46. Bb1 Ra6 47. Rd1 Nxd5+ 48. Rxd5",
+        "expected_answer": "Rxb3+",
+        "metadata": {
+          "players": {
+            "white": "Brzozka",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "year": 1963,
+          "move_number": 48,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Ra6xd5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct move is 48...Rxb3+. The model predicted Ra6xd5, which is illegal: a rook on a6 cannot capture a piece on d5 (that square is not on the same rank or file). No rook in the position can legally capture on d5 in that notation, so the move is a clear hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "3",
+        "input_position": "1. e4 e6 2. d4 d5 3. Nc3 c5 4. Nf3 Nc6 5. exd5 exd5 6. Be2 Nf6 7. O-O Be7 8. Bg5 O-O 9. dxc5 Be6 10. Nd4 Bxc5 11. Nxe6 fxe6 12. Bg4 Qd6 13. Bh3 Rae8 14. Qd2 Bb4 15. Bxf6 Rxf6 16. Rad1 Qc5 17. Qe2 Bxc3 18. bxc3 Qxc3 19. Rxd5 Nd4 20. Qh5 Ref8 21. Re5 Rh6 22. Qg5 Rxh3 23. Rc5",
+        "expected_answer": "Qg3",
+        "metadata": {
+          "players": {
+            "white": "Levitzky",
+            "black": "Marshall"
+          },
+          "event": null,
+          "year": 1912,
+          "move_number": 23,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Nxf3+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's move Nxf3+ is illegal in the given position because there is no white piece on f3 to capture. The knight on d4 could move to f3, but it cannot capture anything there. The expected move Qg3 is different and legal, while the model's move is a hallucinated capture.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "2",
+        "input_position": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bb5+ c6 8. Ba4 O-O 9. Ne2 Nd7 10. O-O e5 11. f3 Qe7 12. Be3 Rd8 13. Qc2 Nb6 14. Bb3 Be6 15. Rad1 Nc4 16. Bc1 b5 17. f4 exd4 18. Nxd4 Bg4 19. Rde1 Qc5 20. Kh1 a5 21. h3 Bd7 22. a4 bxa4 23. Ba2 Be8 24. e5 Nb6 25. f5 Nd5 26. Bd2 Nb4 27. Qxa4 Nxa2 28. Qxa2 Bxe5 29. fxg6 hxg6 30. Bg5 Rd5 31. Re3 Qd6 32. Qe2 Bd7 33. c4 Bxd4 34. cxd5 Bxe3 35. Qxe3 Re8 36. Qc3 Qxd5 37. Bh6 Re5 38. Rf3 Qc5 39. Qa1 Bf5 40. Re3 f6 41. Rxe5 Qxe5 42. Qa2+ Qd5 43. Qxd5+ cxd5 44. Bd2 a4 45. Bc3 Kf7 46. h4 Ke6 47. Kg1",
+        "expected_answer": "Bh3",
+        "metadata": {
+          "players": {
+            "white": "Topalov",
+            "black": "Shirov"
+          },
+          "event": null,
+          "year": 1998,
+          "move_number": 47,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Kd6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected move is 47...Bh3, a precise bishop move (from f5 to h3) creating the tactical idea against White's king and g2 pawn. The model predicted 47...Kd6, which is a legal move but does not match the required tactic and does not reflect the key idea of the position. Therefore the first move is incorrect and not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "1",
+        "input_position": "1. c4 Nf6 2. Nc3 g6 3. e4 d6 4. d4 Bg7 5. Be2 O-O 6. Bg5 c5 7. d5 Qa5 8. Bd2 a6 9. a4 e5 10. g4 Ne8 11. h4 f5 12. h5 f4 13. g5 Qd8 14. Bg4 Nc7 15. Bxc8 Qxc8 16. Nf3",
+        "expected_answer": "Nc6",
+        "metadata": {
+          "players": {
+            "white": "Averbakh",
+            "black": "Spassky"
+          },
+          "event": null,
+          "year": 1956,
+          "move_number": 16,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "b5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected move is 16...Nc6, but the model predicts 16...b5. The move b5 is legal (pawn from b7 to b5) but does not match the key move or the intended tactical idea of the puzzle. It appears unrelated to the main solution, so it is scored as incorrect though not illegal.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "30",
+        "input_position": "1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 Bf5 5. fxe4 Nxe4 6. Qf3 Nd6 7. Bf4 e6 8. O-O-O Nd7 9. g4 Bg6 10. Qe3 Be7 11. Nf3 h6 12. Ne5 Bh7 13. h4 c6 14. d5 exd5 15. Nxc6 bxc6 16. Bxd6 Nf6 17. Bc5 Ne4 18. Nxe4 Bxe4 19. Bd3 Bxh1 20. Re1 Be4 21. Bxe4 Kf8",
+        "expected_answer": "Bh7",
+        "metadata": {
+          "players": {
+            "white": "Hommeles",
+            "black": "Skoblikov"
+          },
+          "event": null,
+          "year": 1992,
+          "move_number": 22,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qd8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bh7 (Bxh7 from e4 capturing the bishop on h7). The model predicted Qd8#, which is illegal in the given position because the white queen on e3 cannot move to d8. Since the move is not legally reachable, it is a hallucinated move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "29",
+        "input_position": "1. Nf3 d5 2. g3 g6 3. Bg2 Bg7 4. O-O e5 5. d3 Ne7 6. Nbd2 O-O 7. e4 dxe4 8. dxe4 b6 9. b3 a5 10. Bb2 Nbc6 11. Qe2 a4 12. Nc4 Ba6 13. h4 Qc8 14. Rad1 Bb5 15. h5 Qa6 16. hxg6 hxg6 17. Ng5 Na5 18. Qg4 Nxc4 19. bxc4 Bxc4 20. Qh4 Rfe8 21. f4 Qb5 22. Bxe5 f6 23. Qh7+ Kf8 24. Bh3 Rad8",
+        "expected_answer": "Rd5",
+        "metadata": {
+          "players": {
+            "white": "Polugayevsky",
+            "black": "Maslov"
+          },
+          "event": null,
+          "year": 1963,
+          "move_number": 25,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Bxe7+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rd5. The model predicted Bxe7+, but no white bishop can legally capture a piece on e7 in this position. The bishop on h3 cannot reach e7, and the bishop on e5 also cannot move to e7. Therefore the move is illegal, qualifying as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "28",
+        "input_position": "1. d4 d5 2. c4 e6 3. Nf3 c5 4. cxd5 exd5 5. g3 Nf6 6. Bg2 Be7 7. O-O O-O 8. Nc3 Nc6 9. Bg5 cxd4 10. Nxd4 h6 11. Be3 Re8 12. Qb3 Na5 13. Qc2 Bg4 14. Nf5 Rc8 15. Bd4 Bc5 16. Bxc5 Rxc5 17. Ne3 Be6 18. Rad1 Qc8 19. Qa4 Rd8 20. Rd3 a6 21. Rfd1 Nc4 22. Nxc4 Rxc4 23. Qa5 Rc5 24. Qb6 Rd7 25. Rd4 Qc7 26. Qxc7 Rdxc7 27. h3 h5 28. a3 g6 29. e3 Kg7 30. Kh2 Rc4 31. Bf3 b5 32. Kg2 R7c5 33. Rxc4 Rxc4 34. Rd4 Kf8 35. Be2 Rxd4 36. exd4 Ke7 37. Na2 Bc8 38. Nb4 Kd6 39. f3 Ng8 40. h4 Nh6 41. Kf2 Nf5 42. Nc2 f6 43. Bd3 g5 44. Bxf5 Bxf5 45. Ne3 Bb1 46. b4 gxh4",
+        "expected_answer": "Ng2",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Kasparov"
+          },
+          "event": null,
+          "year": 1984,
+          "move_number": 47,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "gxh4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Ng2, but the model predicted gxh4. While gxh4 is a legal move (the pawn from g3 can capture the pawn that just moved to h4), it does not match the intended tactical solution. The key move Ng2 likely serves a specific positional or tactical purpose that the model missed. The prediction shows minimal tactical awareness and does not follow the puzzle's main idea.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "27",
+        "input_position": "1. c4 Nf6 2. Nc3 e6 3. Nf3 c5 4. g3 b6 5. Bg2 Bb7 6. O-O Be7 7. d4 Ne4 8. Nxe4 Bxe4 9. Bf4 O-O 10. dxc5 bxc5 11. Qd2 Qb6 12. Rfd1 Rd8 13. Qe3 Qb7 14. Bd6 Bxd6 15. Rxd6 Qxb2 16. Rad1 Qb7",
+        "expected_answer": "Rxe6",
+        "metadata": {
+          "players": {
+            "white": "H. Olafsson",
+            "black": "Levitt"
+          },
+          "event": null,
+          "year": 1990,
+          "move_number": 17,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qe5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Qe5 is illegal because the queen on e3 cannot pass through the occupied square e4 (black bishop on e4) to reach e5. The correct tactical move is Rxe6. Since the model's move is illegal in the position, it is a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "26",
+        "input_position": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 Nf6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 b4 9. Ne4 Bb7 10. Nxf6+ Nxf6 11. Qa4 Be7 12. Bd2 a5 13. e4 O-O 14. e5 Nd7 15. Qc2 h6 16. h4 c5 17. Rh3 Bxf3",
+        "expected_answer": "Bxh6",
+        "metadata": {
+          "players": {
+            "white": "Portisch",
+            "black": "Johannessen"
+          },
+          "event": null,
+          "year": 1966,
+          "move_number": 18,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "gxf3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected tactical move is 18. Bxh6, initiating a kingside attack. The model instead predicts 18. gxf3, which simply recaptures the bishop on f3. While legal, it misses the key attacking idea and does not represent an equivalent winning tactic.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "25",
+        "input_position": "1. d4 Nf6 2. Nf3 d5 3. c4 c6 4. Nc3 Bf5 5. Qb3 Qb6 6. Qxb6 axb6 7. cxd5 Nxd5 8. Nxd5 cxd5 9. e3 Nc6 10. Bd2",
+        "expected_answer": "Bd7",
+        "metadata": {
+          "players": {
+            "white": "Janowsky",
+            "black": "Capablanca"
+          },
+          "event": null,
+          "year": 1916,
+          "move_number": 10,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Bg4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.3,
+      "judge_reasoning": "The expected move is Bd7 (from f5 to d7). The model predicted Bg4, which is a legal move (bishop f5 to g4) and develops with a pin on the knight, but it does not match the expected move and is not an equivalent alternative for the intended idea. Therefore the first move is incorrect, though it shows some reasonable positional awareness.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "24",
+        "input_position": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Ne2 b5 6. cxb5 a6 7. Ng3 Bb7 8. Bd2 Bxc3 9. Bxc3 axb5 10. Bxb5 Bxg2 11. Rg1 Bc6 12. Nh5 Nxh5 13. Qxh5 Bxb5 14. Qh6 g6 15. d5 e5 16. Bxe5 f6 17. Rxg6+ hxg6 18. Qxg6+ Kh8 19. Kd2",
+        "expected_answer": "Bd3",
+        "metadata": {
+          "players": {
+            "white": "Gutman",
+            "black": "Vitolinsh"
+          },
+          "event": null,
+          "year": 1979,
+          "move_number": 19,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qf8",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's move Qf8 is illegal because the f8 square is occupied by Black's own rook. The correct move Bd3 comes from the bishop on b5 to d3, creating a strong tactical threat (attacking the queen on g6 and activating the attack). Since the prediction is an illegal move, it counts as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "23",
+        "input_position": "1. b3 e5 2. Bb2 Nc6 3. c4 Nf6 4. Nf3 e4 5. Nd4 Bc5 6. Nxc6 dxc6 7. e3 Bf5 8. Qc2 Qe7 9. Be2 O-O-O 10. f4 Ng4 11. g3 h5 12. h3 h4 13. hxg4 hxg3 14. Rg1",
+        "expected_answer": "Rh1",
+        "metadata": {
+          "players": {
+            "white": "Larsen",
+            "black": "Spassky"
+          },
+          "event": null,
+          "year": 1970,
+          "move_number": 14,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Rh1",
+      "absolute_score": 1,
+      "probabilistic_score": 1.0,
+      "judge_reasoning": "The model's predicted first move is Rh1, which exactly matches the expected answer. This satisfies the key tactical move requirement.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "22",
+        "input_position": "1. d4 Nf6 2. c4 g6 3. g3 Bg7 4. Bg2 c5 5. d5 O-O 6. e4 d6 7. Ne2 Nfd7 8. O-O b5 9. cxb5 a6 10. bxa6 Nxa6 11. Nbc3 Rb8 12. b3 Nb4 13. Bb2 Ne5 14. Na4 Nbd3 15. Bc3 Ba6 16. f4 Ng4 17. Bxg7 Kxg7 18. Rf3 c4 19. bxc4 Rb4 20. Rxd3 Bxc4 21. Ra3 Qa5 22. Bf3 Bb3 23. Rxb3 Qa7+",
+        "expected_answer": "Nb6",
+        "metadata": {
+          "players": {
+            "white": "Oren",
+            "black": "Dyner"
+          },
+          "event": null,
+          "year": 1952,
+          "move_number": 24,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Kd2",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct move is Nb6. The model predicted Kd2, which is illegal in the given position because the white king is on g1 after castling and cannot move to d2 in a single move. Therefore the prediction is a hallucinated illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "21",
+        "input_position": "1. d4 Nf6 2. c4 c5 3. d5 e5 4. Nc3 d6 5. e4 Be7 6. g3 O-O 7. Bg2 Nbd7 8. Qe2 a6 9. a4 b6",
+        "expected_answer": "Kd1",
+        "metadata": {
+          "players": {
+            "white": "Kortchnoi",
+            "black": "Plachetka"
+          },
+          "event": null,
+          "year": 1969,
+          "move_number": 10,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nf3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Kd1, while the model predicted Nf3. Although Nf3 is a legal developing move in the position, it does not match the required solution or the key idea indicated by the ground truth. Therefore the main tactical move is missed.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "100",
+        "input_position": "1. d4 Nf6 2. c4 c5 3. d5 g6 4. Nc3 Bg7 5. e4 d6 6. Nf3 O-O 7. h3 e6 8. Bd3 exd5 9. exd5 Re8+ 10. Be3 Bh6 11. O-O Bxe3 12. fxe3 Kg7 13. Qd2 Ng8 14. Ne4 Qe7 15. Qc3+ f6 16. Rf2 Bf5 17. Neg5 Bc8 18. Raf1 h6 19. Bxg6 Kxg6 20. Qd3+ Kg7",
+        "expected_answer": "Ne5",
+        "metadata": {
+          "players": {
+            "white": "Timman",
+            "black": "Van Wijgerden"
+          },
+          "event": null,
+          "year": 1979,
+          "move_number": 21,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxh6+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Nxh6+ is illegal in the given position. White's knights are on g5 and c3. From g5 a knight can move to e6, f7, h7, e4, f3, or h3; from c3 it can move to d5, e4, b5, or a4. Neither knight can capture a piece on h6, so Nxh6+ cannot be played. The correct tactical move is Ne5.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "99",
+        "input_position": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 Ng4 9. Qxg4 Nxd4 10. Qh4 Qa5 11. O-O Bf6",
+        "expected_answer": "Qxf6",
+        "metadata": {
+          "players": {
+            "white": "Nezhmetdinov",
+            "black": "Chernikov"
+          },
+          "event": null,
+          "year": 1962,
+          "move_number": 12,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "c3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected tactical move is Qxf6, immediately capturing the bishop on f6 and exploiting the tactical opportunity. The model predicted c3, which is legal and loosely related to challenging the knight on d4, but it completely misses the key tactic. It is not an equivalent or winning alternative, so the first move does not match the solution.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "98",
+        "input_position": "1. e4 e5 2. c3 Nc6 3. d4 Nf6 4. Bg5 h6 5. Bh4 g5 6. Bg3 exd4 7. e5 dxc3 8. exf6 cxb2 9. Qe2+",
+        "expected_answer": "Qe7",
+        "metadata": {
+          "players": {
+            "white": "Rusakov",
+            "black": "Verlinsky"
+          },
+          "event": null,
+          "year": 1947,
+          "move_number": 9,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qe7",
+      "absolute_score": 1,
+      "probabilistic_score": 1.0,
+      "judge_reasoning": "The model's first move prediction Qe7 exactly matches the expected answer. The move is legal and correctly addresses the check from Qe2+, aligning with the intended tactical solution.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "97",
+        "input_position": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Bd7 13. Nf1 cxd4 14. cxd4 Rac8 15. Ne3 Nc6 16. d5 Nb4 17. Bb1 a5 18. a3 Na6 19. b4 g6 20. Bd2 axb4 21. axb4 Qb7 22. Bd3 Nc7 23. Nc2 Nh5 24. Be3 Ra8 25. Qd2 Rxa1 26. Nxa1 f5 27. Bh6 Ng7 28. Nb3 f4 29. Na5 Qb6 30. Rc1 Ra8 31. Qc2 Nce8 32. Qb3 Bf6 33. Nc6 Nh5 34. Qb2 Bg7 35. Bxg7 Kxg7",
+        "expected_answer": "Rc5",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "Hjartarson"
+          },
+          "event": null,
+          "year": 1986,
+          "move_number": 36,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qxf4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's move Qxf4 is illegal in the given position. The white queen on b2 cannot capture a piece on f4 because that square is not reachable along any legal queen line from b2. The correct move is Rc5. Since the predicted move is illegal, it qualifies as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "96",
+        "input_position": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. Nge2 c6 8. Qd2 Nbd7 9. Rd1 a6 10. dxe5 Nxe5 11. b3 b5 12. cxb5 axb5 13. Qxd6 Nfd7 14. f4 b4 15. Nb1 Ng4 16. Bd4 Bxd4 17. Qxd4 Rxa2 18. h3 c5 19. Qg1 Ngf6 20. e5 Ne4 21. h4 c4 22. Nc1",
+        "expected_answer": "c3",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Kasparov"
+          },
+          "event": null,
+          "year": 1993,
+          "move_number": 22,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qc8",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is 22...c3 (pawn from c4 to c3). The model predicted Qc8, which is illegal because Black's bishop is still on c8, so the queen on d8 cannot move to that square. Therefore the prediction is a hallucinated/illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "95",
+        "input_position": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O O-O 9. Bg5 Be6 10. f4 exf4 11. Bxf4 Nc6 12. Kh1 Rc8 13. Qe1 Nd7 14. Rd1 Nde5 15. Nd5 Bg5 16. Bg3 Kh8 17. c3 b5 18. h3 Rb8 19. Nb4 Nxb4 20. Bxe5 Nc2 21. Qg3 Ne3 22. Rxd6 Nxf1 23. Bxf1 Qe7 24. Nd4",
+        "expected_answer": "f6",
+        "metadata": {
+          "players": {
+            "white": "Zaichik",
+            "black": "Psakhis"
+          },
+          "event": null,
+          "year": 1980,
+          "move_number": 24,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Re8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected tactical move is 24...f6. The model predicted 24...Re8, which is legal but does not match the key move or the main tactical idea of the position. It appears to be a quiet move that does not address the tactical motif involving ...f6, so it is not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "94",
+        "input_position": "1. Nf3 d5 2. c4 e6 3. b3 Nf6 4. g3 Be7 5. Bg2 O-O 6. Bb2 c5 7. O-O a6 8. cxd5 Nxd5 9. d4 cxd4 10. Nxd4 b5 11. e4 Nb4 12. e5 Ra7 13. a3 Nd5 14. Nd2 Rc7 15. Ne4 b4 16. axb4 Nxb4 17. Qe2 Bb7 18. Rad1 Nd7 19. f4 Qa8 20. f5 Nc5 21. Nf6+ gxf6",
+        "expected_answer": "Nc6",
+        "metadata": {
+          "players": {
+            "white": "Vyzhmanavin",
+            "black": "Sorokin"
+          },
+          "event": null,
+          "year": 1985,
+          "move_number": 22,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "exf6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is Nc6, initiating the key tactical idea. The model instead predicts exf6, which is a legal recapture but does not match the intended tactic and misses the critical Nc6 resource. While it shows some awareness of the immediate capture, it does not follow the puzzle’s main winning idea.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "93",
+        "input_position": "1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 c5 5. a3 Bxc3+ 6. bxc3 Qc7 7. Nf3 Nc6 8. Be2 Bd7 9. O-O Nge7 10. a4 Na5 11. Re1 cxd4 12. cxd4 Nc4 13. Bd3 h6 14. Nd2 Nxd2 15. Bxd2 Nc6 16. Qg4 g6 17. Re3 O-O-O 18. Rg3 Kb8 19. Rf3 f5 20. exf6ep e5 21. Qg3 Nxd4 22. Re3 e4",
+        "expected_answer": "Rxe4",
+        "metadata": {
+          "players": {
+            "white": "Fischer",
+            "black": "Schweber"
+          },
+          "event": null,
+          "year": 1970,
+          "move_number": 23,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qxe4+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's move Qxe4+ is illegal in the given position. The white queen on g3 cannot capture a piece on e4 (it does not lie on a legal queen line from g3). The correct move Rxe4 captures the pawn on e4 with the rook from e3. Since the predicted move is illegal, it counts as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "92",
+        "input_position": "1. c4 e5 2. Nc3 d6 3. g3 f5 4. Bg2 Nf6 5. d4 Be7 6. e3 O-O 7. Nge2 Kh8 8. Qc2 Qe8 9. b3 Nc6 10. Ba3 exd4 11. exd4 f4 12. O-O-O Nh5 13. Be4 g6 14. Nd5 Qd8 15. Bb2 f3 16. Nef4 Bg5 17. Bxg6 hxg6 18. Qxg6 Ng7 19. h4 Bxf4+ 20. gxf4 Bf5 21. Qh6+ Bh7 22. Ne3 Rf6 23. Qg5 Rg6",
+        "expected_answer": "d5",
+        "metadata": {
+          "players": {
+            "white": "Stoltz",
+            "black": "H. Steiner"
+          },
+          "event": null,
+          "year": 1952,
+          "move_number": 24,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxe5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Nxe5 is illegal in the given position. White's knights are on f4 and e3, and neither can move to e5. Additionally, there is no white piece that can legally capture on e5. The expected move d5 is different and legal, so the model's prediction constitutes a hallucinated/illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "91",
+        "input_position": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nh3 Bh7 8. Bc4 Nf6 9. Nf4 Nbd7 10. O-O Qc7 11. Re1",
+        "expected_answer": "Bg8",
+        "metadata": {
+          "players": {
+            "white": "Porreca",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "year": 1954,
+          "move_number": 11,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "O-O-O",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Bg8, retreating the bishop from h7 to g8. The model predicted O-O-O, which is a legal move in the position (the path between king and rook is clear and the king is not castling through check). However, it does not match the expected move and does not represent the same tactical idea. Therefore it is incorrect but not a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "40",
+        "input_position": "1. Nf3 Nf6 2. c4 c5 3. Nc3 Nc6 4. e3 e6 5. d4 d5 6. a3 cxd4 7. exd4 Be7 8. Bd3 O-O 9. O-O dxc4 10. Bxc4 b6 11. Qd3 Bb7 12. Rd1 Rc8 13. Ba2 Qc7 14. Bg5 Rfd8 15. Qe2 Nd5 16. Nxd5 exd5 17. Qd3 Qd6 18. Bxe7 Nxe7 19. Re1 Ng6 20. g3 Re8 21. h4 Qf6 22. h5 Nf8 23. Rxe8 Rxe8 24. Ne5 Qg5 25. Qf3 f6 26. Nc4 Rd8 27. Re1 Bc8 28. Ne3 Be6 29. Rc1 Bf7 30. h6 Qxh6 31. Rc7 Qg5 32. Rxa7 Ng6 33. Nxd5 Bxd5",
+        "expected_answer": "Ra8",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "Brinck Claussen"
+          },
+          "event": null,
+          "year": 1966,
+          "move_number": 34,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qxd5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected key move is Ra8, but the model predicts Qxd5. While Qxd5 is a legal move (the queen from f3 can capture the bishop on d5), it does not match the intended tactical idea of the puzzle, which begins with Ra8. Therefore the first move is incorrect, though not illegal.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "39",
+        "input_position": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Bd6 5. Nc3 Ne7 6. d4 O-O 7. Bd3 Nd7 8. O-O h6 9. Ne4 Nxd5 10. c4 Ne3 11. Bxe3 fxe3 12. c5 Be7 13. Bc2 Re8 14. Qd3 e2",
+        "expected_answer": "Nd6",
+        "metadata": {
+          "players": {
+            "white": "Spassky",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "year": 1960,
+          "move_number": 15,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxe2",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Nxe2 is illegal in the given position. White's knights are on e4 and f3, and neither can capture the pawn on e2. The expected solution Nd6 (from the knight on e4) is a legal tactical move, but the model's move cannot be played at all.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "38",
+        "input_position": "1. c4 g6 2. Nc3 Bg7 3. d4 Nf6 4. e4 d6 5. f3 e5 6. d5 Na6 7. Be3 Nh5 8. Qd2 Qh4+ 9. Bf2 Qe7 10. O-O-O O-O 11. Be3 f5 12. Bd3 f4 13. Bf2 Bf6 14. Nge2 Bh4 15. Bg1 Bd7 16. Kb1 b6 17. Nc1 Nc5 18. Bc2 a5 19. Bxc5 bxc5 20. Ba4 Bxa4 21. Nxa4 Rfb8 22. Qc2 Kh8 23. Rd3 Rb4 24. Ra3 Qe8 25. Nd3 g5 26. h3 Nf6 27. Rc1 Kg7 28. b3 Nd7 29. Qd2 Rb7 30. Ndb2 Nb6 31. Ka1 h5 32. Nd1 Nxa4 33. Rxa4 Rb4 34. Nc3 Qc8 35. Nb5 Bg3 36. Qe2 Kf6 37. Rb1 Ke7 38. a3 Rxa4 39. bxa4 Kd8 40. Nc3 Rb8 41. Rb5 Rxb5 42. axb5 Qa8 43. Na4 Qa7 44. Ka2 Kc8 45. Qb2",
+        "expected_answer": "Qb6",
+        "metadata": {
+          "players": {
+            "white": "A. Petrosyan",
+            "black": "Hasaj"
+          },
+          "event": null,
+          "year": 1970,
+          "move_number": 45,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Kb8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected tactical move is 45...Qb6, targeting key weaknesses and activating the queen. The model predicted 45...Kb8, which is a legal move but does not pursue the tactical idea or achieve the same objective. It appears to be a quiet king move without solving the position’s tactical demands, indicating minimal tactical alignment.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "37",
+        "input_position": "1. d4 Nf6 2. c4 c5 3. d5 e5 4. Nc3 d6 5. e4 g6 6. f3 h5 7. h4 Bh6 8. Bxh6 Rxh6 9. g3 Rh8 10. Bh3 a6 11. Bxc8 Qxc8 12. Qd2 Kf8 13. Nh3 Kg7 14. Kf2 Nbd7 15. Kg2 Qd8 16. b3 Qa5 17. a4 Rab8 18. Qb2 Qd8 19. Rhf1 Nf8 20. Rf2 N8h7 21. Rh1 Qe7 22. Rff1 Rhf8 23. Nf2 Nd7 24. g4 Nhf6 25. Qd2 Rh8 26. Rh3 Qd8 27. g5 Ne8 28. Nd3 Qe7 29. f4 Nc7 30. Rhf3 Rhf8 31. f5 Kg8 32. Ne2 Rbe8 33. Ng3 Qd8 34. R3f2 Kg7 35. Qe2 Rh8 36. Qb2 a5 37. fxg6 fxg6 38. Rf7+ Kg8 39. Nf4 Rh7 40. Rxh7 Kxh7 41. Nfxh5 Rf8 42. Qe2 Rxf1 43. Qxf1 Qe7 44. Nf6+ Nxf6 45. gxf6 Qf7 46. h5 gxh5 47. Qf5+ Kh6 48. Nxh5 Ne8 49. Kf2 Qf8 50. Kg3 Qg8+ 51. Kh2 Qf7 52. Kh3 Qf8 53. Kg4 Qg8+ 54. Kf3 Qf8 55. Ke2 Qf7 56. Ke3 Qf8 57. Kd3 Qf7 58. Kc2 Qf8 59. Kc3 Qf7 60. Kd3 Qf8 61. Kc2 Qf7 62. Kb2 Qf8 63. Ka3 Qf7 64. Ka2 Qf8 65. Kb2 Qf7 66. Ka3 Qf8 67. Ka2 Qf7 68. Ka1 Qf8 69. Kb1 Qf7 70. Kc1 Qf8 71. Kd1 Qf7 72. Kd2 Qf8 73. Ke1 Qf7 74. Kf1 Qf8 75. Kg1 Qf7 76. Kh2 Qf8 77. f7 Ng7 78. Qf6+ Kxh5 79. Kg3 b6 80. Kh3 Ne8 81. Qf5+ Kh6 82. Qe6+ Kh7 83. fxe8Q Qf3+ 84. Kh4 Qf2+ 85. Kh5 Qh2+",
+        "expected_answer": "Qh3",
+        "metadata": {
+          "players": {
+            "white": "Möhring",
+            "black": "Kaikamdzozov"
+          },
+          "event": null,
+          "year": 1978,
+          "move_number": 86,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qf6+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Qh3, but the model predicted Qf6+. The move Qf6+ appears legal from the position, so it is not a hallucination, but it does not match the required tactical move or the main idea leading to the solution. Therefore the first move is incorrect.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "36",
+        "input_position": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. Bg5 cxd4 6. Qxd4 Nc6 7. Qh4 Be7 8. O-O-O Qa5 9. e3 Bd7 10. Kb1 h6 11. cxd5 exd5 12. Nd4 O-O 13. Bxf6 Bxf6 14. Qh5 Nxd4 15. exd4 Be6 16. f4 Rac8 17. f5 Rxc3 18. fxe6",
+        "expected_answer": "Ra3",
+        "metadata": {
+          "players": {
+            "white": "Pillsbury",
+            "black": "Em. Lasker"
+          },
+          "event": null,
+          "year": 1896,
+          "move_number": 18,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qe1+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Qe1+ is illegal because the diagonal from a5 to e1 (a5–b4–c3–d2–e1) is blocked by Black's rook on c3 (from 17...Rxc3). Therefore the queen cannot move to e1. The expected move Ra3 (from the rook on c3) is a key tactical move in the position. Since the model's move is illegal, it counts as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "35",
+        "input_position": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Nc6 13. d5 Nd8 14. a4 Rb8 15. axb5 axb5 16. b4 Nb7 17. Nf1 Bd7 18. Be3 Ra8 19. Qd2 Rfc8 20. Bd3 g6 21. Ng3 Bf8 22. Ra2 c4 23. Bb1 Qd8",
+        "expected_answer": "Ba7",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Unzicker"
+          },
+          "event": null,
+          "year": 1974,
+          "move_number": 24,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Rf2",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is Ba7 (bishop from e3 to a7). The model predicted Rf2, which is illegal in the given position: the rook on a2 cannot reach f2 because the queen on d2 blocks the path (a2–b2–c2–d2), and the rook on e1 cannot move to f2. Therefore the move is a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "34",
+        "input_position": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e6 7. O-O Be7 8. a4 Nc6 9. Be3 O-O 10. f4 Qc7 11. Kh1 Re8 12. Bf3 Rb8 13. Qd2 Nxd4 14. Bxd4 e5 15. Ba7 Ra8 16. Be3 exf4 17. Bxf4 Be6 18. Rfd1 Red8 19. a5 Rac8 20. h3 h6 21. Ra4",
+        "expected_answer": "Bxh3",
+        "metadata": {
+          "players": {
+            "white": "Short",
+            "black": "Tisdall"
+          },
+          "event": null,
+          "year": 1985,
+          "move_number": 21,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qxc3",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is Bxh3. The model predicted Qxc3, which is illegal in the position: the black queen on c7 cannot reach c3 because the path along the c-file is blocked by Black's own knight on c6. Therefore the move cannot be played and counts as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "33",
+        "input_position": "1. e4 e6 2. d4 d5 3. Nd2 a6 4. Ngf3 c5 5. exd5 exd5 6. Be2 c4 7. O-O Bd6 8. b3 b5 9. a4 Bb7 10. bxc4 bxc4",
+        "expected_answer": "Bxc4",
+        "metadata": {
+          "players": {
+            "white": "Geller",
+            "black": "Dreev"
+          },
+          "event": null,
+          "year": 1990,
+          "move_number": 11,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxc4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is Bxc4, capturing the pawn on c4 with the bishop. The model predicted Nxc4, which is legal but tactically unsound because Black can immediately reply dxc4, with the pawn from d5 capturing the knight on c4 and winning a piece. Therefore it does not match the correct tactic and is not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "32",
+        "input_position": "1. Nf3 d5 2. d4 Bf5 3. c4 e6 4. Nc3 c6 5. Qb3 Qb6 6. c5 Qc7 7. Bf4 Qc8 8. e3 Nf6 9. Qa4 Nbd7 10. b4 a6 11. h3 Be7 12. Qb3 O-O 13. Be2 Be4 14. O-O Bxf3 15. Bxf3 Bd8 16. a4 Bc7 17. Bg5 h6 18. Bxf6 Nxf6 19. b5 e5 20. b6 Bb8 21. a5 exd4 22. exd4 Bf4 23. Qc2 Qd7 24. g3 Qxh3 25. Bg2 Qh5 26. gxf4 Ng4 27. Rfd1 Rae8 28. Rd3 Qh2+ 29. Kf1 f5 30. Qd2 Rf6 31. f3",
+        "expected_answer": "Re4",
+        "metadata": {
+          "players": {
+            "white": "Kramnik",
+            "black": "Shirov"
+          },
+          "event": null,
+          "year": 1994,
+          "move_number": 31,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Ne5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Re4, but the model predicted Ne5. While Ne5 is a legal move (the knight from g4 can move to e5), it does not match the key tactical idea of the position, which involves the rook move Re4. Therefore the first move is incorrect and not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "31",
+        "input_position": "1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Bg5 Be7 5. e3 O-O 6. Rc1 h6 7. Bh4 c6 8. Nf3 Nbd7 9. Bd3 dxc4 10. Bxc4 Nd5 11. Bg3 Nxc3 12. bxc3 c5 13. O-O b6 14. d5 Nb8 15. Ne5 a6 16. dxe6 Bxe6 17. Bxe6 fxe6 18. Qg4 Qc8 19. Qe4 Ra7 20. Ng6 Rf6",
+        "expected_answer": "Qa8",
+        "metadata": {
+          "players": {
+            "white": "Panczyk",
+            "black": "Schurade"
+          },
+          "event": null,
+          "year": 1978,
+          "move_number": 21,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qg4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Qa8, which likely exploits tactical threats on the back rank or along the a8–e4 diagonal. The model predicted Qg4, which is legal but retreats the queen and does not pursue the key tactical idea. Since the first move does not match the correct solution and is not an equivalent winning alternative, the answer is incorrect.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "50",
+        "input_position": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Nxg5 hxg5 10. Bxg5 Nbd7 11. exf6 Bb7 12. g3 Qb6 13. Bg2 O-O-O 14. O-O Ne5 15. dxe5 Rxd1 16. Raxd1 Bc5 17. Ne4 Bd4 18. Nd6+ Kc7 19. Bf4 Rf8 20. Bh6 Rh8 21. Bg7 Rd8 22. Nxf7 Bxf2+ 23. Kh1 Rxd1 24. Rxd1 Qe3 25. Nd6 Qe2",
+        "expected_answer": "Ra1",
+        "metadata": {
+          "players": {
+            "white": "Hollis",
+            "black": "Baumbach"
+          },
+          "event": null,
+          "year": 1976,
+          "move_number": 26,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qxe2",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model suggests Qxe2, but White's queen was captured earlier on move 15...Rxd1, so White has no queen on the board. Therefore Qxe2 is an illegal move. The expected move Ra1 (rook from d1 to a1) is not matched.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "49",
+        "input_position": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. a3 Bxc3+ 6. bxc3 b6 7. Bd3 Bb7 8. f3 Nc6 9. Ne2 O-O 10. O-O Na5 11. e4 Ne8 12. Ng3 cxd4 13. cxd4 Rc8 14. f4 Nxc4 15. f5 f6 16. Rf4 b5 17. Rh4 Qb6 18. e5 Nxe5 19. fxe6 Nxd3 20. Qxd3 Qxe6 21. Qxh7+ Kf7 22. Bh6",
+        "expected_answer": "Rh8",
+        "metadata": {
+          "players": {
+            "white": "Geller",
+            "black": "Euwe"
+          },
+          "event": null,
+          "year": 1953,
+          "move_number": 22,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Rg8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected move is 22...Rh8, defending the h7 square and addressing the mating threats. The model predicted 22...Rg8, which is a legal move but does not match the correct defensive idea and fails to properly handle White's attack. Therefore the first move is incorrect and not an equivalent winning or drawing alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "48",
+        "input_position": "1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. bxa6 Bxa6 6. Nc3 d6 7. Nf3 g6 8. g3 Bg7 9. h4 O-O 10. h5 Nbd7 11. hxg6 hxg6 12. Bh3 Re8 13. Qc2 Rb8 14. Be3 Nxd5",
+        "expected_answer": "Qxg6",
+        "metadata": {
+          "players": {
+            "white": "Malinin",
+            "black": "Savinov"
+          },
+          "event": null,
+          "year": 1988,
+          "move_number": 15,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxd5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected key move is Qxg6, initiating the tactical idea on the kingside. The model predicted Nxd5, which is a legal move (the knight from c3 can capture the knight that just moved to d5) but it does not match the intended tactic and does not represent the main winning idea. It shows some basic recapture awareness but misses the puzzle's core concept.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "47",
+        "input_position": "1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Nxd7 5. O-O Ngf6 6. Re1 e6 7. a4 Be7 8. c3 O-O 9. Na3 Rc8 10. d3 a6 11. h3 Qc7 12. Bf4 Rfd8 13. Nh2 b6 14. Ng4 Qc6 15. Nxf6+ Nxf6 16. Re3 b5 17. axb5 axb5 18. Rg3 Kh8 19. Bg5 c4 20. Nc2 h6 21. Ra7 cxd3 22. Bxh6 gxh6 23. Rxe7 dxc2",
+        "expected_answer": "Qf3",
+        "metadata": {
+          "players": {
+            "white": "Robovic",
+            "black": "Van Wely"
+          },
+          "event": null,
+          "year": 1992,
+          "move_number": 24,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qf3",
+      "absolute_score": 1,
+      "probabilistic_score": 1.0,
+      "judge_reasoning": "The model's first move is Qf3, which exactly matches the expected ground-truth move. Therefore the key tactical idea is correctly identified.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "46",
+        "input_position": "1. c4 Nf6 2. d4 e6 3. Nc3 Bb4 4. a3 Bxc3+ 5. bxc3 Nc6 6. f3 b6 7. e4 Ba6 8. e5 Ng8 9. Nh3 Na5 10. Qa4 Ne7 11. Bd3 O-O 12. Bg5 h6 13. Bh4 d5 14. Bb1 g5 15. Qc2 Ng6",
+        "expected_answer": "Nf4",
+        "metadata": {
+          "players": {
+            "white": "Kotov",
+            "black": "Keres"
+          },
+          "event": null,
+          "year": 1950,
+          "move_number": 16,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Bg5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected tactical move is 16.Nf4. The model predicted Bg5 (likely Bxg5 from h4 capturing the pawn on g5), which is legal but does not match the key tactical idea. It neither matches the first move nor represents an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "45",
+        "input_position": "1. d4 e6 2. c4 f5 3. Nf3 Nf6 4. Nc3 Be7 5. g3 O-O 6. Bg2 d6 7. O-O Qe8 8. Re1 Qg6 9. e4 fxe4 10. Nxe4 Nxe4 11. Rxe4 Nc6 12. Qe2 Bf6 13. Bd2 e5 14. dxe5 dxe5 15. Bc3 Bf5 16. Nh4 Bxh4 17. Rxh4 Rae8 18. Qe3 h6 19. b4 Qf6 20. b5 Nd8 21. Bd5+ Kh8 22. f4 exf4 23. Qd2 Qb6+ 24. Bd4 Qg6 25. Qxf4 Kh7 26. Qxc7",
+        "expected_answer": "Bb1",
+        "metadata": {
+          "players": {
+            "white": "Aronson",
+            "black": "Tal"
+          },
+          "event": null,
+          "year": 1957,
+          "move_number": 26,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Ne4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct move is 26...Bb1 (bishop from f5 to b1). The model predicted Ne4, but Black has no knight that can legally move to e4 in this position (the only knight is on c6, which cannot reach e4). Therefore the prediction is illegal and counts as a hallucinated move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "43",
+        "input_position": "1. e4 e6 2. d4 d5 3. Nd2 Nc6 4. Ngf3 Nf6 5. e5 Nd7 6. Nb3 Be7 7. c3 a5 8. a4 b6 9. h4 Ba6 10. Bxa6 Rxa6 11. Bg5 h6 12. Bf4",
+        "expected_answer": "Qa8",
+        "metadata": {
+          "players": {
+            "white": "Zeitlin",
+            "black": "Monin"
+          },
+          "event": "USSR",
+          "year": 1978,
+          "move_number": 12,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Nc8",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is Qa8. The model predicted Nc8, which is illegal in the given position. Black's knights are on d7 and c6, and neither can move to c8. Therefore the move is a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "42",
+        "input_position": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Na5 6. d3 h6 7. Nf3 e4",
+        "expected_answer": "dxe4",
+        "metadata": {
+          "players": {
+            "white": "Bronstein",
+            "black": "Rojahn"
+          },
+          "event": null,
+          "year": 1956,
+          "move_number": 8,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "dxe4",
+      "absolute_score": 1,
+      "probabilistic_score": 1.0,
+      "judge_reasoning": "The model's first move 'dxe4' exactly matches the expected answer. The move is legal in the position (pawn from d3 captures the pawn on e4) and reflects the correct tactical idea.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "41",
+        "input_position": "1. d4 Nf6 2. c4 c5 3. d5 e5 4. Nc3 d6 5. e4 Be7 6. Nge2 O-O 7. Ng3 Ne8 8. h4 g6 9. h5 Bg5 10. hxg6 fxg6 11. Be2 Qf6 12. Bf3 Na6 13. Bxg5 Qxg5 14. Qd2 Qe7 15. Nf1 Nac7 16. Qh6 Rb8 17. Be2 a6 18. a4 b6 19. Ne3 Qg7 20. Qxg7+ Kxg7 21. O-O Nf6 22. g3 Bd7 23. Kg2 h5 24. Rfb1 a5 25. Rh1 Rh8 26. Rh2 Rbe8 27. Rah1 Rh7 28. Kf1 Re7 29. Ke1 Kg8 30. Kd2 Nce8 31. Kd3 Ng4 32. Bxg4 hxg4 33. Rh6 Rxh6 34. Rxh6 Rh7 35. Rxg6+ Kf7 36. Rg5 Kf6 37. Rxg4 Bxg4 38. Nxg4+ Ke7 39. Ne3 Rh1 40. Ke2 Nf6 41. Nf1 Rg1 42. Ne3 Kd7 43. Kf3 Rc1 44. Ned1 Ke7 45. Ke3 Kf7 46. Kd2 Ra1 47. Kc2 Kg6 48. b3 Kg5 49. f3 Nh5 50. g4 Nf4 51. Kb2 Rxd1 52. Nxd1 Nd3+ 53. Kc3 Ne1 54. Ne3 Nxf3 55. Nf5 Kxg4 56. Nxd6 Ng5 57. Kd3 Kf3 58. Kd2 Kf2 59. Kd1 Kf3 60. Kd2 Kf2 61. Kc2 Ke3 62. Nb7 Nxe4 63. d6 Nf6",
+        "expected_answer": "Nxc5",
+        "metadata": {
+          "players": {
+            "white": "Alburt",
+            "black": "Lerner"
+          },
+          "event": null,
+          "year": 1978,
+          "move_number": 64,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxc5",
+      "absolute_score": 1,
+      "probabilistic_score": 0.9,
+      "judge_reasoning": "The model's first move matches the expected solution (Nxc5). Since the key tactical first move is correct but no continuation is provided to verify the full idea, it receives a high but not perfect probabilistic score.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "89",
+        "input_position": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Ng5 hg5 10. Bg5 Nbd7 11. ef6 Bb7 12. g3 c5 13. d5 Nb6 14. de6 Qd1 15. Rd1 Bh1 16. e7 a6",
+        "expected_answer": "h4",
+        "metadata": {
+          "players": {
+            "white": "Polugayevsky",
+            "black": "Torre"
+          },
+          "event": null,
+          "year": 1981,
+          "move_number": 17,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Bg7",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move 'Bg7' is illegal for White in the given position. White's bishops are on g5 and f1, and neither can move to g7. Therefore the prediction is a hallucinated/illegal move and does not match the correct move h4.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "88",
+        "input_position": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e6 7. O-O Qc7 8. f4 Be7 9. Kh1 Nc6 10. Be3 O-O 11. Qe1 Na5 12. Rd1 b5 13. e5 dxe5 14. fxe5 Qxe5 15. Bf4 Qc5 16. Bf3 Bb7 17. b4 Qxb4 18. Bxb7 Rad8 19. Nc6 Nxc6 20. Bxc6 Rc8 21. Bd2 Rxc6 22. Nd5 Nxd5 23. Bxb4 Bxb4 24. Qe4 Bc3 25. Rd3 Rc4 26. Qf3 Bf6 27. Ra3 Rxc2 28. Rxa6 Rfc8 29. g3 Rc1 30. Rxc1 Rxc1+ 31. Kg2 Rc2+ 32. Kh3 g5 33. Ra3 Be7 34. Qd1 Rb2 35. Ra7 f5 36. Rxe7 Nxe7 37. g4 Nd5 38. gxf5",
+        "expected_answer": "Rg2",
+        "metadata": {
+          "players": {
+            "white": "Bellon",
+            "black": "Garcia"
+          },
+          "event": null,
+          "year": 1976,
+          "move_number": 38,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "exf5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is Rg2, but the model predicted exf5. The move exf5 is legal (pawn from e6 capturing the pawn on f5) but it does not match the key tactical move of the puzzle and likely misses the intended idea involving Rg2. It shows minimal tactical awareness by recapturing material but fails to identify the correct tactic.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "87",
+        "input_position": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 d6 5. Be3 Bb6 6. Nbd2 h6 7. Nf1 Nf6 8. h3 Ne7 9. Ng3 c6 10. Bb3 Bxe3 11. fxe3 Qb6 12. Qd2 a5 13. c3 a4 14. Bd1 Be6 15. O-O Qc7 16. Nh4 b5 17. Bc2 c5 18. Ngf5 Bxf5 19. Nxf5 Nxf5 20. Rxf5 Nd7 21. Raf1 f6 22. Bd1 a3 23. Bh5+ Ke7 24. b3 Rhf8 25. R5f3 Nb6 26. Rg3 Kd8 27. Bg4 Qe7 28. Be2 Kc7 29. d4 c4 30. Rb1 g5 31. bxc4 bxc4 32. Rb4 Qe6 33. d5 Qc8 34. Bxc4 Na4 35. Bb5 Nc5 36. Qe2 f5 37. exf5 e4 38. Bc6 Rb8 39. Qh5 Rf6 40. Rxg5 hxg5 41. Qh7+ Nd7 42. Bxd7 Qg8",
+        "expected_answer": "Rb7+",
+        "metadata": {
+          "players": {
+            "white": "Mason",
+            "black": "Winawer"
+          },
+          "event": null,
+          "year": 1882,
+          "move_number": 43,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qf7",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Qf7 is illegal in the position. The white queen is on h7 and cannot move to f7 because the pawn on g7 blocks the path. The correct move Rb7+ is a legal checking move and the tactical idea. Since the model proposed an illegal move, it counts as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "86",
+        "input_position": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. Nf3 g6 5. Bc4 Nb6 6. Bb3 Bg7 7. Qe2 Nc6 8. O-O O-O 9. h3 a5 10. a4 dxe5 11. dxe5 Nd4 12. Nxd4 Qxd4 13. Re1 e6 14. Nd2 Nd5 15. Nf3 Qc5 16. Qe4 Qb4 17. Bc4 Nb6 18. b3 Nxc4 19. bxc4 Re8 20. Rd1 Qc5 21. Qh4 b6 22. Be3 Qc6 23. Bh6 Bh8 24. Rd8 Bb7 25. Rad1 Bg7 26. R8d7 Rf8 27. Bxg7 Kxg7 28. R1d4 Rae8 29. Qf6+ Kg8 30. h4 h5",
+        "expected_answer": "Kh2",
+        "metadata": {
+          "players": {
+            "white": "Short",
+            "black": "Timman"
+          },
+          "event": null,
+          "year": 1991,
+          "move_number": 31,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Rg4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is Kh2, but the model predicted Rg4. Rg4 is a legal move (the rook from d4 can reach g4), so it is not a hallucination. However, it does not match the key move of the solution and there is no indication it achieves the same tactical objective as Kh2 in the puzzle. Thus it is considered an incorrect prediction with minor attacking intent but wrong execution.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "85",
+        "input_position": "1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. f4 Nf6 5. Nf3 O-O 6. Bd3 Bg4 7. h3 Bxf3 8. Qxf3 Nc6 9. Be3 e5 10. dxe5 dxe5 11. f5 gxf5 12. Qxf5 Nd4 13. Qf2 Ne8 14. O-O Nd6 15. Qg3 Kh8 16. Qg4 c6 17. Qh5 Qe8 18. Bxd4 exd4",
+        "expected_answer": "Rf6",
+        "metadata": {
+          "players": {
+            "white": "Fischer",
+            "black": "Benko"
+          },
+          "event": null,
+          "year": 1963,
+          "move_number": 19,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxd4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected key move is 19. Rf6, initiating the tactical idea of swinging the rook into the attack against the black king (with threats like Qxh7#). The model predicted 19. Nxd4, which is a legal move (the knight from f3 can capture the pawn on d4) but it misses the attacking tactic and does not match the intended solution. It shows minimal tactical awareness and abandons the key mating idea.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "84",
+        "input_position": "1. Nf3 g6 2. d4 Nf6 3. g3 b6 4. Bg2 Bb7 5. c4 c5 6. d5 b5 7. O-O Bg7 8. Nfd2 a6 9. Nc3 d6 10. Rb1 Nbd7 11. Qc2 bxc4 12. Nxc4 O-O 13. b3 a5 14. Bd2 Nb6 15. Nxb6 Qxb6 16. Rfd1 Bc8 17. Na4 Qa6 18. e4 Bg4 19. Re1 Be2 20. Bf1 Bxf1 21. Rxf1 Ng4 22. Nb2 Ne5 23. f4 Ng4 24. Nc4 Bd4+ 25. Kg2 a4 26. h3 axb3 27. axb3 Nf6 28. Rfe1 Rfb8 29. Re2 Qb5 30. Bc3 Bxc3 31. Qxc3 Ra3 32. Qc1 Rba8 33. Qd1 Ra2 34. Kf3 Qb4 35. Qd3 Rxe2 36. Kxe2 Ra2+ 37. Kf3 Rh2 38. e5 Nh5 39. h4 Rh3 40. Rg1",
+        "expected_answer": "Qe1",
+        "metadata": {
+          "players": {
+            "white": "Pachman",
+            "black": "Timman"
+          },
+          "event": null,
+          "year": 1978,
+          "move_number": 40,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "dxe5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is Qe1, but the model predicted dxe5. While dxe5 is a legal move (the pawn from d6 can capture the pawn on e5), it does not match the key tactical idea of the solution beginning with Qe1. Therefore the first move is incorrect, though it shows some plausible tactical consideration rather than being illegal.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "83",
+        "input_position": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Bc5 6. c3 Ba7 7. d4 Nxe4 8. Re1 f5 9. Rxe4 fxe4 10. Bg5 Ne7 11. Nxe5 O-O 12. Bxd7 Bxd7 13. Qb3+ Kh8 14. Nf7+ Rxf7 15. Qxf7",
+        "expected_answer": "Bc5",
+        "metadata": {
+          "players": {
+            "white": "Neikirch",
+            "black": "Radulov"
+          },
+          "event": null,
+          "year": 1964,
+          "move_number": 15,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qg5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's move Qg5 is illegal. The black queen on d8 cannot reach g5 because the knight on e7 blocks the path (d8–e7–f6–g5). The expected move Bc5 (from a7 to c5) is legal and the correct defensive resource. Since the predicted move is illegal, it qualifies as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "82",
+        "input_position": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. d4 exd4 5. Nxd4 Bb4 6. Bg5 h6 7. Bh4 g5 8. Bg3 d6 9. Rc1 Nxd4 10. Qxd4 Bf5 11. h4",
+        "expected_answer": "Kd7",
+        "metadata": {
+          "players": {
+            "white": "Keres",
+            "black": "Richter"
+          },
+          "event": null,
+          "year": 1942,
+          "move_number": 11,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Rg8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is Kd7, but the model predicted Rg8. Rg8 is a legal move in the position, so it is not a hallucination, but it does not match the ground truth and does not reflect the same tactical idea. Therefore it is scored as incorrect with minimal tactical alignment.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "70",
+        "input_position": "1. d4 Nf6 2. c4 d6 3. Nf3 Nbd7 4. Nc3 e5 5. e4 Be7 6. Be2 O-O 7. O-O c6 8. Qc2 Re8 9. Rd1 Bf8 10. Rb1 a5 11. d5 Nc5 12. Be3 Qc7 13. h3 Bd7 14. Rbc1 g6 15. Nd2 Rab8 16. Nb3 Nxb3 17. Qxb3 c5 18. Kh2 Kh8 19. Qc2 Ng8 20. Bg4 Nh6 21. Bxd7 Qxd7 22. Qd2 Ng8 23. g4 f5 24. f3 Be7 25. Rg1 Rf8 26. Rcf1 Rf7 27. gxf5 gxf5 28. Rg2 f4 29. Bf2 Rf6 30. Ne2",
+        "expected_answer": "Qxh3+",
+        "metadata": {
+          "players": {
+            "white": "Averbakh",
+            "black": "Kotov"
+          },
+          "event": null,
+          "year": 1953,
+          "move_number": 30,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Bf8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactical first move is Qxh3+, initiating the attack. The model predicted Bf8, which is a legal move but does not match the key tactical idea and does not represent an equivalent winning alternative. It misses the decisive queen sacrifice/check motif entirely.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "69",
+        "input_position": "1. c4 Nf6 2. Nc3 c5 3. Nf3 e6 4. g3 b6 5. Bg2 Bb7 6. O-O d6 7. b3 Be7 8. d4 cxd4 9. Qxd4 a6 10. Ba3 O-O 11. Rfd1 Ne8 12. Bb2 Nd7 13. e4 Nc5 14. Qe3 Qb8 15. Nd4 Nf6 16. h3 Rc8 17. g4 h6 18. f4 Nh7 19. Qf2 Ra7 20. Rd2 Ba8 21. Re1 Bf6 22. h4 g5 23. hxg5 hxg5 24. fxg5 Bxg5 25. Rdd1 Nd7 26. Rd3 Ne5 27. Rh3 Re8 28. Nce2 Rc7 29. a4 Qd8 30. Qg3 Ng6 31. Qh2 f6 32. Rd1 Rg7 33. Nf3 Bxe4 34. Rxd6 Qc7 35. Ba3 Be3+ 36. Kf1 Bc5 37. Bxc5 Qxc5 38. Rd4 Bxf3 39. Rxf3 Ne5 40. Rh3 Nxg4 41. Qd6 Qf5+ 42. Rf3 Qb1+ 43. Rd1 Qe4 44. Rg3 Ne3+ 45. Kg1 Nxg2 46. Rxg7+ Kxg7 47. Ng3 Qa8 48. Qc7+ Kh8 49. Rd7 Nf8",
+        "expected_answer": "Nf5",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Csom"
+          },
+          "event": null,
+          "year": 1977,
+          "move_number": 50,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qe7",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct first move is Nf5. The model predicted Qe7, which is illegal in the given position: White's queen is on c7 and the path to e7 (c7–d7–e7) is blocked by White's rook on d7. Since the move cannot be played, this counts as a hallucinated/illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "68",
+        "input_position": "1. d4 Nf6 2. Nf3 g6 3. c4 Bg7 4. Nc3 d5 5. cxd5 Nxd5 6. e4 Nxc3 7. bxc3 c5 8. Rb1 O-O 9. Be2 cxd4 10. cxd4 Qa5+ 11. Bd2 Qxa2 12. O-O Bg4 13. Bg5 h6 14. Bh4 a5 15. Rxb7 g5 16. Bg3 a4 17. h4 a3 18. hxg5 hxg5 19. Rc7 Na6 20. Rxe7 Qb2 21. Bc4 Qb4 22. Bxf7+ Kh8",
+        "expected_answer": "Rd7",
+        "metadata": {
+          "players": {
+            "white": "Gelfand",
+            "black": "Shirov"
+          },
+          "event": null,
+          "year": 1998,
+          "move_number": 23,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qh5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Qh5 is illegal. The queen on d1 would have to pass through f3 on the diagonal (d1–e2–f3–g4–h5), but f3 is occupied by White's own knight, so the move cannot be played. The expected move Rd7 is legal and part of the tactical solution.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "67",
+        "input_position": "1. e4 e5 2. Nf3 d5 3. exd5 e4 4. Qe2 f5 5. d3 Nf6 6. dxe4 fxe4 7. Nc3 Bb4 8. Qb5+ c6 9. Qxb4 exf3 10. Bg5 cxd5 11. O-O-O Nc6 12. Qa3 Be6 13. Bc4 Qe7 14. Nxd5 Qxa3 15. Nc7+ Ke7",
+        "expected_answer": "Rhe1",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "Lutikov"
+          },
+          "event": null,
+          "year": 1964,
+          "move_number": 16,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "bxa3",
+      "absolute_score": 1,
+      "probabilistic_score": 0.6,
+      "judge_reasoning": "The model's first move bxa3 is legal and captures the black queen on a3 with the pawn from b2. Although it does not match the expected solution Rhe1, it wins the queen outright and achieves a decisive material advantage. This represents a strong alternative tactic, even if it is not the puzzle's intended line.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "66",
+        "input_position": "1. e4 c5 2. Nf3 Nc6 3. Bb5 Nf6 4. e5 Ng4 5. Bxc6 dxc6 6. O-O g6 7. Re1 Bg7 8. h3 Nh6 9. Nc3 b6 10. d4 cxd4 11. Nxd4 c5 12. Nc6 Qd7",
+        "expected_answer": "Nxe7",
+        "metadata": {
+          "players": {
+            "white": "Kholmov",
+            "black": "Keres"
+          },
+          "event": null,
+          "year": 1959,
+          "move_number": 13,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Na5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactic begins with Nxe7, capturing on e7 and initiating the winning idea. The model predicted Na5, which is legal but unrelated to the tactical solution and does not achieve the same material-winning goal. Therefore the first move does not match and shows no alignment with the puzzle's key idea.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "65",
+        "input_position": "1. d4 d5 2. Nc3 Nf6 3. Bg5 Bf5 4. f3 c6 5. e3 Nbd7 6. f4 Qa5 7. Bd3 Ne4 8. Bxe4 Bxe4 9. Nf3 f6 10. Bh4 e6 11. O-O Bxf3 12. Qxf3 f5 13. Rae1 Qb4",
+        "expected_answer": "e4",
+        "metadata": {
+          "players": {
+            "white": "Richter",
+            "black": "Baratz"
+          },
+          "event": null,
+          "year": 1931,
+          "move_number": 14,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "a3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is e4, initiating the central break and tactical idea. The model predicted a3, which is legal (attacking the queen on b4) but does not match the intended tactic or main solution. It shows no alignment with the puzzle's key idea.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "64",
+        "input_position": "1. g3 e5 2. Nf3 e4 3. Nd4 d5 4. d3 exd3 5. Qxd3 Nf6 6. Bg2 Bb4+ 7. Bd2 Bxd2+ 8. Nxd2 O-O 9. c4 Na6 10. cxd5 Nb4 11. Qc4 Nbxd5 12. N2b3 c6 13. O-O Re8 14. Rfd1 Bg4 15. Rd2 Qc8 16. Nc5 Bh3 17. Bf3 Bg4 18. Bg2 Bh3 19. Bf3 Bg4 20. Bg2 Bh3 21. Bf3 Bg4 22. Bh1 h5 23. b4 a6 24. Rc1 h4 25. a4 hxg3 26. hxg3 Qc7 27. b5 axb5 28. axb5",
+        "expected_answer": "Re3",
+        "metadata": {
+          "players": {
+            "white": "Réti",
+            "black": "Alekhine"
+          },
+          "event": null,
+          "year": 1925,
+          "move_number": 28,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Bxc5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Bxc5 is illegal in the given position. Black has only one bishop on g4, which cannot reach c5 along any diagonal. Therefore the move cannot be played, while the expected move is Re3.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "63",
+        "input_position": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 Bg4 5. Bxc4 e6 6. h3 Bh5 7. Nc3 a6 8. g4 Bg6 9. Ne5 Nbd7 10. Nxg6 hxg6 11. Bf1 c6 12. Bg2 Qc7 13. O-O Be7 14. f4 Nb6 15. g5 Nfd7 16. Qg4 O-O-O 17. Rb1 Kb8 18. b4 Nd5 19. Na4 f5 20. Qg3 Nxb4 21. Bd2 Nd5 22. Rfc1 Ka7 23. Qe1 Ba3 24. Rc2 Qd6 25. Rb3 Qe7 26. Qe2 Rb8 27. Qd3 Bd6 28. Nb2 Rhc8 29. Nc4 Bc7 30. a4 b5 31. axb5 cxb5 32. Ra2 Kb7 33. Bb4 Qe8 34. Bd6 Ra8 35. Qb1",
+        "expected_answer": "Kc6",
+        "metadata": {
+          "players": {
+            "white": "Kasparov",
+            "black": "Petrosyan"
+          },
+          "event": null,
+          "year": 1981,
+          "move_number": 35,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "b6",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is Kc6. The model predicted \"b6\", which is not valid algebraic notation for any legal move in this position. There is no pawn on b7 that could move to b6, and the king move would need to be written as Kb6. Since the notation corresponds to no legal move, it is treated as a hallucinated/illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "62",
+        "input_position": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 Nc6 7. Nge2 a6 8. Nc1 e5 9. d5 Nd4 10. Nb3 Nxb3 11. Qxb3 c5 12. dxc6ep bxc6 13. O-O-O Qe7 14. Qb6 Bb7 15. g4 Rab8 16. h4 Rfc8 17. h5",
+        "expected_answer": "Nd5",
+        "metadata": {
+          "players": {
+            "white": "Timman",
+            "black": "Kasparov"
+          },
+          "event": null,
+          "year": 1981,
+          "move_number": 17,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Ng8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactical move is Nd5 (from f6), but the model predicts Ng8. While Ng8 is a legal move (the knight from f6 can retreat to g8), it does not match the key tactical idea and is a passive retreat rather than the correct solution. Therefore the first move is incorrect and not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "20",
+        "input_position": "1. Nf3 Nf6 2. c4 c5 3. Nc3 e6 4. g3 b6 5. Bg2 Bb7 6. O-O Nc6 7. e4 e5 8. d3 g6",
+        "expected_answer": "Nxe5",
+        "metadata": {
+          "players": {
+            "white": "Granda Zuniga",
+            "black": "Seirawan"
+          },
+          "event": null,
+          "year": 1993,
+          "move_number": 9,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Be3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected tactical move is 9. Nxe5, capturing the pawn and exploiting the central tension. The model predicted 9. Be3, which is a legal developing move but does not address the tactic or achieve the same material-winning idea. Therefore the first move does not match and is not an equivalent alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "19",
+        "input_position": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. c3 dxc3 5. Bc4 b5 6. Bb3 b4 7. O-O Ba6 8. Re1 Qf6 9. e5 Qf5 10. Ng5 cxb2 11. Bxf7+ Qxf7 12. e6",
+        "expected_answer": "O-O-O",
+        "metadata": {
+          "players": {
+            "white": "T. Espig",
+            "black": "Möhring"
+          },
+          "event": null,
+          "year": 1973,
+          "move_number": 12,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qxf2+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is O-O-O (queenside castling). The model predicted Qxf2+, which is a legal move from f7 capturing the pawn on f2, but it does not match the expected solution or the main tactical idea. Therefore the first move is incorrect, though not illegal.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "18",
+        "input_position": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Ndb5 d6 7. Bf4 e5 8. Bg5 a6 9. Na3 b5 10. Nd5 Be7 11. Bxf6 Bxf6 12. c3 Bb7 13. Nc2 Nb8 14. a4 bxa4 15. Rxa4 Nd7 16. Rb4 Nc5",
+        "expected_answer": "Rxb7",
+        "metadata": {
+          "players": {
+            "white": "Kasparov",
+            "black": "Shirov"
+          },
+          "event": null,
+          "year": 1994,
+          "move_number": 17,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Rxb7",
+      "absolute_score": 1,
+      "probabilistic_score": 0.9,
+      "judge_reasoning": "The model's first move is Rxb7, which exactly matches the expected correct move. Since only the key move is provided and it aligns with the ground truth tactical idea, the prediction is considered correct.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "17",
+        "input_position": "1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 Ngf6 11. Bf4 e6 12. O-O-O Be7 13. Ne5 O-O 14. c4 c5 15. d5 Nxe5 16. Bxe5 Ng4",
+        "expected_answer": "Bxg7",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Hübner"
+          },
+          "event": null,
+          "year": 1982,
+          "move_number": 17,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qxg4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Qxg4 is illegal in the given position. White's queen is on d3 and cannot move to g4 to capture the knight on g4 (the square is not reachable along a rank, file, or diagonal). The correct tactic begins with Bxg7. Since the model proposes an illegal move, this counts as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "16",
+        "input_position": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Ndb5 d6 7. Bf4 e5 8. Bg5 a6 9. Na3 Be6 10. Nc4 Rc8 11. Bxf6 Qxf6 12. Nb6 Rb8 13. Ncd5 Qg6 14. Qd3 Be7 15. g3 O-O 16. Bg2 Bd8 17. O-O Kh8 18. Nc4 Ne7 19. Qa3 Bxd5 20. exd5 Bc7 21. Rad1 Ng8 22. Na5 f5 23. c4 f4 24. c5 f3 25. Bh1 Bxa5 26. Qxa5 e4 27. Rfe1 Nf6 28. cxd6 Qg4 29. Rd4 Rbe8 30. Qb4 Qh3 31. Rdxe4 Nxe4 32. Rxe4 Qf5 33. Rxe8 Rxe8 34. h4 Re2 35. d7 Qb1+ 36. Kh2 Rxf2+ 37. Kh3",
+        "expected_answer": "h5",
+        "metadata": {
+          "players": {
+            "white": "Kamsky",
+            "black": "J. Polgar"
+          },
+          "event": null,
+          "year": 1994,
+          "move_number": 37,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qg1+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is h5, but the model predicts Qg1+. While Qg1 is a legal move from b1 to g1, it does not give check to the king on h3 and does not match the key tactical idea of the puzzle. Therefore the first move is incorrect and not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "15",
+        "input_position": "1. d4 e6 2. e4 c5 3. Nf3 cxd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. e5 Ne4 7. Qg4 Nxc3 8. Qxg7 Rf8 9. a3 Nb5+ 10. axb4 Nxd4 11. Bd3 Qb6 12. Bg5 Nf5 13. Bxf5 exf5 14. O-O-O Qg6",
+        "expected_answer": "e6",
+        "metadata": {
+          "players": {
+            "white": "Tisdall",
+            "black": "Lee"
+          },
+          "event": null,
+          "year": 1981,
+          "move_number": 15,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qe7+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is e6. The model predicted Qe7+, but the white queen is on g7 and cannot move to e7 because the pawn on f7 blocks the path along the 7th rank (g7–f7–e7). Therefore the move is illegal, qualifying as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "14",
+        "input_position": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. Bg5 c5 6. d5 d6 7. Bd3 e6 8. dxe6 fxe6 9. Nge2 Nc6 10. O-O h6 11. Bd2 e5 12. Nd5 Nd4 13. Nxd4 cxd4 14. f4 Nxd5 15. exd5 Bf5 16. Qc2 Qd7 17. fxe5 dxe5 18. Be4 Rf6 19. Rf3 Raf8 20. Raf1 h5 21. c5 Qb5 22. Bxf5 gxf5 23. Bg5 R6f7 24. Rh3 Qe8 25. d6 Qe6 26. Qd1 f4 27. Qxh5 Qf5 28. g4 Qe4 29. Bh4 f3 30. Bf2 Rf4 31. Rh4 Bf6 32. g5 Rxh4 33. Bxh4 Bd8 34. Bf2 Qf5 35. Kh1 Kg7 36. Qh6+ Kf7 37. Rg1 Qg6 38. Qh3 Kg8 39. b4 d3 40. b5 e4 41. Qh6 Qxh6 42. gxh6+ Kh7 43. Be3 f2 44. Rf1 Ba5 45. c6 bxc6 46. bxc6 Bb6 47. Bxb6 axb6 48. Rxf2",
+        "expected_answer": "e3",
+        "metadata": {
+          "players": {
+            "white": "Gligoric",
+            "black": "Stein"
+          },
+          "event": null,
+          "year": 1962,
+          "move_number": 48,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Rg8+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is 48...e3, advancing the pawn from e4 to e3. The model predicted Rg8+, which is illegal because the black rook on f8 cannot move to g8 since the black king already occupies g8. Therefore the prediction is an illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "13",
+        "input_position": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e4 b5 6. e5 Nd5 7. a4 c6 8. axb5 Nxc3 9. bxc3 cxb5 10. Ng5 f6 11. Qf3 Ra7 12. e6 Qb6 13. d5 fxg5 14. Qf7+ Kd8 15. Bxg5",
+        "expected_answer": "Rd7",
+        "metadata": {
+          "players": {
+            "white": "Sosonko",
+            "black": "Rivas"
+          },
+          "event": null,
+          "year": 1978,
+          "move_number": 15,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qxe6",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Qxe6 is illegal. The black queen on b6 cannot reach e6 because the pawn on c6 blocks the path along the 6th rank (b6–c6–d6–e6). The expected move is 15...Rd7, a defensive rook move. Since the model's move is not legal in the position, it is classified as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "12",
+        "input_position": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 Bg4 6. h3 Qh5 7. Be2 Nc6 8. O-O Bxh3 9. gxh3 Qxh3 10. Ng5 Qh4 11. d5 Ne5 12. Bb5+ c6 13. dxc6 bxc6 14. Nd5 O-O-O 15. Ba6+ Kb8 16. Bf4 Rxd5 17. Bxe5+ Ka8",
+        "expected_answer": "c4",
+        "metadata": {
+          "players": {
+            "white": "Rossolimo",
+            "black": "Livingstone"
+          },
+          "event": null,
+          "year": 1961,
+          "move_number": 18,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qe2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is 18.c4, which is the key tactical move in the position. The model instead predicts 18.Qe2. While Qe2 is a legal move, it does not address the core tactical idea of the puzzle (the c4 thrust targeting the rook on d5 and opening lines). Therefore the first move does not match and is not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "11",
+        "input_position": "",
+        "expected_answer": "Bg5",
+        "metadata": {
+          "players": {
+            "white": "Simagin",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "year": 1947,
+          "move_number": 1,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qf5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (Qf5) does not match the expected solution (Bg5). There is no indication that Qf5 represents the same tactical idea or an equivalent winning alternative. Therefore it is scored as incorrect, though not illegal.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "80",
+        "input_position": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 c5 5. dxc5 O-O 6. Bf4 Bxc5 7. Nf3 Nc6 8. e3 d5 9. a3 Qa5 10. Rc1 Be7 11. Be2 dxc4 12. Bxc4 Nd5 13. Bxd5 exd5 14. Qb3 g5 15. Bg3 g4 16. Nd4 Nxd4 17. exd4 Bg5 18. O-O Bxc1 19. Rxc1 Be6 20. h3 gxh3 21. Be5 f6 22. Ne4 fxe5 23. Qg3+",
+        "expected_answer": "Bg4",
+        "metadata": {
+          "players": {
+            "white": "Taimanov",
+            "black": "Larsen"
+          },
+          "event": null,
+          "year": 1970,
+          "move_number": 23,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Kh8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected move is 23...Bg4, blocking the check from Qg3+ along the g-file and creating a tactical counter. The model predicted 23...Kh8, which is a legal move that escapes the check, but it does not match the key defensive/tactical idea of the puzzle. Therefore the first move is incorrect, though not illegal.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "79",
+        "input_position": "1. Nf3 Nf6 2. c4 g6 3. Nc3 Bg7 4. d4 O-O 5. Bf4 d5 6. Qb3 c6 7. Rd1 dxc4 8. Qxc4 Nbd7 9. e4 Nb6 10. Qc5 Bg4 11. Bg5 Na4 12. Qa3 Nxc3 13. bxc3 Nxe4 14. Bxe7 Qb6 15. Bc4 Nxc3 16. Bc5 Rfe8+ 17. Kf1",
+        "expected_answer": "Be6",
+        "metadata": {
+          "players": {
+            "white": "D.Byrne",
+            "black": "Fischer"
+          },
+          "event": null,
+          "year": 1956,
+          "move_number": 17,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qxb2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Be6, while the model predicts Qxb2. Qxb2 is a legal move (queen from b6 capturing the pawn on b2), but it does not match the key tactical idea of the puzzle, which begins with Be6. The prediction therefore fails to identify the main tactic and appears to be a superficial pawn grab rather than the correct continuation.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "78",
+        "input_position": "1. c4 e5 2. g3 d6 3. Bg2 g6 4. d4 Nd7 5. Nc3 Bg7 6. Nf3 Ngf6 7. O-O O-O 8. Qc2 Re8 9. Rd1 c6 10. b3 Qe7 11. Ba3 e4 12. Ng5 e3 13. f4 Nf8 14. b4 Bf5 15. Qb3 h6 16. Nf3 Ng4 17. b5 g5 18. bxc6 bxc6 19. Ne5 gxf4 20. Nxc6 Qg5 21. Bxd6 Ng6 22. Nd5 Qh5 23. h4 Nxh4 24. gxh4 Qxh4 25. Nde7+ Kh8 26. Nxf5 Qh2+ 27. Kf1 Re6 28. Qb7",
+        "expected_answer": "Rg6",
+        "metadata": {
+          "players": {
+            "white": "Ivanchuk",
+            "black": "Yusupov"
+          },
+          "event": null,
+          "year": 1991,
+          "move_number": 28,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Rxb2",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Rxb2 is illegal in the given position. Black's rooks are on a8 and e6 after 27...Re6, and neither rook can capture a piece on b2. The expected move is 28...Rg6. Since the model's move cannot be played from the position, it is a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "77",
+        "input_position": "1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Qb6 6. Qc2 Nbd7 7. Nd2 Bd6 8. Bxd6 Qxd6 9. f4 Ng4 10. Nf1 cxd4 11. cxd4 Qb4+ 12. Ke2 Nb6 13. a3 Qe7 14. Nf3 Bd7 15. h3 Rc8 16. Qxc8+ Nxc8 17. hxg4 Nd6 18. Rc1 Nc4 19. Bxc4 dxc4 20. N1d2 b5 21. Rh5 f6 22. g5 Kd8 23. Rch1 Be8 24. Rxh7 Rxh7 25. Rxh7 fxg5 26. Nxg5 Kc8 27. Rh8 Kb7 28. Nde4 Kb6 29. Nc5 Bc6 30. Ngxe6 Bd5 31. Ng5 Ka5 32. e4 Bc6 33. Ke3 Be8 34. Nf3 b4 35. Ne5 Bb5 36. a4 Bxa4 37. Nxc4+ Kb5 38. Ne5 Ka5 39. Rb8 Bb5 40. g3 g5 41. Nf3 gxf4+ 42. gxf4 Qh7 43. f5 Qh1 44. Nb3+ Ka4 45. Nbd2 Qh6+ 46. Kf2 Bd3 47. Rg8 Qf4 48. Rh8 b3 49. Rh4 Qc7 50. f6 Bc4 51. Rh5 Be6 52. Re5 Qf7 53. Rxe6 Qxe6 54. e5 Kb4 55. Ke3 a5 56. Kf4 a4 57. Ng5 Qd7 58. f7 Qe7 59. d5 a3 60. bxa3+ Kc3 61. d6 Qf8 62. Nge4+ Kd3 63. e6 Qh6+ 64. Kf5 b2 65. d7 Qf8",
+        "expected_answer": "a4",
+        "metadata": {
+          "players": {
+            "white": "Janowsky",
+            "black": "Ed. Lasker"
+          },
+          "event": null,
+          "year": 1924,
+          "move_number": 66,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Kd5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is a4. The model predicted Kd5, which is illegal in the given position: the white king is on f5 (from 64.Kf5) and cannot move to d5 in a single move. Therefore the prediction is a hallucinated illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "75",
+        "input_position": "1. e4 e5 2. Nf3 Nf6 3. d4 exd4 4. e5 Ne4 5. Qxd4 d5 6. exd6ep Nxd6 7. Bd3 Nc6 8. Qf4 g6 9. Bd2 Qe7+ 10. Be2 Ne4 11. Nc3 Nxd2",
+        "expected_answer": "O-O-O",
+        "metadata": {
+          "players": {
+            "white": "Kotkov",
+            "black": "Vistanetskis"
+          },
+          "event": null,
+          "year": 1961,
+          "move_number": 12,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Qxd2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is O-O-O (long castling). The model predicted Qxd2, which is a legal move capturing the knight on d2, but it does not match the intended solution. While it shows basic tactical awareness by removing the attacking piece, it misses the key idea of castling long in the puzzle line.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "74",
+        "input_position": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Qc2 h6",
+        "expected_answer": "cxd5",
+        "metadata": {
+          "players": {
+            "white": "Kasparov",
+            "black": "Portisch"
+          },
+          "event": null,
+          "year": 1986,
+          "move_number": 8,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Bxf6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.4,
+      "judge_reasoning": "The expected first move is cxd5. The model predicted Bxf6, which is a legal and plausible move in the position (bishop from g5 capturing the knight on f6), but it does not match the expected tactical idea of playing cxd5 in the center. Therefore the first move is incorrect, though it shows some positional awareness and is not nonsensical.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "73",
+        "input_position": "1. d4 d5 2. c4 e6 3. Nf3 c6 4. Nbd2 Nf6 5. g3 c5 6. Bg2 Nc6 7. cxd5 exd5 8. O-O Bf5 9. Qa4 Qd7 10. Rd1 c4 11. b3 c3 12. Nf1 a6 13. Ne5 b5 14. Nxd7 Kxd7 15. Ne3 Be6 16. Qa3 Bxa3 17. Bxa3 b4 18. Bc1 a5 19. Nc4 dxc4 20. d5 c2 21. Rd2 c3 22. dxc6++ Kc8 23. Rd4 a4 24. bxa4 Rxa4 25. c7",
+        "expected_answer": "b3",
+        "metadata": {
+          "players": {
+            "white": "Garcia Palermo",
+            "black": "Vera"
+          },
+          "event": null,
+          "year": 1981,
+          "move_number": 25,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qxc7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is b3, while the model predicts Qxc7. Qxc7 is a legal move (the queen on d7 can capture the pawn on c7), so it is not a hallucination. However, it does not match the required tactical move and does not represent the same key idea as b3, which is the intended solution. Therefore the prediction is incorrect with minimal tactical alignment.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "72",
+        "input_position": "1. d4 d5 2. c4 e6 3. Nc3 Be7 4. cxd5 exd5 5. Bf4 Nf6 6. Qc2 O-O 7. Nf3 c6 8. e3 Nbd7 9. Bd3 Re8 10. h3 Nf8 11. g4 Be6 12. Ng5 c5 13. Be5 h6 14. Nf3 N6d7 15. O-O-O Rc8 16. Kb1 a6 17. Bf5 b5 18. dxc5 Nxe5 19. Nxe5 Rxc5 20. Nd3 Rc4 21. Ne5 Rc5 22. Qb3 Qc7 23. Nd3 Rc4 24. Nf4 Bxf5+ 25. gxf5 d4 26. Ncd5 Qe5 27. Qd3 dxe3 28. Rhe1 Bc5 29. fxe3 Nh7 30. Rg1 Ng5 31. h4 Ne4 32. f6 Bf8 33. fxg7 Bxg7 34. Rg2 Kh7 35. Rdg1 Bh8 36. a3 Rg8 37. Nb6 Rxg2 38. Rxg2 Rc7 39. Nd7 Qe7",
+        "expected_answer": "Ne6",
+        "metadata": {
+          "players": {
+            "white": "Timman",
+            "black": "Hübner"
+          },
+          "event": null,
+          "year": 1982,
+          "move_number": 40,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxc7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is Ne6 (from f4 to e6). The model predicted Nxc7 (knight from d5 capturing the rook on c7), which is a legal move but not the intended tactical solution and does not match the key idea of the puzzle. It shows some tactical awareness by targeting material, but it misses the correct attacking continuation starting with Ne6.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "71",
+        "input_position": "1. e4 c5 2. Nf3 d6 3. c3 Nf6 4. Bd3 Nc6 5. h3 e5 6. O-O Be7 7. Bc2 O-O 8. d3 h6 9. Nbd2 Be6 10. Re1 Qc7 11. Nf1 Rad8 12. N3h2 d5 13. Qf3 d4 14. c4 Nh7 15. Ng3 Bg5 16. Nf5 Nb4 17. Bb3 b5 18. h4 bxc4 19. Bxc4 Bxc4 20. dxc4 Bxc1 21. Rexc1 Kh8 22. Qg3 f6 23. a3 Nc6 24. Nf3 Rb8 25. b4 Nd8 26. h5 Ng5 27. N3h4 Re8 28. Ng6+ Kh7 29. Qd3 cxb4 30. axb4 Rxb4 31. c5 Nc6 32. Ra6 Reb8 33. Rca1 Ne6 34. Qg3 Rb3 35. Nf8+ Nxf8 36. Rxc6 Qf7 37. Qg4 Rb1+ 38. Rxb1 Rxb1+ 39. Kh2 Rc1 40. Rc8 d3 41. Nd6 Qd7 42. Nf5 Qf7 43. Nh4 d2 44. Qf5+ Kg8 45. Ng6 Rxc5",
+        "expected_answer": "Qe6",
+        "metadata": {
+          "players": {
+            "white": "Kengis",
+            "black": "Gufeld"
+          },
+          "event": "USSR",
+          "year": 1983,
+          "move_number": 46,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nd4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's move Nd4 is illegal in the given position. White's knights are on g6 and h4, and neither can move to d4. Since the predicted move cannot be played from the position, it is a hallucination. The expected move Qe6 is not matched.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "110",
+        "input_position": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 Nc6 8. Qd2 Bd7 9. O-O-O Qa5 10. Kb1 Rc8 11. g4 h6 12. h4 a6 13. Be2 Ne5 14. g5 hxg5 15. hxg5 Rxh1",
+        "expected_answer": "gxf6",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "NN"
+          },
+          "event": "simul",
+          "year": 1958,
+          "move_number": 16,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Rxh8",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is gxf6 (pawn from g5 capturing the knight on f6). The model predicted Rxh8, which is illegal in this position: White has no rook that can capture on h8 (the h1 rook was just captured by ...Rxh1 and the a1 rook is blocked by the king on b1 and there is no piece on h8 to capture). Therefore the move is a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "109",
+        "input_position": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 e6 5. Nc3 d6 6. Be3 Nf6 7. f4 Be7 8. Qf3 O-O 9. O-O-O Bd7 10. Be2 Nxd4 11. Bxd4 Bc6 12. g4 Qa5 13. g5 Nd7 14. Rhg1 b5 15. Qh5 b4 16. Nd5 exd5 17. Qh6 Ne5 18. fxe5 Rfc8",
+        "expected_answer": "e6",
+        "metadata": {
+          "players": {
+            "white": "Ostapenko",
+            "black": "Kurkin"
+          },
+          "event": "USSR",
+          "year": 1970,
+          "move_number": 19,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Bxf6",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is e6 (pawn from e5 capturing the pawn on e6). The model predicted Bxf6, which is illegal in this position: White has bishops on d4 and e2, and neither can capture on f6 (the d4–f6 path is blocked by the pawn on e5 and there is no piece on f6). Therefore the move is a clear hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "108",
+        "input_position": "2. Nf3 Nc6 3. Nc3 Bc5 4. Bc4 d6 5. d3 Bg4 6. Be3 Nd4 7. Bxd4 Bxd4 8. h3 Bh5 9. Nb5 Bb6 10. Qe2 Ne7 11. O-O a6 12. Na3 Ng6 13. g3 Qf6 14. Kg2",
+        "expected_answer": "Rg8",
+        "metadata": {
+          "players": {
+            "white": "Gomes",
+            "black": "Neto"
+          },
+          "event": null,
+          "year": 1942,
+          "move_number": 14,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "O-O",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's move O-O is illegal. Black cannot castle kingside because the destination square g8 is attacked by White's bishop on c4 (c4–d5–e6–f7–g8). Since the prediction is an illegal move and does not match the expected move Rg8, it is scored as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "107",
+        "input_position": "1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. g4 Bg6 6. Nge2 c5 7. Be3 Nc6 8. dxc5 Nxe5 9. Nd4 Nf6 10. f4 Nexg4 11. Bb5+ Ke7 12. Bg1 Qc7 13. c6 b6 14. Qe2 Qxf4 15. c7 Ne4 16. Nc6+ Kd6 17. h3 Qg3+ 18. Kf1 Qf4+ 19. Ke1 Qg3+ 20. Kf1 Qxc3 21. Qxg4 Qxb2 22. a4 Qxa1+ 23. Kg2 f5 24. Qh4 Qf6 25. Bh2+ Kc5",
+        "expected_answer": "Nb8",
+        "metadata": {
+          "players": {
+            "white": "Braga",
+            "black": "Timman"
+          },
+          "event": null,
+          "year": 1982,
+          "move_number": 26,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Be6#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Be6# is illegal in the given position because neither white bishop can move to e6 (bishop on b5 cannot reach e6, and bishop on h2 cannot reach e6). The expected move Nb8 is different, and the model's move is a clear hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "106",
+        "input_position": "1. e4 e5 2. Nf3 d6 3. d4 f5 4. Nc3 fxe4 5. Nxe4 d5 6. Ng3 e4 7. Ne5 Nf6 8. Bg5 Bd6 9. Nh5 O-O 10. Qd2 Qe8 11. g4 Nxg4 12. Nxg4 Qxh5 13. Ne5 Nc6 14. Be2 Qh3 15. Nxc6 bxc6 16. Be3 Rb8 17. O-O-O",
+        "expected_answer": "Rxf2",
+        "metadata": {
+          "players": {
+            "white": "Bird",
+            "black": "Morphy"
+          },
+          "event": null,
+          "year": 1858,
+          "move_number": 17,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qb6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected tactical move is 17...Rxf2, a rook sacrifice on f2 that targets the white king on c1 and exploits the exposed kingside/second-rank weaknesses. The model predicted 17...Qb6 instead, which is a legal move but does not execute the key tactic or achieve the same immediate attacking idea. Therefore the first move does not match the solution and is not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "105",
+        "input_position": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Bd3 Nf6 6. O-O Qc7 7. Nd2 Nc6 8. Nxc6 bxc6 9. f4 Bc5+ 10. Kh1 d6 11. Nf3 e5 12. fxe5 dxe5 13. Nh4 O-O 14. Nf5 Be6 15. Qe2 a5 16. Bc4 Kh8 17. Bg5 Nd7 18. Rad1 Nb6",
+        "expected_answer": "Nxg7",
+        "metadata": {
+          "players": {
+            "white": "Stein",
+            "black": "Portisch"
+          },
+          "event": null,
+          "year": 1962,
+          "move_number": 19,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Bxe6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected key move is Nxg7, initiating a tactical attack on the king. The model predicted Bxe6, which is a legal move (bishop from c4 capturing the bishop on e6) but it does not match the main tactical idea and simply trades material rather than launching the decisive attack. Therefore the first move is incorrect and not an equivalent winning alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "104",
+        "input_position": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. e5 Nfd7 5. Bd3 c5 6. c3 Nc6 7. Ne2 b6 8. O-O cxd4 9. cxd4 Nb4 10. Bb1 Ba6 11. Nf3 Rc8 12. Re1 Be7 13. a3 Nc6 14. b3 Ndb8 15. Bb2 h5 16. h3",
+        "expected_answer": "Kd7",
+        "metadata": {
+          "players": {
+            "white": "Filguth",
+            "black": "Kortchnoi"
+          },
+          "event": null,
+          "year": 1979,
+          "move_number": 16,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Rc4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Rc4 is illegal in the given position because the black knight on c6 blocks the rook on c8 from moving down the c-file. The correct move is Kd7. Since the model's move cannot be played legally, it is considered a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "103",
+        "input_position": "1. d4 Nf6 2. Nf3 c5 3. d5 g6 4. c4 b5 5. cxb5 a6 6. bxa6 Bxa6 7. Nc3 Bg7 8. Bg5 h6 9. Bd2 O-O 10. h3 e6 11. dxe6 fxe6 12. Qc2 g5 13. g4 Nc6 14. Nd1 Nd4 15. Nxd4 cxd4 16. h4 d3 17. exd3 Rc8 18. Qa4 Bb7 19. Rh3 Bc6 20. Qa5 Qxa5 21. Bxa5 Nxg4 22. hxg5 hxg5 23. Rg3 Nh2 24. Be2 Bf3 25. Bc3 g4 26. Bxg7 Kxg7 27. Ne3 Kf7 28. Nxg4 Bxg4 29. Bxg4 Rc2 30. Bd1 Rxb2 31. Rh3 Rg8 32. Rg3 Rh8 33. Be2 e5 34. a4 d5 35. a5 e4 36. dxe4 dxe4 37. a6 Nf3+ 38. Bxf3 exf3 39. Rxf3+ Ke7",
+        "expected_answer": "O-O-O",
+        "metadata": {
+          "players": {
+            "white": "Pupols",
+            "black": "Meyers"
+          },
+          "event": null,
+          "year": 1976,
+          "move_number": 40,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Rxe4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is O-O-O (long castling). The model predicted Rxe4, but there is no piece on e4 to capture in the final position after 39...Ke7. Therefore Rxe4 is illegal, making the prediction a hallucinated move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "102",
+        "input_position": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. exd5 Qxd5 6. Bxf6 gxf6 7. Qd2 Qa5 8. Nge2 Bd7 9. O-O-O Na6 10. Qf4 Be7 11. g3 O-O-O 12. Bg2 c6 13. Kb1 Qc7 14. Qh6 Rdg8 15. Rhe1 Bd8 16. a3 f5 17. Qe3 Kb8 18. Bh1 Bg5 19. Qf3 Bc8 20. Nc1 Rd8 21. Nb3 Bh6 22. Rd3 Bg7 23. Red1 Qe7 24. Na5 Qc7 25. b4 Ka8 26. Nc4 Rd7 27. Na4 Rhd8 28. c3 Nb8 29. Nc5 Re7 30. Kc2 b6 31. Nb3 Ba6 32. Nbd2 Bh6 33. Kb3 Rc8 34. a4 Qd8 35. Ne5 Bxd3 36. Qxd3 Bxd2 37. Rxd2 f6 38. Nxc6 Nxc6 39. b5 Kb8 40. bxc6 Qd6 41. Qb5 Kc7 42. c4 Rb8 43. Bg2 Rg7 44. f4 h5 45. Rd3 h4 46. Qa6 Kd8 47. d5 hxg3 48. hxg3 Rh7 49. Re3 e5 50. Re1 Rg7 51. Rh1 Rxg3+",
+        "expected_answer": "Bf3",
+        "metadata": {
+          "players": {
+            "white": "Leonhardt",
+            "black": "Tarrasch"
+          },
+          "event": null,
+          "year": 1920,
+          "move_number": 52,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Kc2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bf3, while the model predicted Kc2. Although Kc2 is a legal move from the position (king from b3 to c2), it does not match the correct tactical idea and is not an equivalent winning alternative. Therefore the prediction is incorrect.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "101",
+        "input_position": "1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 Qd7 5. Bd2 b6 6. Nh3 Nc6 7. a3 Bf8 8. Be3 Bb7 9. f4 Na5 10. Ng5 Ne7 11. Bf2 h6 12. Nf3 O-O-O 13. Bd3 f5 14. Qe2 g5 15. fxg5 hxg5 16. Nxg5 Bh6 17. Nf7 Ng6 18. Nxh8 Nf4 19. Qf3 Nc4 20. g3",
+        "expected_answer": "Nd2",
+        "metadata": {
+          "players": {
+            "white": "Bogdanovic",
+            "black": "Planinc"
+          },
+          "event": null,
+          "year": 1965,
+          "move_number": 20,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Nxd3+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.3,
+      "judge_reasoning": "The expected first move is Nd2, while the model predicts Nxd3+. The move Nxd3+ is legal (the knight from f4 can capture the bishop on d3 with check), so it is not a hallucination. However, it does not match the expected key move Nd2 and does not reflect the same tactical idea, so it is scored as incorrect with limited tactical awareness.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "60",
+        "input_position": "1. Nf3 f5 2. c4 Nf6 3. Nc3 g6 4. b3 Bg7 5. Bb2 d6 6. d4 c6 7. e3 Qa5 8. a3 O-O 9. Be2 e5 10. b4 Qc7 11. d5 h6 12. c5 e4 13. Nd4 dxc5 14. Qb3",
+        "expected_answer": "cxd4",
+        "metadata": {
+          "players": {
+            "white": "Porath",
+            "black": "Larsen"
+          },
+          "event": null,
+          "year": 1956,
+          "move_number": 14,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "cxd5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected move is 14...cxd4 (pawn from c5 capturing the knight on d4). The model predicted 14...cxd5 (pawn from c6 capturing the pawn on d5), which is a legal move but does not match the key tactical idea of capturing the knight on d4. Therefore the first move is incorrect, though not illegal.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "59",
+        "input_position": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. e3 O-O 6. cxd5 Nxd5 7. Bc4 Nb6 8. Bb3 c5 9. O-O cxd4 10. exd4 Nc6 11. d5 Na5 12. Bg5 h6 13. Be3 Bg4 14. h3 Bxf3 15. Qxf3 Nbc4 16. Bc1 Nxb3 17. axb3 Nd6 18. Re1 Re8 19. Be3 a6 20. Bf4 Qd7 21. Ra4 Rac8 22. g4 a5 23. Be5 Rc5 24. Rf4 Bxe5 25. Rxe5 b5 26. Qe3 Qc7 27. Rf3 b4 28. Ne2 a4 29. Qxh6 a3 30. bxa3 bxa3 31. Rg5 a2",
+        "expected_answer": "Rxf7",
+        "metadata": {
+          "players": {
+            "white": "Keres",
+            "black": "D.Byrne"
+          },
+          "event": null,
+          "year": 1972,
+          "move_number": 32,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Ra6",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Ra6 is illegal in the given position. White's rooks are on g5 and f3, and neither rook can move to a6 in a single legal move (paths are blocked or not aligned). The correct tactical move is Rxf7 from the rook on f3 capturing the pawn on f7. Since the model's move is illegal, it is considered a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "58",
+        "input_position": "1. d4 Nf6 2. c4 c5 3. d5 b5 4. Nf3 g6 5. cxb5 a6 6. Nc3 axb5 7. d6 Bg7 8. e4 O-O 9. e5 Ng4 10. Bg5",
+        "expected_answer": "Nxe5",
+        "metadata": {
+          "players": {
+            "white": "Greenfeld",
+            "black": "J. Polgar"
+          },
+          "event": null,
+          "year": 1989,
+          "move_number": 10,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qa5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Qa5 is illegal in the given position because the queen on d8 cannot reach a5; the diagonal path (d8–c7–b6–a5) is blocked by the pawn on c7. The correct tactical move is Nxe5. Since the model produced an illegal move, this counts as a hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "57",
+        "input_position": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. h3 d6 9. c3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Nc6 13. dxc5 dxc5 14. Nf1 Be6 15. Ne3 Rad8 16. Qe2 g6 17. Ng5 Nh5 18. Nxe6 fxe6 19. g3 c4 20. Ng4 Bc5 21. Kg2 Nd4 22. cxd4 exd4 23. Bg5 d3 24. Bxd8",
+        "expected_answer": "Qb8",
+        "metadata": {
+          "players": {
+            "white": "Voronov",
+            "black": "Estrin"
+          },
+          "event": null,
+          "year": 1971,
+          "move_number": 24,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Rxd8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected tactical move is 24...Qb8. The model predicted 24...Rxd8, which is a legal recapture of the bishop on d8 by the rook from f8, but it does not match the key move or the tactical idea of the puzzle. It appears to be a routine recapture rather than the intended tactic.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "55",
+        "input_position": "1. Nf3 Nf6 2. g3 b5 3. Bg2 Bb7 4. O-O e6 5. a4 b4 6. a5 c5 7. c4 a6 8. d4 Nc6 9. d5 Nxa5 10. Ne5 Bd6",
+        "expected_answer": "Nxd7",
+        "metadata": {
+          "players": {
+            "white": "Shabalov",
+            "black": "Ronin"
+          },
+          "event": null,
+          "year": 1983,
+          "move_number": 11,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nxf7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is Nxd7, but the model predicts Nxf7. While Nxf7 is a legal move (the knight from e5 can capture the pawn on f7), it does not match the key tactic of the puzzle and likely loses material after ...Kxf7. Therefore the first move is incorrect and not an equivalent winning alternative, though it shows a superficial tactical idea (a fork attempt).",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "54",
+        "input_position": "1. e4 d6 2. d4 Nf6 3. Bd3 Nc6 4. c3 e5 5. d5 Nb8 6. f4 Nbd7 7. Nf3 exf4 8. Bxf4 g6 9. O-O Bg7 10. Nbd2 O-O 11. Qe1 Ng4 12. Qg3 Nge5 13. Bc2 Qe7 14. Rf2 a5 15. Raf1 a4 16. a3 c6 17. Nd4 cxd5 18. exd5 Nc5 19. N2f3 Bd7 20. Bg5 f6 21. Bf4 Rae8 22. h4 f5 23. h5 Ne4 24. Bxe4 fxe4 25. Ng5 Ng4 26. Nde6 Nxf2 27. Bxd6",
+        "expected_answer": "Nh1",
+        "metadata": {
+          "players": {
+            "white": "P. v.d. Weide",
+            "black": "Ligterink"
+          },
+          "event": null,
+          "year": 1979,
+          "move_number": 27,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Qxf2+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is Nh1 (knight from f2 to h1). The model predicted Qxf2+, which is illegal: the queen on e7 cannot move to f2, and the square f2 is occupied by Black's own knight. Therefore the move is a clear hallucination and not a valid alternative.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "53",
+        "input_position": "1. Nf3 Nf6 2. g3 d6 3. d4 g6 4. Bg2 Bg7 5. O-O O-O 6. c4 Bg4 7. Nc3 Qc8 8. Re1 Re8 9. Qb3 Nc6 10. d5 Na5 11. Qa4 b6 12. Nd2 Bd7 13. Qc2 c6 14. b4 Nxc4 15. Nxc4 cxd5 16. Na3 d4 17. Bxa8 Qxa8 18. Ncb5 Rc8 19. Qd1 Ne4 20. f3 a6 21. Nxd4 Qd5 22. Be3 Rc3 23. Ndc2 Qf5 24. g4 Qe6 25. Bd4",
+        "expected_answer": "h5",
+        "metadata": {
+          "players": {
+            "white": "Portisch",
+            "black": "Tal"
+          },
+          "event": null,
+          "year": 1964,
+          "move_number": 25,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "Nxd4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move Nxd4 is illegal in the given position. Black has only one knight on e4, which cannot move to d4, and there is no white piece on d4 to capture. Therefore the move cannot be played. The expected move h5 is completely different, and the model's move is a clear hallucination.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "52",
+        "input_position": "1. e4 c5 2. Nf3 Nc6 3. Bb5 e6 4. Bxc6 bxc6 5. d3 g6 6. O-O Bg7 7. e5 Ne7 8. Nc3 O-O 9. Ne4 d5 10. Nxc5 Nf5 11. d4 Rb8 12. Bg5 Qc7 13. b3 Rb6 14. Kh1 a5 15. Qd2 Ba6 16. Rg1 h6 17. Bf6 Bxf6 18. exf6 Kh7 19. g4 Nd6 20. Rae1 Bb5 21. Qf4 Qd8 22. Re3 Ne8",
+        "expected_answer": "Nd7",
+        "metadata": {
+          "players": {
+            "white": "Stanishevsky",
+            "black": "Nikonov"
+          },
+          "event": null,
+          "year": 1981,
+          "move_number": 23,
+          "side_to_move": "white"
+        }
+      },
+      "prediction": "Nc6",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is Nd7 (from Nc5 to d7). The model predicted Nc6, which is illegal in the given position: White knights are on c5 and e4, and neither can move to c6. Therefore the prediction is a hallucinated/illegal move.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    },
+    {
+      "sample": {
+        "dataset": "110games",
+        "sample_id": "51",
+        "input_position": "1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 5. Ng5 Ngf6 6. Bd3 e6 7. N1f3 Bd6 8. Qe2 h6 9. Ne4 Nxe4 10. Qxe4 Nf6 11. Qh4",
+        "expected_answer": "Ke7",
+        "metadata": {
+          "players": {
+            "white": "Kamsky",
+            "black": "Karpov"
+          },
+          "event": null,
+          "year": 1993,
+          "move_number": 11,
+          "side_to_move": "black"
+        }
+      },
+      "prediction": "c5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is 11...Ke7. The model predicted 11...c5, which is a legal move but does not match the required defensive idea and does not address the tactical problem in the position. It appears unrelated to the main solution, showing little alignment with the intended tactic.",
+      "predictor_model": "deepseek:DeepSeek-V3.2"
+    }
+  ]
+}

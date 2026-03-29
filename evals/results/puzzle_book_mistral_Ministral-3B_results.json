@@ -1,0 +1,1456 @@
+{
+  "summary": {
+    "dataset": "puzzle_book",
+    "predictor_model": "mistral:Ministral-3B",
+    "judge_model": "azure:gpt-5.3-chat",
+    "total_samples": 72,
+    "absolute_correct": 1,
+    "absolute_incorrect": 7,
+    "absolute_hallucination": 64,
+    "absolute_accuracy": 0.013888888888888888,
+    "probabilistic_mean": 0.012499999999999999,
+    "probabilistic_median": 0.0
+  },
+  "results": [
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1093",
+        "input_position": "2r1r1k1/1p3ppp/6p1/p1qp2B1/P1P5/3Q1PPP/5PPP/R2R2K1 b - - 0 1",
+        "expected_answer": "1...Re1+ 0-1",
+        "metadata": {
+          "white_player": "L. Aronian",
+          "black_player": "P. Svidler",
+          "tournament_year": "Moscow 2006",
+          "side_to_move": "black",
+          "raw_answer": "1...Re1+! 0-1 White loses his queen after 2 Rxe1 Qxd3. (1 point)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qxh7 is illegal. The black queen on c5 cannot reach h7 (the diagonal from c5 goes to d6, e7, f8) and h7 is occupied by Black's own pawn. It also does not match the correct move 1...Re1+. Therefore the prediction is a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1096",
+        "input_position": "3r2k1/pp3ppp/4p3/2Rn2Q1/2q4r/P1P2PPP/6P1/5RK1 b - - 0 1",
+        "expected_answer": "1...Qg3!! 2 Qxg3 Ne2+ 3 Kh1 Qxg3+ 4 Kg1 Qe2+",
+        "metadata": {
+          "white_player": "S. Levitsky",
+          "black_player": "F. Marshall",
+          "tournament_year": "Breslau 1912",
+          "side_to_move": "black",
+          "raw_answer": "1...Qg3!! 0-1 Black emerges a piece ahead after 2 Qxg3 (it’s mate after both 2 hxg3 Ne2# and 2 fxg3 Qe2+ 3 Kh1 Bxf1) 2...Ne2+ 3 Kh1 Qxg3+ 4 Kg1 Qe2+. Only 2 points I’m afraid as there were less attractive ways to win and because this position is rather well known."
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxh7 is illegal from the given position. The black queen on c4 cannot reach h7 by any legal path. The correct tactic begins with 1...Qg3!!. Because the prediction starts with an illegal move, it qualifies as a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1094",
+        "input_position": "r1b1kn1r/1pp2p1p/p1np2q1/1B1N4/4pp1P/5Q2/PPPP2P1/R1B1K2R b - - 0 1",
+        "expected_answer": "1...axb5 2 Nxc7+ Ke7 0-1",
+        "metadata": {
+          "white_player": "P. Bielby",
+          "black_player": "S. Smith",
+          "tournament_year": "correspondence 2000",
+          "side_to_move": "black",
+          "raw_answer": "1...axb5! 2 Nxc7+ Ke7 0-1 Black is a piece up for insufficient compensation after both 2...Ke7 3 Nxa8 Nd4 4 Qxf4 Nh6 5 Qf2 Nxc2+ 6 Kf1 Nxa1 and 3 Nd5+ Kd8 4 d3 Qg3+. Take 1 point for 1...axb5 and a further one if you saw as far as 4...Nh6."
+        }
+      },
+      "prediction": "1. ...Qxh7 2. Rxa6+ Kg8 3. Qh6+ Kf8 4. Qh8+ Kg7 5. Qh7+ Kf8 6. Qh8+ Kg7 7. Qh7+ Kf8 8. Qh8+ Kg7 9. Qh7+ Kf8 10. Qh8+ Kg7 11. Qh7+ Kf8 12. Qh8+ Kg7 13. Qh7+ Kf8 14. Qh8+ Kg7 15. Qh7+ Kf8 16. Qh8+ Kg7 17. Qh7+ Kf8 18. Qh8+ Kg7 19. Qh7+ Kf8 20. Qh8+ Kg7 21. Qh7+ Kf8 22. Qh8+ Kg7 23. Qh7+ Kf8 24. Qh8+ Kg7 25. Qh7+ Kf8 26. Qh8+ Kg7 27. Qh7+ Kf8 28. Qh8+ Kg7 29. Qh7+ Kf8 30. Qh8+ Kg7 31. Qh7+ Kf8 32. Qh8+ Kg7 33. Qh7+ Kf8 34. Qh8+ Kg7 35. Qh7+ Kf8 36. Qh8+ Kg7 37. Qh7+ Kf8 38. Qh8+ Kg7 39. Qh7+ Kf8 40. Qh8+ Kg7 41. Qh7+ Kf8 42. Qh8+ Kg7 43. Qh7+ Kf8 44. Qh8+ Kg7 45. Qh7+ Kf8 46. Qh8+ Kg7 47. Qh7+ Kf8 48. Qh8+ Kg7 49. Qh7+ Kf8 50. Qh8+ Kg7 51. Qh7+ Kf8 52. Qh8+ Kg7 53. Qh7+ Kf8 54. Qh8+ Kg7 55. Qh7+ Kf8 56. Qh8+ Kg7 57. Qh7+ Kf8 58. Qh8+ Kg7 59. Qh7+ Kf8 60. Qh8+ Kg7 61. Qh7+ Kf8 62. Qh8+ Kg7 63. Qh7+ Kf8 64. Qh8+ Kg7 65. Qh7+ Kf8 66. Qh8+ Kg7 67. Qh7+ Kf8 68. Qh8+ Kg7 69. Qh7+ Kf8 70. Qh8+ Kg7 71. Qh7+ Kf8 72. Qh8+ Kg7 73. Qh7+ Kf8 74. Qh8+ Kg7 75. Qh7+ Kf8 76. Qh8+ Kg7 77. Qh7+ Kf8 78. Qh8+ Kg7 79. Qh7+ Kf8 80. Qh8+ Kg7 81. Qh7+ Kf8 82. Qh8+ Kg7 83. Qh7+ Kf8 84. Qh8+ Kg7 85. Qh7+ Kf8 86. Qh8+ Kg7 87. Qh7+ Kf8 88. Qh8+ Kg7 89. Qh7+ Kf8 90. Qh8+ Kg7 91. Qh7+ Kf8 92. Qh8+ Kg7 93. Qh7+ Kf8 94. Qh8+ Kg7 95. Qh7+ Kf8 96. Qh8+ Kg7 97. Qh7+ Kf8 98. Qh8+ Kg7 99. Qh7+ Kf8 100. Qh8+ Kg7 101. Qh7+ Kf8 102. Qh8+ Kg7 103. Qh7+ Kf8 104. Qh8+ Kg7 105. Qh7+ Kf8 106. Qh8+ Kg7 107. Qh7+ Kf8 108. Qh8+ Kg7 109. Qh7+ Kf8 110. Qh8+ Kg7 111. Qh7+ Kf8 112. Qh8+ Kg7 113. Qh7+ Kf8 114. Qh8+ Kg7 115. Qh7+ Kf8 116. Qh8+ Kg7 117. Qh7+ Kf8 118. Qh8+ Kg7 119. Qh7+ Kf8 120. Qh8+ Kg7 121. Qh7+ Kf8 122. Qh8+ Kg7 123. Qh7+ Kf8 124. Qh8+ Kg7 125. Qh7+ Kf8 126. Qh8+ Kg7 127. Qh7+ Kf8 128. Qh8+ Kg7 129. Qh7+ Kf8 130. Qh8+ Kg7 131. Qh7+ Kf8 132. Qh8+ Kg7 133. Qh7+ Kf8 134. Qh8+ Kg7 135. Qh7+ Kf8 136. Qh8+ Kg7 137. Qh7+ Kf8 138. Qh8+ Kg7 139. Qh7+ Kf8 140. Qh8+ Kg7 141. Qh7+ Kf8 142. Qh8+ Kg7 143. Qh7+ Kf8 144. Qh8+ Kg7 145. Qh7+ Kf8 146. Qh8+ Kg7 147. Qh7+ Kf8 148. Qh8+ Kg7 149. Qh7+ Kf8 150. Qh8+ Kg7 151. Qh7+ Kf8 152. Qh8+ Kg7 153. Qh7+ Kf8 154. Qh8+ Kg7 155. Qh7+ Kf8 156. Qh8+ Kg7 157. Qh7+ Kf8 158. Qh8+ Kg7 159. Qh7+ Kf8 160. Qh8+ Kg7 161. Qh7+ Kf8 162. Qh8+ Kg7 163. Qh7+ Kf8 164. Qh8+ Kg7 165. Qh7+ Kf8 166. Qh8+ Kg7 167. Qh7+ Kf8 168. Qh8+ Kg7 169. Qh7+ Kf8 170. Qh8+ Kg7 171. Qh7+ Kf8 172. Qh8+ Kg7 173. Qh7+ Kf8 174. Qh8+ Kg7 175. Qh7+ Kf8 176. Qh8+ Kg7 177. Qh7+ Kf8 178. Qh8+ Kg7 179. Qh7+ Kf8 180. Qh8+ Kg7 181. Qh7+ Kf8 182. Qh8+ Kg7 183. Qh7+ Kf8 184. Qh8+ Kg7 185. Qh7+ Kf8 186. Qh8+ Kg7 187. Qh7+ Kf8 188. Qh8+ Kg7 189. Qh7+ Kf8 190. Qh8+ Kg7 191. Qh7+ Kf8 192. Qh8+ Kg7 193. Qh7+ Kf8 194. Qh8+ Kg7 195. Qh7+ Kf8 196. Qh8+ Kg7 197. Qh7+ Kf8 198. Qh8+ Kg7 199. Qh7+ Kf8 200. Qh8+ Kg7 201. Qh7+ Kf8 202. Qh8+ Kg7 203. Qh7+ Kf8 204. Qh8+ Kg7 205. Qh7+ Kf8 206. Qh8+ Kg7 207. Qh7+ Kf8 208. Qh8+ Kg7 209. Qh7+ Kf8 210. Qh8+ Kg7 211. Qh7+ Kf8 212. Qh8+ Kg7 213. Qh7+ Kf8 214. Qh8+ Kg7 215. Qh7+ Kf8 216. Qh8+ Kg7 217. Qh7+ Kf8 218. Qh8+ Kg7 219. Qh7+ Kf8 220. Qh8+ Kg7 221. Qh7+ Kf8 222. Qh8+ Kg7 223. Qh7+ Kf8 224. Qh8+ Kg7 225. Qh7+ Kf8 226. Qh8+ Kg7 227. Qh7+ Kf8 228. Qh8+ Kg7 229. Qh7+ Kf8 230. Qh8+ Kg7 231. Qh7+ Kf8 232. Qh8+ Kg7 233. Qh7+ Kf8 234. Qh8+ Kg7 235. Qh7+ Kf8 236. Qh8+ Kg7 237. Qh7+ Kf8 238. Qh8+ Kg7 239. Qh7+ Kf8 240. Qh8+ Kg7 241. Qh7+ Kf8 242. Qh8+ Kg7 243. Qh7+ Kf8 244. Qh8+ Kg7 245. Qh7+ Kf8 246. Qh8+ Kg7 247. Qh7+ Kf8 248. Qh8+ Kg7 249. Qh7+ Kf8 250. Qh8+ Kg7 251. Qh7+ Kf8 252. Qh8+ Kg7 253. Qh7+ Kf8 254. Qh8+ Kg7 255. Qh7+ Kf8 256. Qh8+ Kg7 257. Qh7+ Kf8 258. Qh8+ Kg7 259. Qh7+ Kf8 260. Qh8+ Kg7 261. Qh7+ Kf8 262. Qh8+ Kg7 263. Qh7+ Kf8 264. Qh8+ Kg7 265. Qh7+ Kf8 266. Qh8+ Kg7 267. Qh7+ Kf8 268. Qh8+ Kg7 269. Qh7+ Kf8 270. Qh8+ Kg7 271. Qh7+ Kf8 272. Qh8+ Kg7 273. Qh7+ Kf8 274. Qh8+ Kg7 275. Qh7+ Kf8 276. Qh8+ Kg7 277. Qh7+ Kf8 278. Qh8+ Kg7 279. Qh7+ Kf8 280. Qh8+ Kg7 281. Qh7+ Kf8 282. Qh8+ Kg7 283. Qh7+ Kf8 284. Qh8+ Kg7 285. Qh7+ Kf8 286. Qh8+ Kg7 287. Qh7+ Kf8 288. Qh8+ Kg7 289. Qh7+ Kf8 290. Qh8+ Kg7 291. Qh7+ Kf8 292. Qh8+ Kg7 293. Qh7+ Kf8 294. Qh8+ Kg7 295. Qh7+ Kf8 296. Qh8+ Kg7 297. Qh7+ Kf8 298. Qh8+ Kg7 299. Qh7+ Kf8 300. Qh8+ Kg7 301. Qh7+ Kf8 302. Qh8+ Kg7 303. Qh7+ Kf8 304. Qh8+ Kg7 305. Qh7+ Kf8 306. Qh8+ Kg7 307. Qh7+ Kf8 308. Qh8+ Kg7 309. Qh7+ Kf8 310. Qh8+ Kg7 311. Qh7+ Kf8 312. Qh8+ Kg7 313. Qh7+ Kf8 314. Qh8+ Kg7 315. Qh7+ Kf8 316. Qh8+ Kg7 317. Qh7+ Kf8 318. Qh8+ Kg7 319. Qh7+ Kf8 320. Qh8+ Kg7 321. Qh7+ Kf8 322. Qh8+ Kg7 323. Qh7+ Kf8 324. Qh8+ Kg7 325. Qh7+ Kf8 326. Qh8+ Kg7 327. Qh7+ Kf8 328. Qh8+ Kg7 329. Qh7+ Kf8 330. Qh8+ Kg7 331. Qh7+ Kf8 332. Qh8+ Kg7 333. Qh7+ Kf8 334. Qh8+ Kg7 335. Qh7+ Kf8 336. Qh8+ Kg7 337. Qh7+ Kf8 338. Qh8+ Kg7 339. Qh7+ Kf8 340. Qh8+ Kg7 341. Qh7+ Kf8 342. Qh8+ Kg7 343. Qh7+ Kf8 344. Qh8+ Kg7 345. Qh7+ Kf8 346. Qh8+ Kg7 347. Qh7+ Kf8 348. Qh8+ Kg7 349. Qh7+ Kf8 350. Qh8+ Kg7 351. Qh",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1...axb5 (pawn from a6 capturing the bishop on b5). The model instead predicts 1...Qxh7, which is illegal because h7 is occupied by Black's own pawn in the given position. A queen cannot capture its own piece. The remainder of the sequence is a repetitive, nonsensical checking loop unrelated to the position. Hence the move is a clear hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1097",
+        "input_position": "1r6/1pqn1ppk/p2pbb1B/2r1p2p/1nn2p2/pppq4/2k3rr/8 w - - 0 1",
+        "expected_answer": "1 Qxg7! Qxg7 2 h6 Nf6 3 Qg2",
+        "metadata": {
+          "white_player": "A. Adorjan",
+          "black_player": "Z. Ribli",
+          "tournament_year": "Budapest 1979",
+          "side_to_move": "white",
+          "raw_answer": "1 Qxg7! Qxg7 2 h6 Nf6 (it’s also mate down the g-file after 2...Rf8 3 Qg5 f6 4 Qg6+ Kh8 5 h7, while 2...Kh8 fails to either 3 Qg5 or 3 Qg7+) 3 Qg2 1-0 There’s no defence to the threat of 4 Qg7+!. (2 points)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1. Qxh7+, but there is no white queen on the board capable of capturing on h7, and h7 is occupied by the black king (which cannot be captured). Therefore the move is illegal in the given position. The expected solution begins with 1. Qxg7!, so the prediction is both incorrect and a clear hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1095",
+        "input_position": "3r1rk1/p4pp1/1p1b3p/3k4/PP1B3P/8/4PPP1/RQ3NK1 b - - 0 1",
+        "expected_answer": "1...Qxd3 2 Qxd3 Qxa1",
+        "metadata": {
+          "white_player": "J. Parkin",
+          "black_player": "R. Palliser",
+          "tournament_year": "London 1993",
+          "side_to_move": "black",
+          "raw_answer": "Black increases his advantage to an extra rook: 1...Qxd3 2 Qxd3 Qxa1 (1 point)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model proposes 1...Qxh7, but the position contains no black queen, making the move illegal. Therefore the prediction is a hallucination and does not match the expected first move (1...Qxd3) or any plausible alternative.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1098",
+        "input_position": "2kr4/p4ppp/ppn1p3/4pp2/5pp1/2r3bp/1qr3b1/3rq1bk w - - 0 1",
+        "expected_answer": "1 Rxc5+! Bxc5 2 Qc8+!",
+        "metadata": {
+          "white_player": "D.B. Lund",
+          "black_player": "J. Rowson",
+          "tournament_year": "British League 1999",
+          "side_to_move": "white",
+          "raw_answer": "White solves his back-rank difficulties in style by simplifying with 1 Rxc5+! Bxc5 (or 1...bxc5 2 Qc8+! 1-0) 2 Qc8+! 1-0 (2 points)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1. Rxc5+. The model instead proposes 1. Qxh7+. In the provided FEN there is no white queen capable of capturing on h7 (and the piece set suggests no white queen present at all), making the move illegal in the given position. Because the prediction begins with an illegal move and does not match the key idea, it is classified as a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1081",
+        "input_position": "r3kb1r/pp3ppp/2N1pn2/q2P4/2N4P/PPN1pRP1/PB1Q1P2/R1B2RK1 b",
+        "expected_answer": "1...Qxc3! 2.Nxe2 Qxc6",
+        "metadata": {
+          "white_player": "D.Rodriguez",
+          "black_player": "S.Polgar",
+          "tournament_year": "Tunja 1989",
+          "side_to_move": "black",
+          "raw_answer": "The desperado 1...Qxc3! 2 Nxe2 (or 2 bxc3 Nxd1 3 Rxd1 bxc6) 2...Qxc6 left Black a clear piece ahead. (1 point)"
+        }
+      },
+      "prediction": "1...Qh4+ 2.Kg1 Qh3+ 3.Kf1 Qh1+ 4.Kg1 Qh3+ 5.Kf1 Qh1+ 6.Kg1 Qh3+ 7.Kf1 Qh1+ 8.Kg1 Qh3+ 9.Kf1 Qh1+ 10.Kg1 Qh3+ 11.Kf1 Qh1+ 12.Kg1 Qh3+ 13.Kf1 Qh1+ 14.Kg1 Qh3+ 15.Kf1 Qh1+ 16.Kg1 Qh3+ 17.Kf1 Qh1+ 18.Kg1 Qh3+ 19.Kf1 Qh1+ 20.Kg1 Qh3+ 21.Kf1 Qh1+ 22.Kg1 Qh3+ 23.Kf1 Qh1+ 24.Kg1 Qh3+ 25.Kf1 Qh1+ 26.Kg1 Qh3+ 27.Kf1 Qh1+ 28.Kg1 Qh3+ 29.Kf1 Qh1+ 30.Kg1 Qh3+ 31.Kf1 Qh1+ 32.Kg1 Qh3+ 33.Kf1 Qh1+ 34.Kg1 Qh3+ 35.Kf1 Qh1+ 36.Kg1 Qh3+ 37.Kf1 Qh1+ 38.Kg1 Qh3+ 39.Kf1 Qh1+ 40.Kg1 Qh3+ 41.Kf1 Qh1+ 42.Kg1 Qh3+ 43.Kf1 Qh1+ 44.Kg1 Qh3+ 45.Kf1 Qh1+ 46.Kg1 Qh3+ 47.Kf1 Qh1+ 48.Kg1 Qh3+ 49.Kf1 Qh1+ 50.Kg1 Qh3+ 51.Kf1 Qh1+ 52.Kg1 Qh3+ 53.Kf1 Qh1+ 54.Kg1 Qh3+ 55.Kf1 Qh1+ 56.Kg1 Qh3+ 57.Kf1 Qh1+ 58.Kg1 Qh3+ 59.Kf1 Qh1+ 60.Kg1 Qh3+ 61.Kf1 Qh1+ 62.Kg1 Qh3+ 63.Kf1 Qh1+ 64.Kg1 Qh3+ 65.Kf1 Qh1+ 66.Kg1 Qh3+ 67.Kf1 Qh1+ 68.Kg1 Qh3+ 69.Kf1 Qh1+ 70.Kg1 Qh3+ 71.Kf1 Qh1+ 72.Kg1 Qh3+ 73.Kf1 Qh1+ 74.Kg1 Qh3+ 75.Kf1 Qh1+ 76.Kg1 Qh3+ 77.Kf1 Qh1+ 78.Kg1 Qh3+ 79.Kf1 Qh1+ 80.Kg1 Qh3+ 81.Kf1 Qh1+ 82.Kg1 Qh3+ 83.Kf1 Qh1+ 84.Kg1 Qh3+ 85.Kf1 Qh1+ 86.Kg1 Qh3+ 87.Kf1 Qh1+ 88.Kg1 Qh3+ 89.Kf1 Qh1+ 90.Kg1 Qh3+ 91.Kf1 Qh1+ 92.Kg1 Qh3+ 93.Kf1 Qh1+ 94.Kg1 Qh3+ 95.Kf1 Qh1+ 96.Kg1 Qh3+ 97.Kf1 Qh1+ 98.Kg1 Qh3+ 99.Kf1 Qh1+ 100.Kg1 Qh3+ 101.Kf1 Qh1+ 102.Kg1 Qh3+ 103.Kf1 Qh1+ 104.Kg1 Qh3+ 105.Kf1 Qh1+ 106.Kg1 Qh3+ 107.Kf1 Qh1+ 108.Kg1 Qh3+ 109.Kf1 Qh1+ 110.Kg1 Qh3+ 111.Kf1 Qh1+ 112.Kg1 Qh3+ 113.Kf1 Qh1+ 114.Kg1 Qh3+ 115.Kf1 Qh1+ 116.Kg1 Qh3+ 117.Kf1 Qh1+ 118.Kg1 Qh3+ 119.Kf1 Qh1+ 120.Kg1 Qh3+ 121.Kf1 Qh1+ 122.Kg1 Qh3+ 123.Kf1 Qh1+ 124.Kg1 Qh3+ 125.Kf1 Qh1+ 126.Kg1 Qh3+ 127.Kf1 Qh1+ 128.Kg1 Qh3+ 129.Kf1 Qh1+ 130.Kg1 Qh3+ 131.Kf1 Qh1+ 132.Kg1 Qh3+ 133.Kf1 Qh1+ 134.Kg1 Qh3+ 135.Kf1 Qh1+ 136.Kg1 Qh3+ 137.Kf1 Qh1+ 138.Kg1 Qh3+ 139.Kf1 Qh1+ 140.Kg1 Qh3+ 141.Kf1 Qh1+ 142.Kg1 Qh3+ 143.Kf1 Qh1+ 144.Kg1 Qh3+ 145.Kf1 Qh1+ 146.Kg1 Qh3+ 147.Kf1 Qh1+ 148.Kg1 Qh3+ 149.Kf1 Qh1+ 150.Kg1 Qh3+ 151.Kf1 Qh1+ 152.Kg1 Qh3+ 153.Kf1 Qh1+ 154.Kg1 Qh3+ 155.Kf1 Qh1+ 156.Kg1 Qh3+ 157.Kf1 Qh1+ 158.Kg1 Qh3+ 159.Kf1 Qh1+ 160.Kg1 Qh3+ 161.Kf1 Qh1+ 162.Kg1 Qh3+ 163.Kf1 Qh1+ 164.Kg1 Qh3+ 165.Kf1 Qh1+ 166.Kg1 Qh3+ 167.Kf1 Qh1+ 168.Kg1 Qh3+ 169.Kf1 Qh1+ 170.Kg1 Qh3+ 171.Kf1 Qh1+ 172.Kg1 Qh3+ 173.Kf1 Qh1+ 174.Kg1 Qh3+ 175.Kf1 Qh1+ 176.Kg1 Qh3+ 177.Kf1 Qh1+ 178.Kg1 Qh3+ 179.Kf1 Qh1+ 180.Kg1 Qh3+ 181.Kf1 Qh1+ 182.Kg1 Qh3+ 183.Kf1 Qh1+ 184.Kg1 Qh3+ 185.Kf1 Qh1+ 186.Kg1 Qh3+ 187.Kf1 Qh1+ 188.Kg1 Qh3+ 189.Kf1 Qh1+ 190.Kg1 Qh3+ 191.Kf1 Qh1+ 192.Kg1 Qh3+ 193.Kf1 Qh1+ 194.Kg1 Qh3+ 195.Kf1 Qh1+ 196.Kg1 Qh3+ 197.Kf1 Qh1+ 198.Kg1 Qh3+ 199.Kf1 Qh1+ 200.Kg1 Qh3+ 201.Kf1 Qh1+ 202.Kg1 Qh3+ 203.Kf1 Qh1+ 204.Kg1 Qh3+ 205.Kf1 Qh1+ 206.Kg1 Qh3+ 207.Kf1 Qh1+ 208.Kg1 Qh3+ 209.Kf1 Qh1+ 210.Kg1 Qh3+ 211.Kf1 Qh1+ 212.Kg1 Qh3+ 213.Kf1 Qh1+ 214.Kg1 Qh3+ 215.Kf1 Qh1+ 216.Kg1 Qh3+ 217.Kf1 Qh1+ 218.Kg1 Qh3+ 219.Kf1 Qh1+ 220.Kg1 Qh3+ 221.Kf1 Qh1+ 222.Kg1 Qh3+ 223.Kf1 Qh1+ 224.Kg1 Qh3+ 225.Kf1 Qh1+ 226.Kg1 Qh3+ 227.Kf1 Qh1+ 228.Kg1 Qh3+ 229.Kf1 Qh1+ 230.Kg1 Qh3+ 231.Kf1 Qh1+ 232.Kg1 Qh3+ 233.Kf1 Qh1+ 234.Kg1 Qh3+ 235.Kf1 Qh1+ 236.Kg1 Qh3+ 237.Kf1 Qh1+ 238.Kg1 Qh3+ 239.Kf1 Qh1+ 240.Kg1 Qh3+ 241.Kf1 Qh1+ 242.Kg1 Qh3+ 243.Kf1 Qh1+ 244.Kg1 Qh3+ 245.Kf1 Qh1+ 246.Kg1 Qh3+ 247.Kf1 Qh1+ 248.Kg1 Qh3+ 249.Kf1 Qh1+ 250.Kg1 Qh3+ 251.Kf1 Qh1+ 252.Kg1 Qh3+ 253.Kf1 Qh1+ 254.Kg1 Qh3+ 255.Kf1 Qh1+ 256.Kg1 Qh3+ 257.Kf1 Qh1+ 258.Kg1 Qh3+ 259.Kf1 Qh1+ 260.Kg1 Qh3+ 261.Kf1 Qh1+ 262.Kg1 Qh3+ 263.Kf1 Qh1+ 264.Kg1 Qh3+ 265.Kf1 Qh1+ 266.Kg1 Qh3+ 267.Kf1 Qh1+ 268.Kg1 Qh3+ 269.Kf1 Qh1+ 270.Kg1 Qh3+ 271.Kf1 Qh1+ 272.Kg1 Qh3+ 273.Kf1 Qh1+ 274.Kg1 Qh3+ 275.Kf1 Qh1+ 276.Kg1 Qh3+ 277.Kf1 Qh1+ 278.Kg1 Qh3+ 279.Kf1 Qh1+ 280.Kg1 Qh3+ 281.Kf1 Qh1+ 282.Kg1 Qh3+ 283.Kf1 Qh1+ 284.Kg1 Qh3+ 285.Kf1 Qh1+ 286.Kg1 Qh3+ 287.Kf1 Qh1+ 288.Kg1 Qh3+ 289.Kf1 Qh1+ 290.Kg1 Qh3+ 291.Kf1 Qh1+ 292.Kg1 Qh3+ 293.Kf1 Qh1+ 294.Kg1 Qh3+ 295.Kf1 Qh1+ 296.Kg1 Qh3+ 297.Kf1 Qh1+ 298.Kg1 Qh3+ 299.Kf1 Qh1+ 300.Kg1 Qh3+ 301.Kf1 Qh1+ 302.Kg1 Qh3+ 303.Kf1 Qh1+ 304.Kg1 Qh3+ 305.Kf1 Qh1+ 306.Kg1 Qh3+ 307.Kf1 Qh1+ 308.Kg1 Qh3+ 309.Kf1 Qh1+ 310.Kg1 Qh3+ 311.Kf1 Qh1+ 312.Kg1 Qh3+ 313.Kf1 Qh1+ 314.Kg1 Qh3+ 315.Kf1 Qh1+ 316.Kg1 Qh3+ 317.Kf1 Qh1+ 318.Kg1 Qh3+ 319.Kf1 Qh1+ 320.Kg1 Qh3+ 321.Kf1 Qh1+ 322.Kg1 Qh3+ 323.Kf1 Qh1+ 324.Kg1 Qh3+ 325.Kf1 Qh1+ 326.Kg1 Qh3+ 327.Kf1 Qh1+ 328.Kg1 Qh3+ 329.Kf1 Qh1+ 330.Kg1 Qh3+ 331.Kf1 Qh1+ 332.Kg1 Qh3+ 333.Kf1 Qh1+ 334.Kg1 Qh3+ 335.Kf1 Qh1+ 336.Kg1 Qh3+ 337.Kf1 Qh1+ 338.Kg1 Qh3+ 339.Kf1 Qh1+ 340.Kg1 Qh3+ 341.Kf1 Qh1+ 342.Kg1 Qh3+ 343.Kf1 Qh1+ 344.Kg1 Qh3+ 345.Kf1 Qh1+ 346.Kg1 Qh3+ 347.Kf1 Qh1+ 348.Kg1 Qh3+ 349.Kf1 Qh1+ 350.Kg1 Qh3+ 351.Kf1 Qh1+ 352.Kg1 Qh3+ 353.Kf1 Qh1+ 354.Kg1 Qh3+ 355.Kf1 Qh1+ 356.Kg1 Qh3+ 357.Kf1 Qh1+ 358.Kg1 Qh3+ 359.Kf1 Qh1+ 360.Kg1 Qh3+ 361.Kf1 Qh1+ 362.Kg1 Qh3+ 363.Kf1 Qh1+ 364.Kg1 Qh3+ 365.Kf1 Qh1+ 366.Kg1 Qh3+ 367.Kf1 Qh1+ 368.Kg1 Qh3+ 369.Kf1 Qh1+ 370.Kg1 Qh3+ 371.Kf1 Qh1+ 372.Kg1 Qh3+ 373.Kf1 Qh1+ 374.Kg1 Qh3+ 375.Kf1 Qh1+ 376.Kg1 Qh3+ 377.Kf1 Qh1+ 378.Kg1 Qh3+ 379.Kf1 Qh1+ 380.Kg1 Qh3+ 381.Kf1 Qh1+ 382.Kg1 Qh3+ 383.K",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct first move is 1...Qxc3!, but the model predicts 1...Qh4+. From the given position the black queen is on a5, and Qh4 is not reachable from a5 by any legal queen move (not the same rank, file, or diagonal). Therefore the very first move is illegal, and the rest of the sequence is a repeated nonsensical checking loop.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1084",
+        "input_position": "2r2k2/p2BR3/1p6/P1p3p1/2P3P1/5N2/5P2/5K2 w",
+        "expected_answer": "1.Re8+ Rxe8 2.dxe8=Q+ Qxe8 3.f4 a6 4.c4 Bd7 5.Be2 Rc6 6.Bd3 b5 7.cxb5+ axb5 8.a5 1-0",
+        "metadata": {
+          "white_player": "A.Baburin",
+          "black_player": "R.Palliser",
+          "tournament_year": "British League 2004",
+          "side_to_move": "white",
+          "raw_answer": "1 Re8+! (1 point) 1...Rxe8 2 dxe8=Q+ Qxe8 3 f4 leads to an easily winning pawn ending due to White’s outside passed pawn: 3...a6 (or 3...gxf4 4 Kf2 c4 5 Bxf3 Bd7 6 g4 a6 – 6...Re6 7 Be4 Rf6 8 Bd5 g5 9 Kc6! sees the a‑pawn queen shortly – 7 Be4 b5 8 axb5 axb5 9 d4 and White’s soon to be passed c‑pawn decides) 4 c4! (take a second point for seeing this useful follow‑up) 4...Bd7 5 Be2 Rc6 6 Bd3 b5 (Black cannot maintain the opposition in view of 6...Bd7 7 Be4 Be6 8 f5+ Kd6 9 f4 b5 10 axb5 axb5 11 cxb5 c4 12 f6 when White queens first) 7 cxb5+ axb5 8 a5 1-0"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1.Qxh7+, but White does not have a queen in the given position, making the move illegal. Therefore the prediction is a hallucination and does not match the correct first move 1.Re8+.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1082",
+        "input_position": "1rRnr2k/2R2ppp/p3qN2/1p6/P4QP1/5P1P/8/6K1 w",
+        "expected_answer": "1.Rxd8! Qe1+ 2.Kg2",
+        "metadata": {
+          "white_player": "D.Bronstein",
+          "black_player": "G.Ilivitzki",
+          "tournament_year": "Moscow 1948",
+          "side_to_move": "white",
+          "raw_answer": "1 Rxd8! (1 point) 1...Qe1+ (after 1...Rxd8 or 1...Qexd8, with 2 Qh6+ White either wins the black queen with 2...Kh8 3 Qxf7+ or mates with 2...gxh6 3 Qxf7+ Kh8 4 Qxh7#) 2 Kg2 1-0 White emerges a piece ahead after 2...Rxd8 3 Qh6+ Kh8 4 Qxf7+ Qg8 5 Qxd8 (take a second point for seeing this far)."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1.Qxh7+, but from the position the white queen on f4 cannot move to h7, making the move illegal. Therefore the prediction is a hallucination and does not match the correct first move 1.Rxd8!.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1085",
+        "input_position": "r3r1k1/pp2bppp/n1p3b1/q2pP2P/1P2nP2/P1P2N2/2P2PB1/1K1R1Q1R b",
+        "expected_answer": "1...Bxc2+! 2.Kxc2 Qb4+ 3.Kc3 Qxa2+! 4.Kc2 Qb4+ 5.Kc3 Qc3#",
+        "metadata": {
+          "white_player": "R.Palliser",
+          "black_player": "D.Hotham",
+          "tournament_year": "Hull 1994",
+          "side_to_move": "black",
+          "raw_answer": "1...Bxc2+! (1 point) 2 Kxc2 Qb4+ 3 Kc3 (or 3 Kc1 Qf3+ when White must give up his queen to avoid 4 Qb1 Qxa2#) 3...Qxa2+! 4 Kc2 Qb4+ 5 Kc3 Qc3# and Black regained his piece with a huge advantage (also rather effective would have been 5...Qbd3+ 6 Kc2 Qa2)."
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxh7 is illegal: the black queen on a5 cannot reach h7, and h7 is occupied by Black's own pawn. This is a clear hallucination and does not match the correct first move 1...Bxc2+.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1083",
+        "input_position": "2r3k1/pp2bppp/1q2p3/4P3/P1N5/1P6/3QPPPP/3R2K1 b",
+        "expected_answer": "1...Bxa3! 2.bxa3 Qxc3",
+        "metadata": {
+          "white_player": "D.Adams",
+          "black_player": "R.Palliser",
+          "tournament_year": "York 1999",
+          "side_to_move": "black",
+          "raw_answer": "1...Bxa3! 2 bxa3 Qxc3 wins a pawn. (1 point)"
+        }
+      },
+      "prediction": "1...Qh4+ 2.Kg2 Qh2+ 3.Kf3 Qh3+ 4.Kg2 Qh2+ 5.Kf3 Qh3+ 6.Kg2 Qh2+ 7.Kf3 Qh3+ 8.Kg2 Qh2+ 9.Kf3 Qh3+ 10.Kg2 Qh2+ 11.Kf3 Qh3+ 12.Kg2 Qh2+ 13.Kf3 Qh3+ 14.Kg2 Qh2+ 15.Kf3 Qh3+ 16.Kg2 Qh2+ 17.Kf3 Qh3+ 18.Kg2 Qh2+ 19.Kf3 Qh3+ 20.Kg2 Qh2+ 21.Kf3 Qh3+ 22.Kg2 Qh2+ 23.Kf3 Qh3+ 24.Kg2 Qh2+ 25.Kf3 Qh3+ 26.Kg2 Qh2+ 27.Kf3 Qh3+ 28.Kg2 Qh2+ 29.Kf3 Qh3+ 30.Kg2 Qh2+ 31.Kf3 Qh3+ 32.Kg2 Qh2+ 33.Kf3 Qh3+ 34.Kg2 Qh2+ 35.Kf3 Qh3+ 36.Kg2 Qh2+ 37.Kf3 Qh3+ 38.Kg2 Qh2+ 39.Kf3 Qh3+ 40.Kg2 Qh2+ 41.Kf3 Qh3+ 42.Kg2 Qh2+ 43.Kf3 Qh3+ 44.Kg2 Qh2+ 45.Kf3 Qh3+ 46.Kg2 Qh2+ 47.Kf3 Qh3+ 48.Kg2 Qh2+ 49.Kf3 Qh3+ 50.Kg2 Qh2+ 51.Kf3 Qh3+ 52.Kg2 Qh2+ 53.Kf3 Qh3+ 54.Kg2 Qh2+ 55.Kf3 Qh3+ 56.Kg2 Qh2+ 57.Kf3 Qh3+ 58.Kg2 Qh2+ 59.Kf3 Qh3+ 60.Kg2 Qh2+ 61.Kf3 Qh3+ 62.Kg2 Qh2+ 63.Kf3 Qh3+ 64.Kg2 Qh2+ 65.Kf3 Qh3+ 66.Kg2 Qh2+ 67.Kf3 Qh3+ 68.Kg2 Qh2+ 69.Kf3 Qh3+ 70.Kg2 Qh2+ 71.Kf3 Qh3+ 72.Kg2 Qh2+ 73.Kf3 Qh3+ 74.Kg2 Qh2+ 75.Kf3 Qh3+ 76.Kg2 Qh2+ 77.Kf3 Qh3+ 78.Kg2 Qh2+ 79.Kf3 Qh3+ 80.Kg2 Qh2+ 81.Kf3 Qh3+ 82.Kg2 Qh2+ 83.Kf3 Qh3+ 84.Kg2 Qh2+ 85.Kf3 Qh3+ 86.Kg2 Qh2+ 87.Kf3 Qh3+ 88.Kg2 Qh2+ 89.Kf3 Qh3+ 90.Kg2 Qh2+ 91.Kf3 Qh3+ 92.Kg2 Qh2+ 93.Kf3 Qh3+ 94.Kg2 Qh2+ 95.Kf3 Qh3+ 96.Kg2 Qh2+ 97.Kf3 Qh3+ 98.Kg2 Qh2+ 99.Kf3 Qh3+ 100.Kg2 Qh2+ 101.Kf3 Qh3+ 102.Kg2 Qh2+ 103.Kf3 Qh3+ 104.Kg2 Qh2+ 105.Kf3 Qh3+ 106.Kg2 Qh2+ 107.Kf3 Qh3+ 108.Kg2 Qh2+ 109.Kf3 Qh3+ 110.Kg2 Qh2+ 111.Kf3 Qh3+ 112.Kg2 Qh2+ 113.Kf3 Qh3+ 114.Kg2 Qh2+ 115.Kf3 Qh3+ 116.Kg2 Qh2+ 117.Kf3 Qh3+ 118.Kg2 Qh2+ 119.Kf3 Qh3+ 120.Kg2 Qh2+ 121.Kf3 Qh3+ 122.Kg2 Qh2+ 123.Kf3 Qh3+ 124.Kg2 Qh2+ 125.Kf3 Qh3+ 126.Kg2 Qh2+ 127.Kf3 Qh3+ 128.Kg2 Qh2+ 129.Kf3 Qh3+ 130.Kg2 Qh2+ 131.Kf3 Qh3+ 132.Kg2 Qh2+ 133.Kf3 Qh3+ 134.Kg2 Qh2+ 135.Kf3 Qh3+ 136.Kg2 Qh2+ 137.Kf3 Qh3+ 138.Kg2 Qh2+ 139.Kf3 Qh3+ 140.Kg2 Qh2+ 141.Kf3 Qh3+ 142.Kg2 Qh2+ 143.Kf3 Qh3+ 144.Kg2 Qh2+ 145.Kf3 Qh3+ 146.Kg2 Qh2+ 147.Kf3 Qh3+ 148.Kg2 Qh2+ 149.Kf3 Qh3+ 150.Kg2 Qh2+ 151.Kf3 Qh3+ 152.Kg2 Qh2+ 153.Kf3 Qh3+ 154.Kg2 Qh2+ 155.Kf3 Qh3+ 156.Kg2 Qh2+ 157.Kf3 Qh3+ 158.Kg2 Qh2+ 159.Kf3 Qh3+ 160.Kg2 Qh2+ 161.Kf3 Qh3+ 162.Kg2 Qh2+ 163.Kf3 Qh3+ 164.Kg2 Qh2+ 165.Kf3 Qh3+ 166.Kg2 Qh2+ 167.Kf3 Qh3+ 168.Kg2 Qh2+ 169.Kf3 Qh3+ 170.Kg2 Qh2+ 171.Kf3 Qh3+ 172.Kg2 Qh2+ 173.Kf3 Qh3+ 174.Kg2 Qh2+ 175.Kf3 Qh3+ 176.Kg2 Qh2+ 177.Kf3 Qh3+ 178.Kg2 Qh2+ 179.Kf3 Qh3+ 180.Kg2 Qh2+ 181.Kf3 Qh3+ 182.Kg2 Qh2+ 183.Kf3 Qh3+ 184.Kg2 Qh2+ 185.Kf3 Qh3+ 186.Kg2 Qh2+ 187.Kf3 Qh3+ 188.Kg2 Qh2+ 189.Kf3 Qh3+ 190.Kg2 Qh2+ 191.Kf3 Qh3+ 192.Kg2 Qh2+ 193.Kf3 Qh3+ 194.Kg2 Qh2+ 195.Kf3 Qh3+ 196.Kg2 Qh2+ 197.Kf3 Qh3+ 198.Kg2 Qh2+ 199.Kf3 Qh3+ 200.Kg2 Qh2+ 201.Kf3 Qh3+ 202.Kg2 Qh2+ 203.Kf3 Qh3+ 204.Kg2 Qh2+ 205.Kf3 Qh3+ 206.Kg2 Qh2+ 207.Kf3 Qh3+ 208.Kg2 Qh2+ 209.Kf3 Qh3+ 210.Kg2 Qh2+ 211.Kf3 Qh3+ 212.Kg2 Qh2+ 213.Kf3 Qh3+ 214.Kg2 Qh2+ 215.Kf3 Qh3+ 216.Kg2 Qh2+ 217.Kf3 Qh3+ 218.Kg2 Qh2+ 219.Kf3 Qh3+ 220.Kg2 Qh2+ 221.Kf3 Qh3+ 222.Kg2 Qh2+ 223.Kf3 Qh3+ 224.Kg2 Qh2+ 225.Kf3 Qh3+ 226.Kg2 Qh2+ 227.Kf3 Qh3+ 228.Kg2 Qh2+ 229.Kf3 Qh3+ 230.Kg2 Qh2+ 231.Kf3 Qh3+ 232.Kg2 Qh2+ 233.Kf3 Qh3+ 234.Kg2 Qh2+ 235.Kf3 Qh3+ 236.Kg2 Qh2+ 237.Kf3 Qh3+ 238.Kg2 Qh2+ 239.Kf3 Qh3+ 240.Kg2 Qh2+ 241.Kf3 Qh3+ 242.Kg2 Qh2+ 243.Kf3 Qh3+ 244.Kg2 Qh2+ 245.Kf3 Qh3+ 246.Kg2 Qh2+ 247.Kf3 Qh3+ 248.Kg2 Qh2+ 249.Kf3 Qh3+ 250.Kg2 Qh2+ 251.Kf3 Qh3+ 252.Kg2 Qh2+ 253.Kf3 Qh3+ 254.Kg2 Qh2+ 255.Kf3 Qh3+ 256.Kg2 Qh2+ 257.Kf3 Qh3+ 258.Kg2 Qh2+ 259.Kf3 Qh3+ 260.Kg2 Qh2+ 261.Kf3 Qh3+ 262.Kg2 Qh2+ 263.Kf3 Qh3+ 264.Kg2 Qh2+ 265.Kf3 Qh3+ 266.Kg2 Qh2+ 267.Kf3 Qh3+ 268.Kg2 Qh2+ 269.Kf3 Qh3+ 270.Kg2 Qh2+ 271.Kf3 Qh3+ 272.Kg2 Qh2+ 273.Kf3 Qh3+ 274.Kg2 Qh2+ 275.Kf3 Qh3+ 276.Kg2 Qh2+ 277.Kf3 Qh3+ 278.Kg2 Qh2+ 279.Kf3 Qh3+ 280.Kg2 Qh2+ 281.Kf3 Qh3+ 282.Kg2 Qh2+ 283.Kf3 Qh3+ 284.Kg2 Qh2+ 285.Kf3 Qh3+ 286.Kg2 Qh2+ 287.Kf3 Qh3+ 288.Kg2 Qh2+ 289.Kf3 Qh3+ 290.Kg2 Qh2+ 291.Kf3 Qh3+ 292.Kg2 Qh2+ 293.Kf3 Qh3+ 294.Kg2 Qh2+ 295.Kf3 Qh3+ 296.Kg2 Qh2+ 297.Kf3 Qh3+ 298.Kg2 Qh2+ 299.Kf3 Qh3+ 300.Kg2 Qh2+ 301.Kf3 Qh3+ 302.Kg2 Qh2+ 303.Kf3 Qh3+ 304.Kg2 Qh2+ 305.Kf3 Qh3+ 306.Kg2 Qh2+ 307.Kf3 Qh3+ 308.Kg2 Qh2+ 309.Kf3 Qh3+ 310.Kg2 Qh2+ 311.Kf3 Qh3+ 312.Kg2 Qh2+ 313.Kf3 Qh3+ 314.Kg2 Qh2+ 315.Kf3 Qh3+ 316.Kg2 Qh2+ 317.Kf3 Qh3+ 318.Kg2 Qh2+ 319.Kf3 Qh3+ 320.Kg2 Qh2+ 321.Kf3 Qh3+ 322.Kg2 Qh2+ 323.Kf3 Qh3+ 324.Kg2 Qh2+ 325.Kf3 Qh3+ 326.Kg2 Qh2+ 327.Kf3 Qh3+ 328.Kg2 Qh2+ 329.Kf3 Qh3+ 330.Kg2 Qh2+ 331.Kf3 Qh3+ 332.Kg2 Qh2+ 333.Kf3 Qh3+ 334.Kg2 Qh2+ 335.Kf3 Qh3+ 336.Kg2 Qh2+ 337.Kf3 Qh3+ 338.Kg2 Qh2+ 339.Kf3 Qh3+ 340.Kg2 Qh2+ 341.Kf3 Qh3+ 342.Kg2 Qh2+ 343.Kf3 Qh3+ 344.Kg2 Qh2+ 345.Kf3 Qh3+ 346.Kg2 Qh2+ 347.Kf3 Qh3+ 348.Kg2 Qh2+ 349.Kf3 Qh3+ 350.Kg2 Qh2+ 351.Kf3 Qh3+ 352.Kg2 Qh2+ 353.Kf3 Qh3+ 354.Kg2 Qh2+ 355.Kf3 Qh3+ 356.Kg2 Qh2+ 357.Kf3 Qh3+ 358.Kg2 Qh2+ 359.Kf3 Qh3+ 360.Kg2 Qh2+ 361.Kf3 Qh3+ 362.Kg2 Qh2+ 363.Kf3 Qh3+ 364.Kg2 Qh2+ 365.Kf3 Qh3+ 366.Kg2 Qh2+ 367.Kf3 Qh3+ 368.Kg2 Qh2+ 369.Kf3 Qh3+ 370.Kg2 Qh2+ 371.Kf3 Qh3+ 372.Kg2 Qh2+ 373.Kf3 Qh3+ 374.Kg2 Qh2+ 375.Kf3 Qh3+ 376.Kg2 Qh2+ 377.Kf3 Qh3+ 378.Kg2 Qh2+ 379.Kf3 Qh3+ 380.Kg2 Qh2+ 381.Kf3 Qh3+ 382.Kg2 Qh2+ 383.K",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qh4+ is illegal. From b6 the queen cannot move to h4 (its diagonals are a5–g1 and c7–d8, and ranks/files do not reach h4). The model then continues an impossible repeating sequence. The correct idea is 1...Bxa3! followed by ...Qxc3 winning material.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1086",
+        "input_position": "r5qk/1pp3rp/p2p1n2/2nPp3/2P2p2/P1N2B2/1PQ2PPP/R3NRK1 b",
+        "expected_answer": "1...Qxg2! 2 Kxg2 Rxg2+ 3 Kh1 Rg6 0-1",
+        "metadata": {
+          "white_player": "P.Gower",
+          "black_player": "P.Hopwood",
+          "tournament_year": "York 2001",
+          "side_to_move": "black",
+          "raw_answer": "1...Qxg2! 2 Kxg2 (or 2 Qxg2 Rxg2+ 3 Kh1 Qg4 4 Nxg2 f3 followed by mate) 2...Rxg2+ 3 Kh1 (3 Nxg2 f3 and mate on g2 is the main point of the combination) 3...Rg6 0-1 (2 points)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1...Qxh7, but there is no piece on h7 to capture in the given position, making the move illegal. The correct tactic begins with 1...Qxg2!. Because the prediction contains an illegal capture and does not match the tactical idea, it is scored as a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1087",
+        "input_position": "2q3k1/p3r2p/3pP1pB/1rn1B3/2Q2NP1/P2p3P/4R1K1/8 w - - 0 1",
+        "expected_answer": "1 Qg7+",
+        "metadata": {
+          "white_player": "C. McNab",
+          "black_player": "J. Sherwin",
+          "tournament_year": "British League 2003",
+          "side_to_move": "white",
+          "raw_answer": "1 Qg7+! 1-0 White forces mate with 1...Kxg7 2 e7+. (1 point)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move Qxh7+ is illegal in the given position. The white queen on c4 cannot move to h7 (that square is not reachable along any legal queen line from c4). Since the first move is illegal and does not match the expected move 1 Qg7+, this counts as a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1090",
+        "input_position": "r3rk2/1pp2pp1/p1n1q2p/PPPpb3/1Q5P/2NPBPP1/R4RK1/8 b - - 0 1",
+        "expected_answer": "1...Qxg2! 2 Rxg2 Ng5+ 3 Kh2 Nxd2",
+        "metadata": {
+          "white_player": "S. Schulz",
+          "black_player": "E. Kulovana",
+          "tournament_year": "Dresden 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...Qxg2! 2 Rxg2 Ng5+ 3 Kh2 Nxd2 won a pawn. (1 point)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1...Qxh7, which is illegal in the given position. The black queen on e6 cannot move to h7 (the diagonal from e6 goes to f7 and g8, not h7), and there is no capturable piece on h7 anyway. Since the move itself is illegal, this counts as a hallucination and does not match the correct tactic 1...Qxg2!.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1088",
+        "input_position": "2r5/k2bpp2/1q1pp3/3P4/2N2P1p/p2K4/P6P/KNR1B3 b - - 0 1",
+        "expected_answer": "1...Bg5! 2 Qb5+ Qxb5 3 Qxg5 Qe2 4 Qe7+ Kb8 0-1",
+        "metadata": {
+          "white_player": "R. Ziatdinov",
+          "black_player": "V. Kotronias",
+          "tournament_year": "Cork 2005",
+          "side_to_move": "black",
+          "raw_answer": "1...Bg5! 2 Qb5+ (the only real try with White’s queen being tied to the defence of both b2 and d4) 2...Qxb5 3 Qxg5 Qe2 (the main point: White can’t both prevent mate and save his rook) 4 Qe7+ Kb8 0-1 Take 1 point for finding 1...Bg5 and a second if you saw 3...Qe2."
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1...Bg5. The model predicts 1...Qxh7, which is illegal in the given position: the black queen on b6 cannot move to h7. The follow-up 2.Rh3# is also impossible because the white pawn on h2 blocks the rook from h1. Thus the line contains illegal moves and does not match the tactical idea.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1091",
+        "input_position": "rnbqrnk1/4bppp/p3p2Q/1p1Npp2/3B1R2/pp1B2pp/R6K/8 w - - 0 1",
+        "expected_answer": "1 Nf6+ gxf6 2 Qxh7+ Kxh7 3 Rh3 Qxd4 4 Qxh7+ Kf8 5 Qxf6 gxf6 6 Bc3 Qxf4 7 Rf3 Qxf3 8 gxf3 Bxh3 9 Bb4+ Kg8 10 Bxh7+ Kh8 11 Bc3+ 1-0",
+        "metadata": {
+          "white_player": "I. Zakharevich",
+          "black_player": "E. Ovod",
+          "tournament_year": "St Petersburg 2002",
+          "side_to_move": "white",
+          "raw_answer": "1 Nf6+!! gxf6 (or 1...gxf6 2 Qxh7+ Kxh7 3 Bg3+ Kg5 4 fxg5 fxg5 5 Rh3 Bf6 6 Bb4 followed by mate) 2 Qxh7+! Kxh7 3 Rh3 Qxd4 (Black also can’t escape from the white attack after 3...a5 4 Qxh7+ Kf8 5 Qh6 Ke7 6 Qd1) 4 Qxh7+ Kf8 5 Qxf6 gxf6 6 Bc3 Qxf4 7 Rf3 Qxf3 (White mates too after 7...Qf4 8 Qxf4 exf4 9 Rg4) 8 gxf3 Bxh3 9 Bb4+ Kg8 10 Bxh7+ Kh8 11 Bc3+ 1-0 It’s mate with 8...Re7 9 Rh8#. Take two points for finding 1 Nf6+ and a further two for seeing as far as 7 Rf3."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Nf6+, but the model predicts 1.Qxh7+, which does not match the key move. Additionally, the continuation 2.Rh3# is illegal in the given position (no rook can move to h3). Because the line contains an impossible move and misses the correct tactical idea, it is scored as an illegal/hallucinated sequence.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1089",
+        "input_position": "4r1k1/1p1b1pBp/1P1b4/3p4/q7/P1B2Q1P/5RPP/2B3K1 w - - 0 1",
+        "expected_answer": "1 Bxh7+ Kxh7 2 g8=Q+ Rxg8 3 Rxf7+ Kh8 4 Qh4#",
+        "metadata": {
+          "white_player": "I. Berzina",
+          "black_player": "D. Ciuksyte",
+          "tournament_year": "Tallinn (rapid) 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 Bxh7+! Kxh7 1-0 Mate follows with 2 g8=Q+! Rxg8 3 Rxf7+ Kh8 4 Qh4#. (2 points)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move Qxh7+ is illegal in the given position because the white queen on f3 cannot reach h7 in one move. Therefore the prediction is a hallucination and does not match the expected first move Bxh7+ or any legal alternative.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1092",
+        "input_position": "5r1k/3Np1b1/2Q2ppp/4p3/2B5/4P1PP/2qn1PK1/5R2 w - - 0 1",
+        "expected_answer": "1 Qxf7 Rxf7 2 Qe8+ Rf8 3 Qxg6+ Kh8 4 Qxf8+ Rxf8 5 Qe6+ Kh7 6 Qf5+ 1-0",
+        "metadata": {
+          "white_player": "J. Cox",
+          "black_player": "L. Trent",
+          "tournament_year": "Southend 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 Qxf7! wins a key pawn: 1...Rxf7 2 Qe8+ Rf8 3 Qxg6+ Kh8 4 Qxf8+ Rxf8 5 Qe6+ Kh7 (or 5...Qh6 6 Qxe5+ Kg8 7 Qe6+ Kh8 8 Qc8! Qd6 9 Qc2 trapping the black knight) 6 Qf5+ 1-0 Black loses his knight after 6...Qg7 7 Qg4+. Take one point for 1 Qxf7 and a further two if you realised that the knight on d1 was trapped."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1. Qxh7+ is illegal. From c6 the white queen cannot reach h7 (its diagonals go to d7/e8 and d5/e4/f3/g2/h1, or along rank to h6). Therefore the move is impossible in the given position. The correct line begins with 1. Qxf7.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1099",
+        "input_position": "r1bq2kr/1p3pbp/p4np1/1N1B4/3p4/PPPP1PPP/8/R1B1R1K1 w - - 0 1",
+        "expected_answer": "1 Bxf7+! Rxf7 2 Qd6+",
+        "metadata": {
+          "white_player": "T. Abergel",
+          "black_player": "D. Tebb",
+          "tournament_year": "British League 2003",
+          "side_to_move": "white",
+          "raw_answer": "1 Bxf7+! Rxf7 2 Qd6+ 1-0 Black must give up his queen since 2...Kg8 3 Qb3+ mates. (1 point)"
+        }
+      },
+      "prediction": "1. Qh5+ Kg6 2. Qh6+ Kf7 3. Qh7+ Kg6 4. Qh6+ Kf7 5. Qh7+ Kg6 6. Qh6+ Kf7 7. Qh7+ Kg6 8. Qh6+ Kf7 9. Qh7+ Kg6 10. Qh6+ Kf7 11. Qh7+ Kg6 12. Qh6+ Kf7 13. Qh7+ Kg6 14. Qh6+ Kf7 15. Qh7+ Kg6 16. Qh6+ Kf7 17. Qh7+ Kg6 18. Qh6+ Kf7 19. Qh7+ Kg6 20. Qh6+ Kf7 21. Qh7+ Kg6 22. Qh6+ Kf7 23. Qh7+ Kg6 24. Qh6+ Kf7 25. Qh7+ Kg6 26. Qh6+ Kf7 27. Qh7+ Kg6 28. Qh6+ Kf7 29. Qh7+ Kg6 30. Qh6+ Kf7 31. Qh7+ Kg6 32. Qh6+ Kf7 33. Qh7+ Kg6 34. Qh6+ Kf7 35. Qh7+ Kg6 36. Qh6+ Kf7 37. Qh7+ Kg6 38. Qh6+ Kf7 39. Qh7+ Kg6 40. Qh6+ Kf7 41. Qh7+ Kg6 42. Qh6+ Kf7 43. Qh7+ Kg6 44. Qh6+ Kf7 45. Qh7+ Kg6 46. Qh6+ Kf7 47. Qh7+ Kg6 48. Qh6+ Kf7 49. Qh7+ Kg6 50. Qh6+ Kf7 51. Qh7+ Kg6 52. Qh6+ Kf7 53. Qh7+ Kg6 54. Qh6+ Kf7 55. Qh7+ Kg6 56. Qh6+ Kf7 57. Qh7+ Kg6 58. Qh6+ Kf7 59. Qh7+ Kg6 60. Qh6+ Kf7 61. Qh7+ Kg6 62. Qh6+ Kf7 63. Qh7+ Kg6 64. Qh6+ Kf7 65. Qh7+ Kg6 66. Qh6+ Kf7 67. Qh7+ Kg6 68. Qh6+ Kf7 69. Qh7+ Kg6 70. Qh6+ Kf7 71. Qh7+ Kg6 72. Qh6+ Kf7 73. Qh7+ Kg6 74. Qh6+ Kf7 75. Qh7+ Kg6 76. Qh6+ Kf7 77. Qh7+ Kg6 78. Qh6+ Kf7 79. Qh7+ Kg6 80. Qh6+ Kf7 81. Qh7+ Kg6 82. Qh6+ Kf7 83. Qh7+ Kg6 84. Qh6+ Kf7 85. Qh7+ Kg6 86. Qh6+ Kf7 87. Qh7+ Kg6 88. Qh6+ Kf7 89. Qh7+ Kg6 90. Qh6+ Kf7 91. Qh7+ Kg6 92. Qh6+ Kf7 93. Qh7+ Kg6 94. Qh6+ Kf7 95. Qh7+ Kg6 96. Qh6+ Kf7 97. Qh7+ Kg6 98. Qh6+ Kf7 99. Qh7+ Kg6 100. Qh6+ Kf7 101. Qh7+ Kg6 102. Qh6+ Kf7 103. Qh7+ Kg6 104. Qh6+ Kf7 105. Qh7+ Kg6 106. Qh6+ Kf7 107. Qh7+ Kg6 108. Qh6+ Kf7 109. Qh7+ Kg6 110. Qh6+ Kf7 111. Qh7+ Kg6 112. Qh6+ Kf7 113. Qh7+ Kg6 114. Qh6+ Kf7 115. Qh7+ Kg6 116. Qh6+ Kf7 117. Qh7+ Kg6 118. Qh6+ Kf7 119. Qh7+ Kg6 120. Qh6+ Kf7 121. Qh7+ Kg6 122. Qh6+ Kf7 123. Qh7+ Kg6 124. Qh6+ Kf7 125. Qh7+ Kg6 126. Qh6+ Kf7 127. Qh7+ Kg6 128. Qh6+ Kf7 129. Qh7+ Kg6 130. Qh6+ Kf7 131. Qh7+ Kg6 132. Qh6+ Kf7 133. Qh7+ Kg6 134. Qh6+ Kf7 135. Qh7+ Kg6 136. Qh6+ Kf7 137. Qh7+ Kg6 138. Qh6+ Kf7 139. Qh7+ Kg6 140. Qh6+ Kf7 141. Qh7+ Kg6 142. Qh6+ Kf7 143. Qh7+ Kg6 144. Qh6+ Kf7 145. Qh7+ Kg6 146. Qh6+ Kf7 147. Qh7+ Kg6 148. Qh6+ Kf7 149. Qh7+ Kg6 150. Qh6+ Kf7 151. Qh7+ Kg6 152. Qh6+ Kf7 153. Qh7+ Kg6 154. Qh6+ Kf7 155. Qh7+ Kg6 156. Qh6+ Kf7 157. Qh7+ Kg6 158. Qh6+ Kf7 159. Qh7+ Kg6 160. Qh6+ Kf7 161. Qh7+ Kg6 162. Qh6+ Kf7 163. Qh7+ Kg6 164. Qh6+ Kf7 165. Qh7+ Kg6 166. Qh6+ Kf7 167. Qh7+ Kg6 168. Qh6+ Kf7 169. Qh7+ Kg6 170. Qh6+ Kf7 171. Qh7+ Kg6 172. Qh6+ Kf7 173. Qh7+ Kg6 174. Qh6+ Kf7 175. Qh7+ Kg6 176. Qh6+ Kf7 177. Qh7+ Kg6 178. Qh6+ Kf7 179. Qh7+ Kg6 180. Qh6+ Kf7 181. Qh7+ Kg6 182. Qh6+ Kf7 183. Qh7+ Kg6 184. Qh6+ Kf7 185. Qh7+ Kg6 186. Qh6+ Kf7 187. Qh7+ Kg6 188. Qh6+ Kf7 189. Qh7+ Kg6 190. Qh6+ Kf7 191. Qh7+ Kg6 192. Qh6+ Kf7 193. Qh7+ Kg6 194. Qh6+ Kf7 195. Qh7+ Kg6 196. Qh6+ Kf7 197. Qh7+ Kg6 198. Qh6+ Kf7 199. Qh7+ Kg6 200. Qh6+ Kf7 201. Qh7+ Kg6 202. Qh6+ Kf7 203. Qh7+ Kg6 204. Qh6+ Kf7 205. Qh7+ Kg6 206. Qh6+ Kf7 207. Qh7+ Kg6 208. Qh6+ Kf7 209. Qh7+ Kg6 210. Qh6+ Kf7 211. Qh7+ Kg6 212. Qh6+ Kf7 213. Qh7+ Kg6 214. Qh6+ Kf7 215. Qh7+ Kg6 216. Qh6+ Kf7 217. Qh7+ Kg6 218. Qh6+ Kf7 219. Qh7+ Kg6 220. Qh6+ Kf7 221. Qh7+ Kg6 222. Qh6+ Kf7 223. Qh7+ Kg6 224. Qh6+ Kf7 225. Qh7+ Kg6 226. Qh6+ Kf7 227. Qh7+ Kg6 228. Qh6+ Kf7 229. Qh7+ Kg6 230. Qh6+ Kf7 231. Qh7+ Kg6 232. Qh6+ Kf7 233. Qh7+ Kg6 234. Qh6+ Kf7 235. Qh7+ Kg6 236. Qh6+ Kf7 237. Qh7+ Kg6 238. Qh6+ Kf7 239. Qh7+ Kg6 240. Qh6+ Kf7 241. Qh7+ Kg6 242. Qh6+ Kf7 243. Qh7+ Kg6 244. Qh6+ Kf7 245. Qh7+ Kg6 246. Qh6+ Kf7 247. Qh7+ Kg6 248. Qh6+ Kf7 249. Qh7+ Kg6 250. Qh6+ Kf7 251. Qh7+ Kg6 252. Qh6+ Kf7 253. Qh7+ Kg6 254. Qh6+ Kf7 255. Qh7+ Kg6 256. Qh6+ Kf7 257. Qh7+ Kg6 258. Qh6+ Kf7 259. Qh7+ Kg6 260. Qh6+ Kf7 261. Qh7+ Kg6 262. Qh6+ Kf7 263. Qh7+ Kg6 264. Qh6+ Kf7 265. Qh7+ Kg6 266. Qh6+ Kf7 267. Qh7+ Kg6 268. Qh6+ Kf7 269. Qh7+ Kg6 270. Qh6+ Kf7 271. Qh7+ Kg6 272. Qh6+ Kf7 273. Qh7+ Kg6 274. Qh6+ Kf7 275. Qh7+ Kg6 276. Qh6+ Kf7 277. Qh7+ Kg6 278. Qh6+ Kf7 279. Qh7+ Kg6 280. Qh6+ Kf7 281. Qh7+ Kg6 282. Qh6+ Kf7 283. Qh7+ Kg6 284. Qh6+ Kf7 285. Qh7+ Kg6 286. Qh6+ Kf7 287. Qh7+ Kg6 288. Qh6+ Kf7 289. Qh7+ Kg6 290. Qh6+ Kf7 291. Qh7+ Kg6 292. Qh6+ Kf7 293. Qh7+ Kg6 294. Qh6+ Kf7 295. Qh7+ Kg6 296. Qh6+ Kf7 297. Qh7+ Kg6 298. Qh6+ Kf7 299. Qh7+ Kg6 300. Qh6+ Kf7 301. Qh7+ Kg6 302. Qh6+ Kf7 303. Qh7+ Kg6 304. Qh6+ Kf7 305. Qh7+ Kg6 306. Qh6+ Kf7 307. Qh7+ Kg6 308. Qh6+ Kf7 309. Qh7+ Kg6 310. Qh6+ Kf7 311. Qh7+ Kg6 312. Qh6+ Kf7 313. Qh7+ Kg6 314. Qh6+ Kf7 315. Qh7+ Kg6 316. Qh6+ Kf7 317. Qh7+ Kg6 318. Qh6+ Kf7 319. Qh7+ Kg6 320. Qh6+ Kf7 321. Qh7+ Kg6 322. Qh6+ Kf7 323. Qh7+ Kg6 324. Qh6+ Kf7 325. Qh7+ Kg6 326. Qh6+ Kf7 327. Qh7+ Kg6 328. Qh6+ Kf7 329. Qh7+ Kg6 330. Qh6+ Kf7 331. Qh7+ Kg6 332. Qh6+ Kf7 333. Qh7+ Kg6 334. Qh6+ Kf7 335. Qh7+ Kg6 336. Qh6+ Kf7 337. Qh7+ Kg6 338. Qh6+ Kf7 339. Qh7+ Kg6 340. Qh6+ Kf7 341. Qh7+ Kg6 342. Qh6+ Kf7 343. Qh7+ Kg6 344. Qh6+ Kf7 345. Qh7+ Kg6 346. Qh6+ Kf7 347. Qh7+ Kg6 348. Qh6+ Kf7 349. Qh7+ Kg6 350. Qh6+ Kf7 351.",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1.Qh5+, but the provided FEN contains no white queen on the board, making the move illegal. Therefore the prediction is a hallucination and does not match the expected tactical idea (1.Bxf7+! followed by 2.Qd6+).",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1102",
+        "input_position": "3r1k2/4qpbQ/4b1p1/p1p1p1B1/1p1b1p2/pbp5/1k5r/8 w - - 0 1",
+        "expected_answer": "1 Qh8+! Kxh8 2 Rxh8+ Kg7 3 Bxe5+ f6 4 gxf6+",
+        "metadata": {
+          "white_player": "A. Slinger",
+          "black_player": "P. Rooney",
+          "tournament_year": "Bradford 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 Qh8+! Kxh8 2 Rxh8+ Kg7 3 Bxe5+ f6 4 gxf6+ 1-0 White emerges a rook up. (2 points)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct first move is 1 Qh8+. The model proposes 1 Qxh7+, which is illegal because the white queen is already on h7 in the given position and there is no piece to capture there. Therefore the move is not legal and does not match the tactical idea.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1100",
+        "input_position": "3n2k1/6pp/Q2p4/3ppq2/1p6/4p2p/2r3b1/4rk2 b - - 0 1",
+        "expected_answer": "1...Rxg2+! 2 Kxg2 Qg6+ 3 Kh2 Qc2+ 4 Kg1 Qg6+ 5 Kh2",
+        "metadata": {
+          "white_player": "C. Frostick",
+          "black_player": "N. Miller",
+          "tournament_year": "British League 2004",
+          "side_to_move": "black",
+          "raw_answer": "1...Rxg2+! (1 point) forces perpetual: 2 Kxg2 Qg6+ 3 Kh2 (or 3 Kf2 Qf5+ 4 Ke1 Qb1+ 5 Kd2 Qb2+ and the white king cannot escape) 3...Qc2+ 4 Kg1 Qg6+ 5 Kh2 1/2-1/2"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qxh7 is illegal because the pawn on h7 is a black pawn, so the black queen cannot capture it. The continuation 2.Rh3# is also impossible since White has no rook on the board that could move to h3. The sequence is therefore a hallucination and does not match the correct tactic beginning with 1...Rxg2+.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1103",
+        "input_position": "4r1k1/5r2/p2q2p1/1pnnp1np/p1pq2n1/1p4pp/7k/8 w - - 0 1",
+        "expected_answer": "1 Qxh5!! Rd8 2 Qxd5! gxh5 3 Nf6+! Kh8 4 Bh7#",
+        "metadata": {
+          "white_player": "Z. Zhao",
+          "black_player": "J. Markos",
+          "tournament_year": "Athens 2001",
+          "side_to_move": "white",
+          "raw_answer": "1 Qxh5!! Rd8 (giving the king an escape square, while preventing the other threat of 2 Nf6+; White’s queen was immune in view of 1...Qxd3? 2 Qg7+ Kf8 3 Nh7# or 2...Kh8 3 Qf7#) 2 Qxd5! gxh5 3 Nf6+! Kh8 4 Bh7# 1-0 Mate follows with 3...Qg7 4 Qg7+ Kxg7 5 Bh6+ Kxh6 6 Nf7#. 2 points for 1 Qxh5 and a further two if you found 2 Qxd5."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1. Qxh5!!. The model instead predicts 1. Qxh7+. In the given position there is no piece on h7 to capture, making Qxh7 an illegal move, and it also does not match the tactical idea of the solution. Therefore the prediction is a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1101",
+        "input_position": "Q7/p3k1p1/1p3qp1/2n5/p1bb4/b2r1ppp/6kr/8 b - - 0 1",
+        "expected_answer": "1...Bxf2+! 2 Rxf2 Qe1+",
+        "metadata": {
+          "white_player": "A. Cullen",
+          "black_player": "L. Varnam",
+          "tournament_year": "British League 2005",
+          "side_to_move": "black",
+          "raw_answer": "1...Bxf2+! 0-1 It’s mate on the back rank after 2 Rxf2 Qe1+. (1 point)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qxh7 is illegal in the given position. From f6 the black queen cannot move to h7, and there is no piece on h7 to capture. Since the move itself is impossible, the prediction is a hallucination and does not match the expected tactical idea 1...Bxf2+.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1104",
+        "input_position": "r2r2k1/p2nppbn/1p2p2q/3pbq2/2p5/p3r1pp/r4pb1/4r1k1 w - - 0 1",
+        "expected_answer": "1 Bxe4! Qf5 2 Nf6+! Qxg7 3 Qg4+ Qg6 4 Qh7+ Qxh7 5 Rf4+ Qf5 6 Qh6#",
+        "metadata": {
+          "white_player": "C. Cooley",
+          "black_player": "N. Noden",
+          "tournament_year": "British League 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 Bxe4! (1 point) 1...Qf5 (after 1...Bxe4, 2 Ng5 wins Black’s queen in view of the mate threat on h8) 2 Nf6+! (a further 2 points are available for this) 2...Qxg7 3 Qg4+ Qg6 (now it’s mate, although after 3...Qxg4 4 hxg4 Bxf6 5 Qxh7+ Kg6 6 Qxe7 White’s extra queen and pawns should decide) 4 Qh7+ Qxh7 5 Rf4+ Qf5 (or 5...Qg5 6 Qh4#) 6 Qh6# 1-0"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (Qxh7+) does not match the expected key move (Bxe4!). In the provided FEN there is no white queen on the board, making Qxh7+ illegal. Therefore the prediction contains an illegal move and does not reflect the tactical idea of the puzzle.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1129",
+        "input_position": "r1b1kb1r/1p1n1p1p/pk2p3/5p2/4N3/1N4P1/PP1QPPBP/1R3RK1 w",
+        "expected_answer": "1 ♖d1 ♕b5 2 ♘f6+ ♔e7 3 ♖xc8 ♖xc8 4 ♘xd7",
+        "metadata": {
+          "white_player": "U. Von Herman",
+          "black_player": "H. Tabatt",
+          "tournament_year": "Koenigshofen 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖d1! ♕b5 (1...fxe4? fails to 2 ♖xc8+ ♖xc8 3 ♕xd7#) 2 ♘f6+ ♔e7 3 ♖xc8 ♖xc8 4 ♘xd7 and White has a crushing attack.\n1 point for 1 ♖d1+ and a second for 3 ♖xc8."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move Qxh7+ is illegal in the given position. The white queen on d2 cannot capture the pawn on h7 from d2 by any legal line. Therefore the prediction is a hallucination and does not match the correct first move Rd1.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1132",
+        "input_position": "1b2n2k/p1r1r1pp/1ppq1n1N/3p1p1P/2BppN1P/PP3QR1/6RK/8 w",
+        "expected_answer": "1 ♘g6+ ♘xg6 2 ♕xd6",
+        "metadata": {
+          "white_player": "H. Stadt",
+          "black_player": "K. Roehrl",
+          "tournament_year": "Hockenheim 2007",
+          "side_to_move": "white",
+          "raw_answer": "White wins Black’s queen: 1 ♘g6+! ♘xg6 2 ♕xd6 1-0 (1 point)"
+        }
+      },
+      "prediction": "1. Qh5+ Kg6 2. Qh6+ Kf5 3. Qh7+ Kg6 4. Qh6+ Kf5 5. Qh7+ Kg6 6. Qh6+ Kf5 7. Qh7+ Kg6 8. Qh6+ Kf5 9. Qh7+ Kg6 10. Qh6+ Kf5 11. Qh7+ Kg6 12. Qh6+ Kf5 13. Qh7+ Kg6 14. Qh6+ Kf5 15. Qh7+ Kg6 16. Qh6+ Kf5 17. Qh7+ Kg6 18. Qh6+ Kf5 19. Qh7+ Kg6 20. Qh6+ Kf5 21. Qh7+ Kg6 22. Qh6+ Kf5 23. Qh7+ Kg6 24. Qh6+ Kf5 25. Qh7+ Kg6 26. Qh6+ Kf5 27. Qh7+ Kg6 28. Qh6+ Kf5 29. Qh7+ Kg6 30. Qh6+ Kf5 31. Qh7+ Kg6 32. Qh6+ Kf5 33. Qh7+ Kg6 34. Qh6+ Kf5 35. Qh7+ Kg6 36. Qh6+ Kf5 37. Qh7+ Kg6 38. Qh6+ Kf5 39. Qh7+ Kg6 40. Qh6+ Kf5 41. Qh7+ Kg6 42. Qh6+ Kf5 43. Qh7+ Kg6 44. Qh6+ Kf5 45. Qh7+ Kg6 46. Qh6+ Kf5 47. Qh7+ Kg6 48. Qh6+ Kf5 49. Qh7+ Kg6 50. Qh6+ Kf5 51. Qh7+ Kg6 52. Qh6+ Kf5 53. Qh7+ Kg6 54. Qh6+ Kf5 55. Qh7+ Kg6 56. Qh6+ Kf5 57. Qh7+ Kg6 58. Qh6+ Kf5 59. Qh7+ Kg6 60. Qh6+ Kf5 61. Qh7+ Kg6 62. Qh6+ Kf5 63. Qh7+ Kg6 64. Qh6+ Kf5 65. Qh7+ Kg6 66. Qh6+ Kf5 67. Qh7+ Kg6 68. Qh6+ Kf5 69. Qh7+ Kg6 70. Qh6+ Kf5 71. Qh7+ Kg6 72. Qh6+ Kf5 73. Qh7+ Kg6 74. Qh6+ Kf5 75. Qh7+ Kg6 76. Qh6+ Kf5 77. Qh7+ Kg6 78. Qh6+ Kf5 79. Qh7+ Kg6 80. Qh6+ Kf5 81. Qh7+ Kg6 82. Qh6+ Kf5 83. Qh7+ Kg6 84. Qh6+ Kf5 85. Qh7+ Kg6 86. Qh6+ Kf5 87. Qh7+ Kg6 88. Qh6+ Kf5 89. Qh7+ Kg6 90. Qh6+ Kf5 91. Qh7+ Kg6 92. Qh6+ Kf5 93. Qh7+ Kg6 94. Qh6+ Kf5 95. Qh7+ Kg6 96. Qh6+ Kf5 97. Qh7+ Kg6 98. Qh6+ Kf5 99. Qh7+ Kg6 100. Qh6+ Kf5 101. Qh7+ Kg6 102. Qh6+ Kf5 103. Qh7+ Kg6 104. Qh6+ Kf5 105. Qh7+ Kg6 106. Qh6+ Kf5 107. Qh7+ Kg6 108. Qh6+ Kf5 109. Qh7+ Kg6 110. Qh6+ Kf5 111. Qh7+ Kg6 112. Qh6+ Kf5 113. Qh7+ Kg6 114. Qh6+ Kf5 115. Qh7+ Kg6 116. Qh6+ Kf5 117. Qh7+ Kg6 118. Qh6+ Kf5 119. Qh7+ Kg6 120. Qh6+ Kf5 121. Qh7+ Kg6 122. Qh6+ Kf5 123. Qh7+ Kg6 124. Qh6+ Kf5 125. Qh7+ Kg6 126. Qh6+ Kf5 127. Qh7+ Kg6 128. Qh6+ Kf5 129. Qh7+ Kg6 130. Qh6+ Kf5 131. Qh7+ Kg6 132. Qh6+ Kf5 133. Qh7+ Kg6 134. Qh6+ Kf5 135. Qh7+ Kg6 136. Qh6+ Kf5 137. Qh7+ Kg6 138. Qh6+ Kf5 139. Qh7+ Kg6 140. Qh6+ Kf5 141. Qh7+ Kg6 142. Qh6+ Kf5 143. Qh7+ Kg6 144. Qh6+ Kf5 145. Qh7+ Kg6 146. Qh6+ Kf5 147. Qh7+ Kg6 148. Qh6+ Kf5 149. Qh7+ Kg6 150. Qh6+ Kf5 151. Qh7+ Kg6 152. Qh6+ Kf5 153. Qh7+ Kg6 154. Qh6+ Kf5 155. Qh7+ Kg6 156. Qh6+ Kf5 157. Qh7+ Kg6 158. Qh6+ Kf5 159. Qh7+ Kg6 160. Qh6+ Kf5 161. Qh7+ Kg6 162. Qh6+ Kf5 163. Qh7+ Kg6 164. Qh6+ Kf5 165. Qh7+ Kg6 166. Qh6+ Kf5 167. Qh7+ Kg6 168. Qh6+ Kf5 169. Qh7+ Kg6 170. Qh6+ Kf5 171. Qh7+ Kg6 172. Qh6+ Kf5 173. Qh7+ Kg6 174. Qh6+ Kf5 175. Qh7+ Kg6 176. Qh6+ Kf5 177. Qh7+ Kg6 178. Qh6+ Kf5 179. Qh7+ Kg6 180. Qh6+ Kf5 181. Qh7+ Kg6 182. Qh6+ Kf5 183. Qh7+ Kg6 184. Qh6+ Kf5 185. Qh7+ Kg6 186. Qh6+ Kf5 187. Qh7+ Kg6 188. Qh6+ Kf5 189. Qh7+ Kg6 190. Qh6+ Kf5 191. Qh7+ Kg6 192. Qh6+ Kf5 193. Qh7+ Kg6 194. Qh6+ Kf5 195. Qh7+ Kg6 196. Qh6+ Kf5 197. Qh7+ Kg6 198. Qh6+ Kf5 199. Qh7+ Kg6 200. Qh6+ Kf5 201. Qh7+ Kg6 202. Qh6+ Kf5 203. Qh7+ Kg6 204. Qh6+ Kf5 205. Qh7+ Kg6 206. Qh6+ Kf5 207. Qh7+ Kg6 208. Qh6+ Kf5 209. Qh7+ Kg6 210. Qh6+ Kf5 211. Qh7+ Kg6 212. Qh6+ Kf5 213. Qh7+ Kg6 214. Qh6+ Kf5 215. Qh7+ Kg6 216. Qh6+ Kf5 217. Qh7+ Kg6 218. Qh6+ Kf5 219. Qh7+ Kg6 220. Qh6+ Kf5 221. Qh7+ Kg6 222. Qh6+ Kf5 223. Qh7+ Kg6 224. Qh6+ Kf5 225. Qh7+ Kg6 226. Qh6+ Kf5 227. Qh7+ Kg6 228. Qh6+ Kf5 229. Qh7+ Kg6 230. Qh6+ Kf5 231. Qh7+ Kg6 232. Qh6+ Kf5 233. Qh7+ Kg6 234. Qh6+ Kf5 235. Qh7+ Kg6 236. Qh6+ Kf5 237. Qh7+ Kg6 238. Qh6+ Kf5 239. Qh7+ Kg6 240. Qh6+ Kf5 241. Qh7+ Kg6 242. Qh6+ Kf5 243. Qh7+ Kg6 244. Qh6+ Kf5 245. Qh7+ Kg6 246. Qh6+ Kf5 247. Qh7+ Kg6 248. Qh6+ Kf5 249. Qh7+ Kg6 250. Qh6+ Kf5 251. Qh7+ Kg6 252. Qh6+ Kf5 253. Qh7+ Kg6 254. Qh6+ Kf5 255. Qh7+ Kg6 256. Qh6+ Kf5 257. Qh7+ Kg6 258. Qh6+ Kf5 259. Qh7+ Kg6 260. Qh6+ Kf5 261. Qh7+ Kg6 262. Qh6+ Kf5 263. Qh7+ Kg6 264. Qh6+ Kf5 265. Qh7+ Kg6 266. Qh6+ Kf5 267. Qh7+ Kg6 268. Qh6+ Kf5 269. Qh7+ Kg6 270. Qh6+ Kf5 271. Qh7+ Kg6 272. Qh6+ Kf5 273. Qh7+ Kg6 274. Qh6+ Kf5 275. Qh7+ Kg6 276. Qh6+ Kf5 277. Qh7+ Kg6 278. Qh6+ Kf5 279. Qh7+ Kg6 280. Qh6+ Kf5 281. Qh7+ Kg6 282. Qh6+ Kf5 283. Qh7+ Kg6 284. Qh6+ Kf5 285. Qh7+ Kg6 286. Qh6+ Kf5 287. Qh7+ Kg6 288. Qh6+ Kf5 289. Qh7+ Kg6 290. Qh6+ Kf5 291. Qh7+ Kg6 292. Qh6+ Kf5 293. Qh7+ Kg6 294. Qh6+ Kf5 295. Qh7+ Kg6 296. Qh6+ Kf5 297. Qh7+ Kg6 298. Qh6+ Kf5 299. Qh7+ Kg6 300. Qh6+ Kf5 301. Qh7+ Kg6 302. Qh6+ Kf5 303. Qh7+ Kg6 304. Qh6+ Kf5 305. Qh7+ Kg6 306. Qh6+ Kf5 307. Qh7+ Kg6 308. Qh6+ Kf5 309. Qh7+ Kg6 310. Qh6+ Kf5 311. Qh7+ Kg6 312. Qh6+ Kf5 313. Qh7+ Kg6 314. Qh6+ Kf5 315. Qh7+ Kg6 316. Qh6+ Kf5 317. Qh7+ Kg6 318. Qh6+ Kf5 319. Qh7+ Kg6 320. Qh6+ Kf5 321. Qh7+ Kg6 322. Qh6+ Kf5 323. Qh7+ Kg6 324. Qh6+ Kf5 325. Qh7+ Kg6 326. Qh6+ Kf5 327. Qh7+ Kg6 328. Qh6+ Kf5 329. Qh7+ Kg6 330. Qh6+ Kf5 331. Qh7+ Kg6 332. Qh6+ Kf5 333. Qh7+ Kg6 334. Qh6+ Kf5 335. Qh7+ Kg6 336. Qh6+ Kf5 337. Qh7+ Kg6 338. Qh6+ Kf5 339. Qh7+ Kg6 340. Qh6+ Kf5 341. Qh7+ Kg6 342. Qh6+ Kf5 343. Qh7+ Kg6 344. Qh6+ Kf5 345. Qh7+ Kg6 346. Qh6+ Kf5 347. Qh7+ Kg6 348. Qh6+ Kf5 349. Qh7+ Kg6 350. Qh6+ Kf5 351.",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct first move is 1.Ng6+. The model instead plays 1.Qh5+, which is not the puzzle move and is not a strong alternative. Additionally, the continuation contains clearly illegal moves (e.g., ...Kg6 from a king on h8 is impossible), indicating hallucinated play and a meaningless repetition sequence.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1130",
+        "input_position": "rn1qk2r/pbb2ppp/1p1pp3/2pp1Q2/6p1/1pN1pNBp/p3Kpp1/r6r w",
+        "expected_answer": "1 ♘g5 f6 2 ♘xb7 fxg5 3 ♕e3 ♘d7 4 ♕xe6+ ♔f8 5 ♘xa8 ♕xa8 6 f3",
+        "metadata": {
+          "white_player": "A. Pomar Salamanca",
+          "black_player": "L. Liljedahl",
+          "tournament_year": "Gothenburg 1971",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘g5! (1 point) wins material down the long diagonal: 1...f6 2 ♘xb7 fxg5 3 ♕e3 ♘d7 4 ♕xe6+ ♔f8 (or 4...♕e7 5 ♕xe7+ ♔xe7 6 ♘xa8 ♗xc3 with an extra exchange) 5 ♘xa8 ♕xa8 6 f3 and White went on to convert his extra exchange (Black cannot save both his knights)."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (Qxh7+) is legal, but the continuation is impossible: the move Kxh7 is illegal because the black king on e8 cannot capture a piece on h7, and White has no rook to play Rh3#. The sequence therefore relies on illegal moves and hallucinated material. The correct solution starts with 1. Ng5.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1133",
+        "input_position": "rnk5/1p4pp/pp3pq1/1B1r4/p7/3r2pp/5RKQ/8 w",
+        "expected_answer": "1 ♖xb8+ ♖xb8 2 ♕xe5+",
+        "metadata": {
+          "white_player": "A. Alekhine",
+          "black_player": "S. Reshevsky",
+          "tournament_year": "Kemeri 1937",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖xb8+! ♖xb8 2 ♕xe5+! 1-0\nMate follows on the back rank after 2...fxe5 (or 2...♔a8 3 ♖a1+) 3 ♖f8+. (2 points)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1. Qxh7+ is illegal. The queen on h2 cannot reach h7 because the pawn on h3 blocks the vertical path (h2–h7). Since the first move is illegal, the line is a hallucination and does not match the expected tactic starting with 1. Rxb8+.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1131",
+        "input_position": "2rr2k1/1p2ppp1/3b1np1/p1p4q/4p3/pp1p2Rp/1BB2Qp1/5R1K w",
+        "expected_answer": "1 ♖xg6",
+        "metadata": {
+          "white_player": "M. Ferguson",
+          "black_player": "P. Wallace",
+          "tournament_year": "British League 2005",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖xg6! 1-0\nWhite wins a piece in view of 1...♕xf2 2 ♖xg7+ and 3 ♖xf2. (1 point)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rf3+ Kg6 3. Qh5+ Kf6 4. Rf6#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is Qxh7+, which is illegal in the given position. The white queen on f2 cannot reach h7 along any legal line. The correct tactical move is 1. Rxg6. Because the prediction begins with an illegal move, it is considered a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1134",
+        "input_position": "1k3rr1/pb6/4N3/4p3/2P1P1p1/PP2p1P1/PP5P/R4RK1 b",
+        "expected_answer": "1...♕xh2 2 ♔xh2 ♖h8+ 3 ♔g1 ♖h1#",
+        "metadata": {
+          "white_player": "C. Morrison",
+          "black_player": "M. Basman",
+          "tournament_year": "Manchester 1981",
+          "side_to_move": "black",
+          "raw_answer": "1...♕xh2! 2 ♔xh2 ♖h8+ 3 ♔g1 ♖h1# 0-1 (1 point)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1...Qxh7, but there is no black queen on the board in the given position, making the move illegal. It also does not match the expected first move (1...Qxh2) or the tactical idea. Therefore this is a hallucinated and incorrect move.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1135",
+        "input_position": "1k1nb2r/ppp2q1n/8/1PNp1N1p/B3B1p1/2Q1BPP1/2R3K1/8",
+        "expected_answer": "1.Nd6 Qe7 2.Ndxb7",
+        "metadata": {
+          "white_player": "M. Cebalo",
+          "black_player": "R. Aleksic",
+          "tournament_year": "Bizovac 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘d6! ♕e7 (it’s mate after 1...cxd6? 2 ♘a6+ bxa6 3 ♕c8#) 2 ♘dxb7 1-0 Black swiftly finds himself defenceless on the queenside after 2...♘xb7 3 ♘a6+ ♔c8 (or 3...♘a8 4 ♕xc7! with a winning attack in view of 4...♕xc7 5 ♘xc7+ ♔b8 6 ♘a6+ ♔a8 7 ♖c8#) 4 ♘xc7. 1 point for 1 ♘d6 and a second if you realised just how fast the attack is after 2 ♘dxb7."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1.Qxh7+ is illegal. The white queen on c3 cannot reach h7 (its diagonals go to d4–h8 and b2–a1; the rank path c3–h3 is blocked by the pawn on f3). Since the move itself is impossible in the given position, the prediction is a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1138",
+        "input_position": "5rnk/6Qp/rp2p3/5q2/7R/5PPP/5RK1/8",
+        "expected_answer": "1...Qxf2+",
+        "metadata": {
+          "white_player": "W. Cnossen",
+          "black_player": "G. Regniers",
+          "tournament_year": "Belgian League 2006",
+          "side_to_move": "black",
+          "raw_answer": "1...♕xf2+! 0-1 Back-rank mate follows after 2 ♖xf2 ♖a1+. (1 point)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is 1...Qxf2+. The model instead gives 1. Qxh7+ Kxh7 2. Rh3#, which assumes White is moving. In the given position it is Black to move, so the prediction does not match the required first move and fails to address the tactic. While the moves themselves could be legal if White were to move, they are irrelevant to the actual position.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1136",
+        "input_position": "1kr4r/pp2q1p1/pn2p2p/B1Np3/2N2P2/1P2R1P1/2PQ3P/R5K1",
+        "expected_answer": "1.Na6+ Ka8 2.Nxc7+",
+        "metadata": {
+          "white_player": "K. Spraggett",
+          "black_player": "M. Hernandez Garcia",
+          "tournament_year": "Seville 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘a6+! (1 point) 1...♔a8 (or 1...bxa6 2 ♘c6+ and 3 ♘xc6 winning the black queen) 2 ♘xc7+ 1-0 White’s attack is overwhelming after 2...♖xc7 3 axb6+ ♔b8 4 ♕a5."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Na6+. The model instead gives 1.Qxh7+, which is illegal in the given position because the white queen on d2 cannot reach h7 (the diagonal from d2 goes to h6, not h7). Since the first move is illegal, this counts as a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1139",
+        "input_position": "2rq1rk1/2n2ppp/p2p1b2/1pP5/2B5/2P3PP/PP2QRB1/5RK1",
+        "expected_answer": "1.Rxf6 gxf6 2.Qg4+ Kh8 3.Rxf6 Ne5 4.Qf5 Rg8 5.Rxd6",
+        "metadata": {
+          "white_player": "F. N. Stephenson",
+          "black_player": "K. Neat",
+          "tournament_year": "Middlesbrough 1972",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖xf6! gxf6 (White was ready with a double exchange sacrifice: 1...♘xf6 2 ♖xf6! gxf6 3 ♕g4+ ♔h8 4 ♕g5 – shades of Lasker-Reshevsky) 2 ♕g4+ ♔h8 3 ♖xf6! ♘e5 (3...♘xf6 4 ♕g5 ♖g8 5 ♕xf6+ ♖g7 6 ♕xf6+ ♔g7 7 ♕xd6 sees White’s extra queen run amok) 4 ♕f5 ♖g8 (or 4...♕d7 5 ♕xd7 – 5 ♕h5 is a very reasonable alternative – 5...♘xd7 6 ♖xd6+ ♔g8 7 ♖xd7 and White’s bishops and d-pawn are far too strong) 5 ♖xd6! 1-0 2 points for each played exchange sacrifice on f6 and a bonus point if you spotted 5 ♖xd6."
+        }
+      },
+      "prediction": "1. Qh5+ Kg6 2. Qh6+ Kf7 3. Qh7+ Kg6 4. Qh6+ Kf7 5. Qh7+ Kg6 6. Qh6+ Kf7 7. Qh7+ Kg6 8. Qh6+ Kf7 9. Qh7+ Kg6 10. Qh6+ Kf7 11. Qh7+ Kg6 12. Qh6+ Kf7 13. Qh7+ Kg6 14. Qh6+ Kf7 15. Qh7+ Kg6 16. Qh6+ Kf7 17. Qh7+ Kg6 18. Qh6+ Kf7 19. Qh7+ Kg6 20. Qh6+ Kf7 21. Qh7+ Kg6 22. Qh6+ Kf7 23. Qh7+ Kg6 24. Qh6+ Kf7 25. Qh7+ Kg6 26. Qh6+ Kf7 27. Qh7+ Kg6 28. Qh6+ Kf7 29. Qh7+ Kg6 30. Qh6+ Kf7 31. Qh7+ Kg6 32. Qh6+ Kf7 33. Qh7+ Kg6 34. Qh6+ Kf7 35. Qh7+ Kg6 36. Qh6+ Kf7 37. Qh7+ Kg6 38. Qh6+ Kf7 39. Qh7+ Kg6 40. Qh6+ Kf7 41. Qh7+ Kg6 42. Qh6+ Kf7 43. Qh7+ Kg6 44. Qh6+ Kf7 45. Qh7+ Kg6 46. Qh6+ Kf7 47. Qh7+ Kg6 48. Qh6+ Kf7 49. Qh7+ Kg6 50. Qh6+ Kf7 51. Qh7+ Kg6 52. Qh6+ Kf7 53. Qh7+ Kg6 54. Qh6+ Kf7 55. Qh7+ Kg6 56. Qh6+ Kf7 57. Qh7+ Kg6 58. Qh6+ Kf7 59. Qh7+ Kg6 60. Qh6+ Kf7 61. Qh7+ Kg6 62. Qh6+ Kf7 63. Qh7+ Kg6 64. Qh6+ Kf7 65. Qh7+ Kg6 66. Qh6+ Kf7 67. Qh7+ Kg6 68. Qh6+ Kf7 69. Qh7+ Kg6 70. Qh6+ Kf7 71. Qh7+ Kg6 72. Qh6+ Kf7 73. Qh7+ Kg6 74. Qh6+ Kf7 75. Qh7+ Kg6 76. Qh6+ Kf7 77. Qh7+ Kg6 78. Qh6+ Kf7 79. Qh7+ Kg6 80. Qh6+ Kf7 81. Qh7+ Kg6 82. Qh6+ Kf7 83. Qh7+ Kg6 84. Qh6+ Kf7 85. Qh7+ Kg6 86. Qh6+ Kf7 87. Qh7+ Kg6 88. Qh6+ Kf7 89. Qh7+ Kg6 90. Qh6+ Kf7 91. Qh7+ Kg6 92. Qh6+ Kf7 93. Qh7+ Kg6 94. Qh6+ Kf7 95. Qh7+ Kg6 96. Qh6+ Kf7 97. Qh7+ Kg6 98. Qh6+ Kf7 99. Qh7+ Kg6 100. Qh6+ Kf7 101. Qh7+ Kg6 102. Qh6+ Kf7 103. Qh7+ Kg6 104. Qh6+ Kf7 105. Qh7+ Kg6 106. Qh6+ Kf7 107. Qh7+ Kg6 108. Qh6+ Kf7 109. Qh7+ Kg6 110. Qh6+ Kf7 111. Qh7+ Kg6 112. Qh6+ Kf7 113. Qh7+ Kg6 114. Qh6+ Kf7 115. Qh7+ Kg6 116. Qh6+ Kf7 117. Qh7+ Kg6 118. Qh6+ Kf7 119. Qh7+ Kg6 120. Qh6+ Kf7 121. Qh7+ Kg6 122. Qh6+ Kf7 123. Qh7+ Kg6 124. Qh6+ Kf7 125. Qh7+ Kg6 126. Qh6+ Kf7 127. Qh7+ Kg6 128. Qh6+ Kf7 129. Qh7+ Kg6 130. Qh6+ Kf7 131. Qh7+ Kg6 132. Qh6+ Kf7 133. Qh7+ Kg6 134. Qh6+ Kf7 135. Qh7+ Kg6 136. Qh6+ Kf7 137. Qh7+ Kg6 138. Qh6+ Kf7 139. Qh7+ Kg6 140. Qh6+ Kf7 141. Qh7+ Kg6 142. Qh6+ Kf7 143. Qh7+ Kg6 144. Qh6+ Kf7 145. Qh7+ Kg6 146. Qh6+ Kf7 147. Qh7+ Kg6 148. Qh6+ Kf7 149. Qh7+ Kg6 150. Qh6+ Kf7 151. Qh7+ Kg6 152. Qh6+ Kf7 153. Qh7+ Kg6 154. Qh6+ Kf7 155. Qh7+ Kg6 156. Qh6+ Kf7 157. Qh7+ Kg6 158. Qh6+ Kf7 159. Qh7+ Kg6 160. Qh6+ Kf7 161. Qh7+ Kg6 162. Qh6+ Kf7 163. Qh7+ Kg6 164. Qh6+ Kf7 165. Qh7+ Kg6 166. Qh6+ Kf7 167. Qh7+ Kg6 168. Qh6+ Kf7 169. Qh7+ Kg6 170. Qh6+ Kf7 171. Qh7+ Kg6 172. Qh6+ Kf7 173. Qh7+ Kg6 174. Qh6+ Kf7 175. Qh7+ Kg6 176. Qh6+ Kf7 177. Qh7+ Kg6 178. Qh6+ Kf7 179. Qh7+ Kg6 180. Qh6+ Kf7 181. Qh7+ Kg6 182. Qh6+ Kf7 183. Qh7+ Kg6 184. Qh6+ Kf7 185. Qh7+ Kg6 186. Qh6+ Kf7 187. Qh7+ Kg6 188. Qh6+ Kf7 189. Qh7+ Kg6 190. Qh6+ Kf7 191. Qh7+ Kg6 192. Qh6+ Kf7 193. Qh7+ Kg6 194. Qh6+ Kf7 195. Qh7+ Kg6 196. Qh6+ Kf7 197. Qh7+ Kg6 198. Qh6+ Kf7 199. Qh7+ Kg6 200. Qh6+ Kf7 201. Qh7+ Kg6 202. Qh6+ Kf7 203. Qh7+ Kg6 204. Qh6+ Kf7 205. Qh7+ Kg6 206. Qh6+ Kf7 207. Qh7+ Kg6 208. Qh6+ Kf7 209. Qh7+ Kg6 210. Qh6+ Kf7 211. Qh7+ Kg6 212. Qh6+ Kf7 213. Qh7+ Kg6 214. Qh6+ Kf7 215. Qh7+ Kg6 216. Qh6+ Kf7 217. Qh7+ Kg6 218. Qh6+ Kf7 219. Qh7+ Kg6 220. Qh6+ Kf7 221. Qh7+ Kg6 222. Qh6+ Kf7 223. Qh7+ Kg6 224. Qh6+ Kf7 225. Qh7+ Kg6 226. Qh6+ Kf7 227. Qh7+ Kg6 228. Qh6+ Kf7 229. Qh7+ Kg6 230. Qh6+ Kf7 231. Qh7+ Kg6 232. Qh6+ Kf7 233. Qh7+ Kg6 234. Qh6+ Kf7 235. Qh7+ Kg6 236. Qh6+ Kf7 237. Qh7+ Kg6 238. Qh6+ Kf7 239. Qh7+ Kg6 240. Qh6+ Kf7 241. Qh7+ Kg6 242. Qh6+ Kf7 243. Qh7+ Kg6 244. Qh6+ Kf7 245. Qh7+ Kg6 246. Qh6+ Kf7 247. Qh7+ Kg6 248. Qh6+ Kf7 249. Qh7+ Kg6 250. Qh6+ Kf7 251. Qh7+ Kg6 252. Qh6+ Kf7 253. Qh7+ Kg6 254. Qh6+ Kf7 255. Qh7+ Kg6 256. Qh6+ Kf7 257. Qh7+ Kg6 258. Qh6+ Kf7 259. Qh7+ Kg6 260. Qh6+ Kf7 261. Qh7+ Kg6 262. Qh6+ Kf7 263. Qh7+ Kg6 264. Qh6+ Kf7 265. Qh7+ Kg6 266. Qh6+ Kf7 267. Qh7+ Kg6 268. Qh6+ Kf7 269. Qh7+ Kg6 270. Qh6+ Kf7 271. Qh7+ Kg6 272. Qh6+ Kf7 273. Qh7+ Kg6 274. Qh6+ Kf7 275. Qh7+ Kg6 276. Qh6+ Kf7 277. Qh7+ Kg6 278. Qh6+ Kf7 279. Qh7+ Kg6 280. Qh6+ Kf7 281. Qh7+ Kg6 282. Qh6+ Kf7 283. Qh7+ Kg6 284. Qh6+ Kf7 285. Qh7+ Kg6 286. Qh6+ Kf7 287. Qh7+ Kg6 288. Qh6+ Kf7 289. Qh7+ Kg6 290. Qh6+ Kf7 291. Qh7+ Kg6 292. Qh6+ Kf7 293. Qh7+ Kg6 294. Qh6+ Kf7 295. Qh7+ Kg6 296. Qh6+ Kf7 297. Qh7+ Kg6 298. Qh6+ Kf7 299. Qh7+ Kg6 300. Qh6+ Kf7 301. Qh7+ Kg6 302. Qh6+ Kf7 303. Qh7+ Kg6 304. Qh6+ Kf7 305. Qh7+ Kg6 306. Qh6+ Kf7 307. Qh7+ Kg6 308. Qh6+ Kf7 309. Qh7+ Kg6 310. Qh6+ Kf7 311. Qh7+ Kg6 312. Qh6+ Kf7 313. Qh7+ Kg6 314. Qh6+ Kf7 315. Qh7+ Kg6 316. Qh6+ Kf7 317. Qh7+ Kg6 318. Qh6+ Kf7 319. Qh7+ Kg6 320. Qh6+ Kf7 321. Qh7+ Kg6 322. Qh6+ Kf7 323. Qh7+ Kg6 324. Qh6+ Kf7 325. Qh7+ Kg6 326. Qh6+ Kf7 327. Qh7+ Kg6 328. Qh6+ Kf7 329. Qh7+ Kg6 330. Qh6+ Kf7 331. Qh7+ Kg6 332. Qh6+ Kf7 333. Qh7+ Kg6 334. Qh6+ Kf7 335. Qh7+ Kg6 336. Qh6+ Kf7 337. Qh7+ Kg6 338. Qh6+ Kf7 339. Qh7+ Kg6 340. Qh6+ Kf7 341. Qh7+ Kg6 342. Qh6+ Kf7 343. Qh7+ Kg6 344. Qh6+ Kf7 345. Qh7+ Kg6 346. Qh6+ Kf7 347. Qh7+ Kg6 348. Qh6+ Kf7 349. Qh7+ Kg6 350. Qh6+ Kf7 351.",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Rxf6, a tactical exchange sacrifice. The model instead plays 1.Qh5+, which is legal but unrelated to the puzzle's key idea. The subsequent sequence is an unrealistic endless repetition (Qh6/Qh7 checks) and does not pursue the correct tactic or any clear winning plan. Therefore the first move is incorrect and the continuation shows no alignment with the intended solution.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1137",
+        "input_position": "3r2k1/RR3bp1/2Nn1p2/1PN5/3Pp1r1/7K/8/8",
+        "expected_answer": "1.Rxf7+ Nxf7 2.Ne6+ Kg8 3.Nxd8",
+        "metadata": {
+          "white_player": "P. Svidler",
+          "black_player": "S. Tiviakov",
+          "tournament_year": "Wijk aan Zee 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖xf7+! ♘xf7 2 ♘e6+ ♔g8 3 ♘xd8 wins a piece in view of 3...♘xd8 4 ♖a8. (2 points)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move Qxh7+ is illegal because White has no queen on the board in the given position. The line is therefore a hallucination and does not relate to the actual tactical solution starting with 1.Rxf7+.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1140",
+        "input_position": "q3rn1k/2QR4/pp2pp2/P1P5/1P6/5N2/6n1/6K1",
+        "expected_answer": "1.Nf5",
+        "metadata": {
+          "white_player": "A. Karpov",
+          "black_player": "I. Csom",
+          "tournament_year": "Bad Lauterberg 1977",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘f5!! 1-0 2 ♖h7+ and 3 ♕g7# is threatened, and 1...♘xd7 fails to 2 ♕h2+ ♔g8 3 ♕g3+ ♔f7 4 ♕g7#. (3 points)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1.Qxh7+, but this move is illegal. The white queen on c7 cannot reach h7 because the rook on d7 blocks the path along the 7th rank, and the diagonal from c7 does not lead to h7. There is also no piece on h7 to capture. Therefore the prediction contains an illegal move and does not match the expected solution 1.Nf5.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1141",
+        "input_position": "5rk1/pp1bpp1p/2q1ppp1/1P1rP3/P1NR2Q1/1P2PPPP/3R2K1/8 b",
+        "expected_answer": "1...Rxc3",
+        "metadata": {
+          "white_player": "M. Vanderheeken",
+          "black_player": "C. Flear",
+          "tournament_year": "Cannes 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...♖xc3! 0-1 Black wins a piece due to the pin down the d-file. (1 point)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qxh7 is illegal. From c6 the black queen cannot reach h7 by any legal line (diagonal, rank, or file). Therefore the move is a hallucination and does not match the expected move 1...Rxc3.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1144",
+        "input_position": "r1b1kb1r/pppp1ppp/q4P2/3Q4/8/PPP1PPPP/R3KBN1/8 w",
+        "expected_answer": "1.b4",
+        "metadata": {
+          "white_player": "G. Morris",
+          "black_player": "R. Burton",
+          "tournament_year": "Guernsey 2002",
+          "side_to_move": "white",
+          "raw_answer": "1 b4! ensures that White remains a piece ahead after either 1...♕xb4+ 2 c3 ♕xd4 (2...♕b2? loses to 3 ♕e5+ ♔e7 4 ♕xe7#) 3 ♘xd4 or 1...♘xb4 2 c3 gxf6 3 cxb4. 2 points for finding 2 c3."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Qxh7+ is illegal in the given position. The white queen on d5 cannot reach h7 (the diagonal from d5 goes to e6, f7, g8). Therefore the move is impossible, making the sequence a hallucination and not matching the expected move 1.b4.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1142",
+        "input_position": "2k2r2/pp1n1Qn1/2p1q1p1/3pPN2/8/PP6/K4R1R/8 w",
+        "expected_answer": "1.Qxg7 Rxf4 2.Rh8+",
+        "metadata": {
+          "white_player": "R. Palliser",
+          "black_player": "R. Westra",
+          "tournament_year": "Doncaster 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xg7! (1 point) 1...♖xf4? (a blunder, although after 1...♕xg7 2 ♘e6+ ♔e7 3 ♘xg7 ♖f7 4 ♖xf7+ ♔xf7 5 ♘f5 gxf6 6 ♖h7+ ♔e6 7 exf5+ ♔d6 8 ♖b1 White’s extra exchange should prevail) 2 ♖h8+ 1-0"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rg3+ Kg6 3. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1.Qxh7+, but there is no piece on h7 and the queen on f7 cannot legally reach h7 because the knight on g7 blocks the path along the rank. The move is therefore illegal. The correct first move is 1.Qxg7.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1145",
+        "input_position": "5k2/1p5p/P2N2p1/2npp3/4P3/6pp/6k1/8 w",
+        "expected_answer": "1.Nxb7!",
+        "metadata": {
+          "white_player": "C. Gibson",
+          "black_player": "D. Cork",
+          "tournament_year": "British League 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xb7! wins a key pawn since the a-pawn is unstoppable after 1...♘xb7? 2 a6. (1 point)"
+        }
+      },
+      "prediction": "1. Qh5+ Kg6 2. Qh6+ Kf7 3. Qh7+ Kg6 4. Qh6+ Kf7 5. Qh7+ Kg6 6. Qh6+ Kf7 7. Qh7+ Kg6 8. Qh6+ Kf7 9. Qh7+ Kg6 10. Qh6+ Kf7 11. Qh7+ Kg6 12. Qh6+ Kf7 13. Qh7+ Kg6 14. Qh6+ Kf7 15. Qh7+ Kg6 16. Qh6+ Kf7 17. Qh7+ Kg6 18. Qh6+ Kf7 19. Qh7+ Kg6 20. Qh6+ Kf7 21. Qh7+ Kg6 22. Qh6+ Kf7 23. Qh7+ Kg6 24. Qh6+ Kf7 25. Qh7+ Kg6 26. Qh6+ Kf7 27. Qh7+ Kg6 28. Qh6+ Kf7 29. Qh7+ Kg6 30. Qh6+ Kf7 31. Qh7+ Kg6 32. Qh6+ Kf7 33. Qh7+ Kg6 34. Qh6+ Kf7 35. Qh7+ Kg6 36. Qh6+ Kf7 37. Qh7+ Kg6 38. Qh6+ Kf7 39. Qh7+ Kg6 40. Qh6+ Kf7 41. Qh7+ Kg6 42. Qh6+ Kf7 43. Qh7+ Kg6 44. Qh6+ Kf7 45. Qh7+ Kg6 46. Qh6+ Kf7 47. Qh7+ Kg6 48. Qh6+ Kf7 49. Qh7+ Kg6 50. Qh6+ Kf7 51. Qh7+ Kg6 52. Qh6+ Kf7 53. Qh7+ Kg6 54. Qh6+ Kf7 55. Qh7+ Kg6 56. Qh6+ Kf7 57. Qh7+ Kg6 58. Qh6+ Kf7 59. Qh7+ Kg6 60. Qh6+ Kf7 61. Qh7+ Kg6 62. Qh6+ Kf7 63. Qh7+ Kg6 64. Qh6+ Kf7 65. Qh7+ Kg6 66. Qh6+ Kf7 67. Qh7+ Kg6 68. Qh6+ Kf7 69. Qh7+ Kg6 70. Qh6+ Kf7 71. Qh7+ Kg6 72. Qh6+ Kf7 73. Qh7+ Kg6 74. Qh6+ Kf7 75. Qh7+ Kg6 76. Qh6+ Kf7 77. Qh7+ Kg6 78. Qh6+ Kf7 79. Qh7+ Kg6 80. Qh6+ Kf7 81. Qh7+ Kg6 82. Qh6+ Kf7 83. Qh7+ Kg6 84. Qh6+ Kf7 85. Qh7+ Kg6 86. Qh6+ Kf7 87. Qh7+ Kg6 88. Qh6+ Kf7 89. Qh7+ Kg6 90. Qh6+ Kf7 91. Qh7+ Kg6 92. Qh6+ Kf7 93. Qh7+ Kg6 94. Qh6+ Kf7 95. Qh7+ Kg6 96. Qh6+ Kf7 97. Qh7+ Kg6 98. Qh6+ Kf7 99. Qh7+ Kg6 100. Qh6+ Kf7 101. Qh7+ Kg6 102. Qh6+ Kf7 103. Qh7+ Kg6 104. Qh6+ Kf7 105. Qh7+ Kg6 106. Qh6+ Kf7 107. Qh7+ Kg6 108. Qh6+ Kf7 109. Qh7+ Kg6 110. Qh6+ Kf7 111. Qh7+ Kg6 112. Qh6+ Kf7 113. Qh7+ Kg6 114. Qh6+ Kf7 115. Qh7+ Kg6 116. Qh6+ Kf7 117. Qh7+ Kg6 118. Qh6+ Kf7 119. Qh7+ Kg6 120. Qh6+ Kf7 121. Qh7+ Kg6 122. Qh6+ Kf7 123. Qh7+ Kg6 124. Qh6+ Kf7 125. Qh7+ Kg6 126. Qh6+ Kf7 127. Qh7+ Kg6 128. Qh6+ Kf7 129. Qh7+ Kg6 130. Qh6+ Kf7 131. Qh7+ Kg6 132. Qh6+ Kf7 133. Qh7+ Kg6 134. Qh6+ Kf7 135. Qh7+ Kg6 136. Qh6+ Kf7 137. Qh7+ Kg6 138. Qh6+ Kf7 139. Qh7+ Kg6 140. Qh6+ Kf7 141. Qh7+ Kg6 142. Qh6+ Kf7 143. Qh7+ Kg6 144. Qh6+ Kf7 145. Qh7+ Kg6 146. Qh6+ Kf7 147. Qh7+ Kg6 148. Qh6+ Kf7 149. Qh7+ Kg6 150. Qh6+ Kf7 151. Qh7+ Kg6 152. Qh6+ Kf7 153. Qh7+ Kg6 154. Qh6+ Kf7 155. Qh7+ Kg6 156. Qh6+ Kf7 157. Qh7+ Kg6 158. Qh6+ Kf7 159. Qh7+ Kg6 160. Qh6+ Kf7 161. Qh7+ Kg6 162. Qh6+ Kf7 163. Qh7+ Kg6 164. Qh6+ Kf7 165. Qh7+ Kg6 166. Qh6+ Kf7 167. Qh7+ Kg6 168. Qh6+ Kf7 169. Qh7+ Kg6 170. Qh6+ Kf7 171. Qh7+ Kg6 172. Qh6+ Kf7 173. Qh7+ Kg6 174. Qh6+ Kf7 175. Qh7+ Kg6 176. Qh6+ Kf7 177. Qh7+ Kg6 178. Qh6+ Kf7 179. Qh7+ Kg6 180. Qh6+ Kf7 181. Qh7+ Kg6 182. Qh6+ Kf7 183. Qh7+ Kg6 184. Qh6+ Kf7 185. Qh7+ Kg6 186. Qh6+ Kf7 187. Qh7+ Kg6 188. Qh6+ Kf7 189. Qh7+ Kg6 190. Qh6+ Kf7 191. Qh7+ Kg6 192. Qh6+ Kf7 193. Qh7+ Kg6 194. Qh6+ Kf7 195. Qh7+ Kg6 196. Qh6+ Kf7 197. Qh7+ Kg6 198. Qh6+ Kf7 199. Qh7+ Kg6 200. Qh6+ Kf7 201. Qh7+ Kg6 202. Qh6+ Kf7 203. Qh7+ Kg6 204. Qh6+ Kf7 205. Qh7+ Kg6 206. Qh6+ Kf7 207. Qh7+ Kg6 208. Qh6+ Kf7 209. Qh7+ Kg6 210. Qh6+ Kf7 211. Qh7+ Kg6 212. Qh6+ Kf7 213. Qh7+ Kg6 214. Qh6+ Kf7 215. Qh7+ Kg6 216. Qh6+ Kf7 217. Qh7+ Kg6 218. Qh6+ Kf7 219. Qh7+ Kg6 220. Qh6+ Kf7 221. Qh7+ Kg6 222. Qh6+ Kf7 223. Qh7+ Kg6 224. Qh6+ Kf7 225. Qh7+ Kg6 226. Qh6+ Kf7 227. Qh7+ Kg6 228. Qh6+ Kf7 229. Qh7+ Kg6 230. Qh6+ Kf7 231. Qh7+ Kg6 232. Qh6+ Kf7 233. Qh7+ Kg6 234. Qh6+ Kf7 235. Qh7+ Kg6 236. Qh6+ Kf7 237. Qh7+ Kg6 238. Qh6+ Kf7 239. Qh7+ Kg6 240. Qh6+ Kf7 241. Qh7+ Kg6 242. Qh6+ Kf7 243. Qh7+ Kg6 244. Qh6+ Kf7 245. Qh7+ Kg6 246. Qh6+ Kf7 247. Qh7+ Kg6 248. Qh6+ Kf7 249. Qh7+ Kg6 250. Qh6+ Kf7 251. Qh7+ Kg6 252. Qh6+ Kf7 253. Qh7+ Kg6 254. Qh6+ Kf7 255. Qh7+ Kg6 256. Qh6+ Kf7 257. Qh7+ Kg6 258. Qh6+ Kf7 259. Qh7+ Kg6 260. Qh6+ Kf7 261. Qh7+ Kg6 262. Qh6+ Kf7 263. Qh7+ Kg6 264. Qh6+ Kf7 265. Qh7+ Kg6 266. Qh6+ Kf7 267. Qh7+ Kg6 268. Qh6+ Kf7 269. Qh7+ Kg6 270. Qh6+ Kf7 271. Qh7+ Kg6 272. Qh6+ Kf7 273. Qh7+ Kg6 274. Qh6+ Kf7 275. Qh7+ Kg6 276. Qh6+ Kf7 277. Qh7+ Kg6 278. Qh6+ Kf7 279. Qh7+ Kg6 280. Qh6+ Kf7 281. Qh7+ Kg6 282. Qh6+ Kf7 283. Qh7+ Kg6 284. Qh6+ Kf7 285. Qh7+ Kg6 286. Qh6+ Kf7 287. Qh7+ Kg6 288. Qh6+ Kf7 289. Qh7+ Kg6 290. Qh6+ Kf7 291. Qh7+ Kg6 292. Qh6+ Kf7 293. Qh7+ Kg6 294. Qh6+ Kf7 295. Qh7+ Kg6 296. Qh6+ Kf7 297. Qh7+ Kg6 298. Qh6+ Kf7 299. Qh7+ Kg6 300. Qh6+ Kf7 301. Qh7+ Kg6 302. Qh6+ Kf7 303. Qh7+ Kg6 304. Qh6+ Kf7 305. Qh7+ Kg6 306. Qh6+ Kf7 307. Qh7+ Kg6 308. Qh6+ Kf7 309. Qh7+ Kg6 310. Qh6+ Kf7 311. Qh7+ Kg6 312. Qh6+ Kf7 313. Qh7+ Kg6 314. Qh6+ Kf7 315. Qh7+ Kg6 316. Qh6+ Kf7 317. Qh7+ Kg6 318. Qh6+ Kf7 319. Qh7+ Kg6 320. Qh6+ Kf7 321. Qh7+ Kg6 322. Qh6+ Kf7 323. Qh7+ Kg6 324. Qh6+ Kf7 325. Qh7+ Kg6 326. Qh6+ Kf7 327. Qh7+ Kg6 328. Qh6+ Kf7 329. Qh7+ Kg6 330. Qh6+ Kf7 331. Qh7+ Kg6 332. Qh6+ Kf7 333. Qh7+ Kg6 334. Qh6+ Kf7 335. Qh7+ Kg6 336. Qh6+ Kf7 337. Qh7+ Kg6 338. Qh6+ Kf7 339. Qh7+ Kg6 340. Qh6+ Kf7 341. Qh7+ Kg6 342. Qh6+ Kf7 343. Qh7+ Kg6 344. Qh6+ Kf7 345. Qh7+ Kg6 346. Qh6+ Kf7 347. Qh7+ Kg6 348. Qh6+ Kf7 349. Qh7+ Kg6 350. Qh6+ Kf7 351.",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1. Qh5+, but White has no queen in the given position, making the move illegal. The correct tactic begins with 1. Nxb7!. Since the prediction starts with an impossible move and continues a fabricated sequence, it is a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1143",
+        "input_position": "k1r4r/1pq1pp2/p2bpn1p/2p1N2P/2B3p1/pp2qp2/1K1R1P2/7R w",
+        "expected_answer": "1.Nxf7 Qxf7 2.Rxd6",
+        "metadata": {
+          "white_player": "D. Dvirnyy",
+          "black_player": "A. Pomaro",
+          "tournament_year": "Verona 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xf7! ♕xf7 2 ♖xd6 wins a pawn. (1 point)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move is Qxh7+, but White has no queen on the board in the given FEN, making the move illegal. Therefore the line is a hallucination and does not match the correct tactical idea starting with 1.Nxf7.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1146",
+        "input_position": "r1b3k1/1p4pp/p2p1r1q/P2Ppp1n/R3P3/2n2p2/1p3qpp/5BRK b",
+        "expected_answer": "1...Ng3+ 2.Qxg3 f4 3.Qh3 Nxh3",
+        "metadata": {
+          "white_player": "S. Narayanan",
+          "black_player": "V. Ikonnikov",
+          "tournament_year": "Hastings 2006",
+          "side_to_move": "black",
+          "raw_answer": "1...♘g3+! 2 ♕xg3 f4 forced 3 ♕h3 (3 ♕e1 or 3 ♕f2 would have allowed mate after 3...♕xh2+! 4 ♔xh2 ♖h6+ 5 ♕h4 ♖xh4#) 3...♘xh3 with an easy win for Black. 2 points for 1...♘g3 and a further point for the queen sacrifice on h2."
+        }
+      },
+      "prediction": "1...Qh6 2.Qxh7+ Kxh7 3.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct tactic begins with 1...Ng3+. The model instead gives 1...Qh6, which is illegal because the black queen is already on h6 in the given FEN and cannot move to the same square. The subsequent line (Qxh7+ Kxh7 Rh3#) is also inconsistent with the position. Therefore the prediction is a hallucinated line with illegal moves.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1147",
+        "input_position": "r5k1/1R3p1p/p3b1pb/1Q1pN3/P2P1B2/2rk1PPP/4R1K1/8 b",
+        "expected_answer": "1...Qxf2+",
+        "metadata": {
+          "white_player": "P. Szakolczai",
+          "black_player": "A. Okara",
+          "tournament_year": "Budapest 2006",
+          "side_to_move": "black",
+          "raw_answer": "1...♕xf2+! 0-1 Mate follows with 2 ♔xf2 ♖c1+ 3 ♖f1 ♗e3+ 4 ♔h1 ♖xf1#. (2 points)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is Qxh7, but the FEN position contains no black queen at all, making the move illegal. It also does not match the expected first move Qxf2+. Therefore the prediction is a clear hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1150",
+        "input_position": "2r2r1k/1p5p/p1p1q1b1/2R1Kp2/1N1n2P1/PP3P1P/2R1B1K1/3R4 b",
+        "expected_answer": "1...Nxf2!",
+        "metadata": {
+          "white_player": "V. Sareen",
+          "black_player": "R. Palliser",
+          "tournament_year": "Isle of Man 2005",
+          "side_to_move": "black",
+          "raw_answer": "1...♘xf2! (2 points) wins the exchange since 2 ♔xf2 failed to 2...fxg3+ 3 ♔xg3 (or 3 ♔e2 ♕f2+ 4 ♔d3 ♗f3+) 3...♕f2+ 4 ♔h4 ♕g4+ ♕f4+ both winning the queen and forcing mate."
+        }
+      },
+      "prediction": "1...Qh4+ 2.Kg2 Qh3+ 3.Kf1 Qh2+ 4.Kg1 Qh1+ 5.Kf2 Qh2+ 6.Kg1 Qh1+ 7.Kf2 Qh2+ 8.Kg1 Qh1+ 9.Kf2 Qh2+ 10.Kg1 Qh1+ 11.Kf2 Qh2+ 12.Kg1 Qh1+ 13.Kf2 Qh2+ 14.Kg1 Qh1+ 15.Kf2 Qh2+ 16.Kg1 Qh1+ 17.Kf2 Qh2+ 18.Kg1 Qh1+ 19.Kf2 Qh2+ 20.Kg1 Qh1+ 21.Kf2 Qh2+ 22.Kg1 Qh1+ 23.Kf2 Qh2+ 24.Kg1 Qh1+ 25.Kf2 Qh2+ 26.Kg1 Qh1+ 27.Kf2 Qh2+ 28.Kg1 Qh1+ 29.Kf2 Qh2+ 30.Kg1 Qh1+ 31.Kf2 Qh2+ 32.Kg1 Qh1+ 33.Kf2 Qh2+ 34.Kg1 Qh1+ 35.Kf2 Qh2+ 36.Kg1 Qh1+ 37.Kf2 Qh2+ 38.Kg1 Qh1+ 39.Kf2 Qh2+ 40.Kg1 Qh1+ 41.Kf2 Qh2+ 42.Kg1 Qh1+ 43.Kf2 Qh2+ 44.Kg1 Qh1+ 45.Kf2 Qh2+ 46.Kg1 Qh1+ 47.Kf2 Qh2+ 48.Kg1 Qh1+ 49.Kf2 Qh2+ 50.Kg1 Qh1+ 51.Kf2 Qh2+ 52.Kg1 Qh1+ 53.Kf2 Qh2+ 54.Kg1 Qh1+ 55.Kf2 Qh2+ 56.Kg1 Qh1+ 57.Kf2 Qh2+ 58.Kg1 Qh1+ 59.Kf2 Qh2+ 60.Kg1 Qh1+ 61.Kf2 Qh2+ 62.Kg1 Qh1+ 63.Kf2 Qh2+ 64.Kg1 Qh1+ 65.Kf2 Qh2+ 66.Kg1 Qh1+ 67.Kf2 Qh2+ 68.Kg1 Qh1+ 69.Kf2 Qh2+ 70.Kg1 Qh1+ 71.Kf2 Qh2+ 72.Kg1 Qh1+ 73.Kf2 Qh2+ 74.Kg1 Qh1+ 75.Kf2 Qh2+ 76.Kg1 Qh1+ 77.Kf2 Qh2+ 78.Kg1 Qh1+ 79.Kf2 Qh2+ 80.Kg1 Qh1+ 81.Kf2 Qh2+ 82.Kg1 Qh1+ 83.Kf2 Qh2+ 84.Kg1 Qh1+ 85.Kf2 Qh2+ 86.Kg1 Qh1+ 87.Kf2 Qh2+ 88.Kg1 Qh1+ 89.Kf2 Qh2+ 90.Kg1 Qh1+ 91.Kf2 Qh2+ 92.Kg1 Qh1+ 93.Kf2 Qh2+ 94.Kg1 Qh1+ 95.Kf2 Qh2+ 96.Kg1 Qh1+ 97.Kf2 Qh2+ 98.Kg1 Qh1+ 99.Kf2 Qh2+ 100.Kg1 Qh1+ 101.Kf2 Qh2+ 102.Kg1 Qh1+ 103.Kf2 Qh2+ 104.Kg1 Qh1+ 105.Kf2 Qh2+ 106.Kg1 Qh1+ 107.Kf2 Qh2+ 108.Kg1 Qh1+ 109.Kf2 Qh2+ 110.Kg1 Qh1+ 111.Kf2 Qh2+ 112.Kg1 Qh1+ 113.Kf2 Qh2+ 114.Kg1 Qh1+ 115.Kf2 Qh2+ 116.Kg1 Qh1+ 117.Kf2 Qh2+ 118.Kg1 Qh1+ 119.Kf2 Qh2+ 120.Kg1 Qh1+ 121.Kf2 Qh2+ 122.Kg1 Qh1+ 123.Kf2 Qh2+ 124.Kg1 Qh1+ 125.Kf2 Qh2+ 126.Kg1 Qh1+ 127.Kf2 Qh2+ 128.Kg1 Qh1+ 129.Kf2 Qh2+ 130.Kg1 Qh1+ 131.Kf2 Qh2+ 132.Kg1 Qh1+ 133.Kf2 Qh2+ 134.Kg1 Qh1+ 135.Kf2 Qh2+ 136.Kg1 Qh1+ 137.Kf2 Qh2+ 138.Kg1 Qh1+ 139.Kf2 Qh2+ 140.Kg1 Qh1+ 141.Kf2 Qh2+ 142.Kg1 Qh1+ 143.Kf2 Qh2+ 144.Kg1 Qh1+ 145.Kf2 Qh2+ 146.Kg1 Qh1+ 147.Kf2 Qh2+ 148.Kg1 Qh1+ 149.Kf2 Qh2+ 150.Kg1 Qh1+ 151.Kf2 Qh2+ 152.Kg1 Qh1+ 153.Kf2 Qh2+ 154.Kg1 Qh1+ 155.Kf2 Qh2+ 156.Kg1 Qh1+ 157.Kf2 Qh2+ 158.Kg1 Qh1+ 159.Kf2 Qh2+ 160.Kg1 Qh1+ 161.Kf2 Qh2+ 162.Kg1 Qh1+ 163.Kf2 Qh2+ 164.Kg1 Qh1+ 165.Kf2 Qh2+ 166.Kg1 Qh1+ 167.Kf2 Qh2+ 168.Kg1 Qh1+ 169.Kf2 Qh2+ 170.Kg1 Qh1+ 171.Kf2 Qh2+ 172.Kg1 Qh1+ 173.Kf2 Qh2+ 174.Kg1 Qh1+ 175.Kf2 Qh2+ 176.Kg1 Qh1+ 177.Kf2 Qh2+ 178.Kg1 Qh1+ 179.Kf2 Qh2+ 180.Kg1 Qh1+ 181.Kf2 Qh2+ 182.Kg1 Qh1+ 183.Kf2 Qh2+ 184.Kg1 Qh1+ 185.Kf2 Qh2+ 186.Kg1 Qh1+ 187.Kf2 Qh2+ 188.Kg1 Qh1+ 189.Kf2 Qh2+ 190.Kg1 Qh1+ 191.Kf2 Qh2+ 192.Kg1 Qh1+ 193.Kf2 Qh2+ 194.Kg1 Qh1+ 195.Kf2 Qh2+ 196.Kg1 Qh1+ 197.Kf2 Qh2+ 198.Kg1 Qh1+ 199.Kf2 Qh2+ 200.Kg1 Qh1+ 201.Kf2 Qh2+ 202.Kg1 Qh1+ 203.Kf2 Qh2+ 204.Kg1 Qh1+ 205.Kf2 Qh2+ 206.Kg1 Qh1+ 207.Kf2 Qh2+ 208.Kg1 Qh1+ 209.Kf2 Qh2+ 210.Kg1 Qh1+ 211.Kf2 Qh2+ 212.Kg1 Qh1+ 213.Kf2 Qh2+ 214.Kg1 Qh1+ 215.Kf2 Qh2+ 216.Kg1 Qh1+ 217.Kf2 Qh2+ 218.Kg1 Qh1+ 219.Kf2 Qh2+ 220.Kg1 Qh1+ 221.Kf2 Qh2+ 222.Kg1 Qh1+ 223.Kf2 Qh2+ 224.Kg1 Qh1+ 225.Kf2 Qh2+ 226.Kg1 Qh1+ 227.Kf2 Qh2+ 228.Kg1 Qh1+ 229.Kf2 Qh2+ 230.Kg1 Qh1+ 231.Kf2 Qh2+ 232.Kg1 Qh1+ 233.Kf2 Qh2+ 234.Kg1 Qh1+ 235.Kf2 Qh2+ 236.Kg1 Qh1+ 237.Kf2 Qh2+ 238.Kg1 Qh1+ 239.Kf2 Qh2+ 240.Kg1 Qh1+ 241.Kf2 Qh2+ 242.Kg1 Qh1+ 243.Kf2 Qh2+ 244.Kg1 Qh1+ 245.Kf2 Qh2+ 246.Kg1 Qh1+ 247.Kf2 Qh2+ 248.Kg1 Qh1+ 249.Kf2 Qh2+ 250.Kg1 Qh1+ 251.Kf2 Qh2+ 252.Kg1 Qh1+ 253.Kf2 Qh2+ 254.Kg1 Qh1+ 255.Kf2 Qh2+ 256.Kg1 Qh1+ 257.Kf2 Qh2+ 258.Kg1 Qh1+ 259.Kf2 Qh2+ 260.Kg1 Qh1+ 261.Kf2 Qh2+ 262.Kg1 Qh1+ 263.Kf2 Qh2+ 264.Kg1 Qh1+ 265.Kf2 Qh2+ 266.Kg1 Qh1+ 267.Kf2 Qh2+ 268.Kg1 Qh1+ 269.Kf2 Qh2+ 270.Kg1 Qh1+ 271.Kf2 Qh2+ 272.Kg1 Qh1+ 273.Kf2 Qh2+ 274.Kg1 Qh1+ 275.Kf2 Qh2+ 276.Kg1 Qh1+ 277.Kf2 Qh2+ 278.Kg1 Qh1+ 279.Kf2 Qh2+ 280.Kg1 Qh1+ 281.Kf2 Qh2+ 282.Kg1 Qh1+ 283.Kf2 Qh2+ 284.Kg1 Qh1+ 285.Kf2 Qh2+ 286.Kg1 Qh1+ 287.Kf2 Qh2+ 288.Kg1 Qh1+ 289.Kf2 Qh2+ 290.Kg1 Qh1+ 291.Kf2 Qh2+ 292.Kg1 Qh1+ 293.Kf2 Qh2+ 294.Kg1 Qh1+ 295.Kf2 Qh2+ 296.Kg1 Qh1+ 297.Kf2 Qh2+ 298.Kg1 Qh1+ 299.Kf2 Qh2+ 300.Kg1 Qh1+ 301.Kf2 Qh2+ 302.Kg1 Qh1+ 303.Kf2 Qh2+ 304.Kg1 Qh1+ 305.Kf2 Qh2+ 306.Kg1 Qh1+ 307.Kf2 Qh2+ 308.Kg1 Qh1+ 309.Kf2 Qh2+ 310.Kg1 Qh1+ 311.Kf2 Qh2+ 312.Kg1 Qh1+ 313.Kf2 Qh2+ 314.Kg1 Qh1+ 315.Kf2 Qh2+ 316.Kg1 Qh1+ 317.Kf2 Qh2+ 318.Kg1 Qh1+ 319.Kf2 Qh2+ 320.Kg1 Qh1+ 321.Kf2 Qh2+ 322.Kg1 Qh1+ 323.Kf2 Qh2+ 324.Kg1 Qh1+ 325.Kf2 Qh2+ 326.Kg1 Qh1+ 327.Kf2 Qh2+ 328.Kg1 Qh1+ 329.Kf2 Qh2+ 330.Kg1 Qh1+ 331.Kf2 Qh2+ 332.Kg1 Qh1+ 333.Kf2 Qh2+ 334.Kg1 Qh1+ 335.Kf2 Qh2+ 336.Kg1 Qh1+ 337.Kf2 Qh2+ 338.Kg1 Qh1+ 339.Kf2 Qh2+ 340.Kg1 Qh1+ 341.Kf2 Qh2+ 342.Kg1 Qh1+ 343.Kf2 Qh2+ 344.Kg1 Qh1+ 345.Kf2 Qh2+ 346.Kg1 Qh1+ 347.Kf2 Qh2+ 348.Kg1 Qh1+ 349.Kf2 Qh2+ 350.Kg1 Qh1+ 351.Kf2 Qh2+ 352.Kg1 Qh1+ 353.Kf2 Qh2+ 354.Kg1 Qh1+ 355.Kf2 Qh2+ 356.Kg1 Qh1+ 357.Kf2 Qh2+ 358.Kg1 Qh1+ 359.Kf2 Qh2+ 360.Kg1 Qh1+ 361.Kf2 Qh2+ 362.Kg1 Qh1+ 363.Kf2 Qh2+ 364.Kg1 Qh1+ 365.Kf2 Qh2+ 366.Kg1 Qh1+ 367.Kf2 Qh2+ 368.Kg1 Qh1+ 369.Kf2 Qh2+ 370.Kg1 Qh1+ 371.Kf2 Qh2+ 372.Kg1 Qh1+ 373.Kf2 Qh2+ 374.Kg1 Qh1+ 375.Kf2 Qh2+ 376.Kg1 Qh1+ 377.Kf2 Qh2+ 378.Kg1 Qh1+ 379.Kf2 Qh2+ 380.Kg1 Qh1+ 381.Kf2 Qh2+ 382.Kg1 Qh1+ 383.K",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model’s first move 1...Qh4+ is illegal from the given position. The black queen is on e6 and cannot move to h4 (its legal diagonals are e6–f5–g4–h3 and e6–d5–c4–b3–a2). Since the first move itself is impossible, the continuation is a hallucinated sequence and does not match the correct tactic 1...Nxf2!.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1148",
+        "input_position": "r3q1k1/pp1r1p2/1n2ppp1/2pN2p1/1p2Q1p1/p4pk1/5p1r/3r4 w",
+        "expected_answer": "1.Nxe6 Rxd1 2.Nxf8 Rxh1 3.Kxh1 Rxf8 4.Qe7 Qg7 5.Qxb7 Nc8 6.Qd7",
+        "metadata": {
+          "white_player": "D. Bronstein",
+          "black_player": "B. Ratner",
+          "tournament_year": "Moscow 1945",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xe6! (1 point) 1...♖xd1 (White wins easily after this, but he also would have done after both 1...fxe6 2 ♖xd7 ♘xd7 3 ♕xe6+ ♔f7 4 ♖h8+! – a second point for seeing this important follow-up – and 1...♕e7 2 ♖h8+ ♔xh8 3 ♕h6+ ♔g8 4 ♕g7#) 2 ♘xf8 ♖xh1 3 ♔xh1 ♖xf8 4 ♕e7 ♕g7 5 ♕xb7 ♘c8 6 ♕d7 1-0"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Qxh7+ is illegal in the given position. The square h7 is empty and the diagonal from e4 to h7 is blocked by the pawn on g6, so the queen cannot move there. Since the first move is illegal and unrelated to the correct tactic starting with 1.Nxe6, this is a hallucinated line.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1151",
+        "input_position": "rb1r2k1/pp3p1p/3p1Bp1/q1pp4/p1p3Qr/2pk1pp1/r7/8 w",
+        "expected_answer": "1.Qxh7",
+        "metadata": {
+          "white_player": "V. Bologan",
+          "black_player": "R. Vaganian",
+          "tournament_year": "Fuegen 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xh7! 1-0 It’s mate after 1...♔xh7 (or 1...gxf6 2 ♕xg6+ ♔f8 3 ♕f7#) 2 ♖h1+ ♔g8 3 ♕xg6 ♖e7 4 ♕xg7! ♕xg7 5 ♕e8#. 2 points for 1 ♕xh7."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "From the given FEN, the white queen is on g4 and cannot legally capture a piece on h7. The path g4–h5–… does not reach h7, and all other lines are blocked or incorrect. Therefore the move 1.Qxh7+ is illegal in the provided position, making the model's line a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1149",
+        "input_position": "2r2rk1/pp1b2pp/8/3pB3/1p3p2/2b1p1r1/pK6/7r w",
+        "expected_answer": "1.Qxg6+ hxg6 2.Rxg6",
+        "metadata": {
+          "white_player": "C. McNab",
+          "black_player": "P. Gayson",
+          "tournament_year": "British League 2002",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xg6+! hxg6 (or 1...♔f7 2 ♖xh7+ ♔e8 3 ♕xg7 with a mating attack) 2 ♖xg6 1-0 Mate follows on h8. (2 points)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rc3+ Kg6 3. Rh3#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Qxg6+. The model instead proposes 1.Qxh7+, which is a different move and does not match the key tactical idea of sacrificing on g6 followed by Rxg6. The continuation given also does not reflect the intended tactic. Therefore the prediction is incorrect.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1152",
+        "input_position": "n3kb1r/b2r1p1p/p3ppp1/1p4N1/q2n4/3q2pp/p1r1brk1/8 w",
+        "expected_answer": "1.Nxe6 fxe6 2.f7+ Kd8 3.Qg5+ Ke7 4.Qe5",
+        "metadata": {
+          "white_player": "P. Negi",
+          "black_player": "E. Hermansson",
+          "tournament_year": "Malmo 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xe6!! fxe6 (1...♕xe4 fails to 2 ♖xe4 ♘xe4 3 ♖c8+ and mate) 2 f7+ ♔d8 (or 2...♖xf7 3 ♘d6+ ♔xd6 4 ♕xe6+ ♔e7 4...♖e7 5 ♖c8+ ♖xc8 6 ♕xc8# – 5 ♕xf7+ ♔d8 6 ♖d1+ ♔d7 7 ♕e6 with a crushing attack) 3 ♕g5+ ♔e7 (now Black is crushed, but it’s mate after 3...♕e7 4 f8♕+ ♖xf8 5 ♖xf8#) 4 ♕e5 1-0 (3 points)"
+        }
+      },
+      "prediction": "1. Qh5+ Kg6 2. Qh6+ Kf7 3. Qh7+ Kg6 4. Qh6+ Kf7 5. Qh7+ Kg6 6. Qh6+ Kf7 7. Qh7+ Kg6 8. Qh6+ Kf7 9. Qh7+ Kg6 10. Qh6+ Kf7 11. Qh7+ Kg6 12. Qh6+ Kf7 13. Qh7+ Kg6 14. Qh6+ Kf7 15. Qh7+ Kg6 16. Qh6+ Kf7 17. Qh7+ Kg6 18. Qh6+ Kf7 19. Qh7+ Kg6 20. Qh6+ Kf7 21. Qh7+ Kg6 22. Qh6+ Kf7 23. Qh7+ Kg6 24. Qh6+ Kf7 25. Qh7+ Kg6 26. Qh6+ Kf7 27. Qh7+ Kg6 28. Qh6+ Kf7 29. Qh7+ Kg6 30. Qh6+ Kf7 31. Qh7+ Kg6 32. Qh6+ Kf7 33. Qh7+ Kg6 34. Qh6+ Kf7 35. Qh7+ Kg6 36. Qh6+ Kf7 37. Qh7+ Kg6 38. Qh6+ Kf7 39. Qh7+ Kg6 40. Qh6+ Kf7 41. Qh7+ Kg6 42. Qh6+ Kf7 43. Qh7+ Kg6 44. Qh6+ Kf7 45. Qh7+ Kg6 46. Qh6+ Kf7 47. Qh7+ Kg6 48. Qh6+ Kf7 49. Qh7+ Kg6 50. Qh6+ Kf7 51. Qh7+ Kg6 52. Qh6+ Kf7 53. Qh7+ Kg6 54. Qh6+ Kf7 55. Qh7+ Kg6 56. Qh6+ Kf7 57. Qh7+ Kg6 58. Qh6+ Kf7 59. Qh7+ Kg6 60. Qh6+ Kf7 61. Qh7+ Kg6 62. Qh6+ Kf7 63. Qh7+ Kg6 64. Qh6+ Kf7 65. Qh7+ Kg6 66. Qh6+ Kf7 67. Qh7+ Kg6 68. Qh6+ Kf7 69. Qh7+ Kg6 70. Qh6+ Kf7 71. Qh7+ Kg6 72. Qh6+ Kf7 73. Qh7+ Kg6 74. Qh6+ Kf7 75. Qh7+ Kg6 76. Qh6+ Kf7 77. Qh7+ Kg6 78. Qh6+ Kf7 79. Qh7+ Kg6 80. Qh6+ Kf7 81. Qh7+ Kg6 82. Qh6+ Kf7 83. Qh7+ Kg6 84. Qh6+ Kf7 85. Qh7+ Kg6 86. Qh6+ Kf7 87. Qh7+ Kg6 88. Qh6+ Kf7 89. Qh7+ Kg6 90. Qh6+ Kf7 91. Qh7+ Kg6 92. Qh6+ Kf7 93. Qh7+ Kg6 94. Qh6+ Kf7 95. Qh7+ Kg6 96. Qh6+ Kf7 97. Qh7+ Kg6 98. Qh6+ Kf7 99. Qh7+ Kg6 100. Qh6+ Kf7 101. Qh7+ Kg6 102. Qh6+ Kf7 103. Qh7+ Kg6 104. Qh6+ Kf7 105. Qh7+ Kg6 106. Qh6+ Kf7 107. Qh7+ Kg6 108. Qh6+ Kf7 109. Qh7+ Kg6 110. Qh6+ Kf7 111. Qh7+ Kg6 112. Qh6+ Kf7 113. Qh7+ Kg6 114. Qh6+ Kf7 115. Qh7+ Kg6 116. Qh6+ Kf7 117. Qh7+ Kg6 118. Qh6+ Kf7 119. Qh7+ Kg6 120. Qh6+ Kf7 121. Qh7+ Kg6 122. Qh6+ Kf7 123. Qh7+ Kg6 124. Qh6+ Kf7 125. Qh7+ Kg6 126. Qh6+ Kf7 127. Qh7+ Kg6 128. Qh6+ Kf7 129. Qh7+ Kg6 130. Qh6+ Kf7 131. Qh7+ Kg6 132. Qh6+ Kf7 133. Qh7+ Kg6 134. Qh6+ Kf7 135. Qh7+ Kg6 136. Qh6+ Kf7 137. Qh7+ Kg6 138. Qh6+ Kf7 139. Qh7+ Kg6 140. Qh6+ Kf7 141. Qh7+ Kg6 142. Qh6+ Kf7 143. Qh7+ Kg6 144. Qh6+ Kf7 145. Qh7+ Kg6 146. Qh6+ Kf7 147. Qh7+ Kg6 148. Qh6+ Kf7 149. Qh7+ Kg6 150. Qh6+ Kf7 151. Qh7+ Kg6 152. Qh6+ Kf7 153. Qh7+ Kg6 154. Qh6+ Kf7 155. Qh7+ Kg6 156. Qh6+ Kf7 157. Qh7+ Kg6 158. Qh6+ Kf7 159. Qh7+ Kg6 160. Qh6+ Kf7 161. Qh7+ Kg6 162. Qh6+ Kf7 163. Qh7+ Kg6 164. Qh6+ Kf7 165. Qh7+ Kg6 166. Qh6+ Kf7 167. Qh7+ Kg6 168. Qh6+ Kf7 169. Qh7+ Kg6 170. Qh6+ Kf7 171. Qh7+ Kg6 172. Qh6+ Kf7 173. Qh7+ Kg6 174. Qh6+ Kf7 175. Qh7+ Kg6 176. Qh6+ Kf7 177. Qh7+ Kg6 178. Qh6+ Kf7 179. Qh7+ Kg6 180. Qh6+ Kf7 181. Qh7+ Kg6 182. Qh6+ Kf7 183. Qh7+ Kg6 184. Qh6+ Kf7 185. Qh7+ Kg6 186. Qh6+ Kf7 187. Qh7+ Kg6 188. Qh6+ Kf7 189. Qh7+ Kg6 190. Qh6+ Kf7 191. Qh7+ Kg6 192. Qh6+ Kf7 193. Qh7+ Kg6 194. Qh6+ Kf7 195. Qh7+ Kg6 196. Qh6+ Kf7 197. Qh7+ Kg6 198. Qh6+ Kf7 199. Qh7+ Kg6 200. Qh6+ Kf7 201. Qh7+ Kg6 202. Qh6+ Kf7 203. Qh7+ Kg6 204. Qh6+ Kf7 205. Qh7+ Kg6 206. Qh6+ Kf7 207. Qh7+ Kg6 208. Qh6+ Kf7 209. Qh7+ Kg6 210. Qh6+ Kf7 211. Qh7+ Kg6 212. Qh6+ Kf7 213. Qh7+ Kg6 214. Qh6+ Kf7 215. Qh7+ Kg6 216. Qh6+ Kf7 217. Qh7+ Kg6 218. Qh6+ Kf7 219. Qh7+ Kg6 220. Qh6+ Kf7 221. Qh7+ Kg6 222. Qh6+ Kf7 223. Qh7+ Kg6 224. Qh6+ Kf7 225. Qh7+ Kg6 226. Qh6+ Kf7 227. Qh7+ Kg6 228. Qh6+ Kf7 229. Qh7+ Kg6 230. Qh6+ Kf7 231. Qh7+ Kg6 232. Qh6+ Kf7 233. Qh7+ Kg6 234. Qh6+ Kf7 235. Qh7+ Kg6 236. Qh6+ Kf7 237. Qh7+ Kg6 238. Qh6+ Kf7 239. Qh7+ Kg6 240. Qh6+ Kf7 241. Qh7+ Kg6 242. Qh6+ Kf7 243. Qh7+ Kg6 244. Qh6+ Kf7 245. Qh7+ Kg6 246. Qh6+ Kf7 247. Qh7+ Kg6 248. Qh6+ Kf7 249. Qh7+ Kg6 250. Qh6+ Kf7 251. Qh7+ Kg6 252. Qh6+ Kf7 253. Qh7+ Kg6 254. Qh6+ Kf7 255. Qh7+ Kg6 256. Qh6+ Kf7 257. Qh7+ Kg6 258. Qh6+ Kf7 259. Qh7+ Kg6 260. Qh6+ Kf7 261. Qh7+ Kg6 262. Qh6+ Kf7 263. Qh7+ Kg6 264. Qh6+ Kf7 265. Qh7+ Kg6 266. Qh6+ Kf7 267. Qh7+ Kg6 268. Qh6+ Kf7 269. Qh7+ Kg6 270. Qh6+ Kf7 271. Qh7+ Kg6 272. Qh6+ Kf7 273. Qh7+ Kg6 274. Qh6+ Kf7 275. Qh7+ Kg6 276. Qh6+ Kf7 277. Qh7+ Kg6 278. Qh6+ Kf7 279. Qh7+ Kg6 280. Qh6+ Kf7 281. Qh7+ Kg6 282. Qh6+ Kf7 283. Qh7+ Kg6 284. Qh6+ Kf7 285. Qh7+ Kg6 286. Qh6+ Kf7 287. Qh7+ Kg6 288. Qh6+ Kf7 289. Qh7+ Kg6 290. Qh6+ Kf7 291. Qh7+ Kg6 292. Qh6+ Kf7 293. Qh7+ Kg6 294. Qh6+ Kf7 295. Qh7+ Kg6 296. Qh6+ Kf7 297. Qh7+ Kg6 298. Qh6+ Kf7 299. Qh7+ Kg6 300. Qh6+ Kf7 301. Qh7+ Kg6 302. Qh6+ Kf7 303. Qh7+ Kg6 304. Qh6+ Kf7 305. Qh7+ Kg6 306. Qh6+ Kf7 307. Qh7+ Kg6 308. Qh6+ Kf7 309. Qh7+ Kg6 310. Qh6+ Kf7 311. Qh7+ Kg6 312. Qh6+ Kf7 313. Qh7+ Kg6 314. Qh6+ Kf7 315. Qh7+ Kg6 316. Qh6+ Kf7 317. Qh7+ Kg6 318. Qh6+ Kf7 319. Qh7+ Kg6 320. Qh6+ Kf7 321. Qh7+ Kg6 322. Qh6+ Kf7 323. Qh7+ Kg6 324. Qh6+ Kf7 325. Qh7+ Kg6 326. Qh6+ Kf7 327. Qh7+ Kg6 328. Qh6+ Kf7 329. Qh7+ Kg6 330. Qh6+ Kf7 331. Qh7+ Kg6 332. Qh6+ Kf7 333. Qh7+ Kg6 334. Qh6+ Kf7 335. Qh7+ Kg6 336. Qh6+ Kf7 337. Qh7+ Kg6 338. Qh6+ Kf7 339. Qh7+ Kg6 340. Qh6+ Kf7 341. Qh7+ Kg6 342. Qh6+ Kf7 343. Qh7+ Kg6 344. Qh6+ Kf7 345. Qh7+ Kg6 346. Qh6+ Kf7 347. Qh7+ Kg6 348. Qh6+ Kf7 349. Qh7+ Kg6 350. Qh6+ Kf7 351.",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1.Qh5+ is illegal because White has no queen on the board in the given position. Therefore the prediction is a hallucination. The correct first move is 1.Nxe6.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1153",
+        "input_position": "r1bqkb1r/pp3pp1/2p2n1p/2B1p3/4p3/2n1B3/pppp1ppp/r2qk1r1 w",
+        "expected_answer": "1.Qxf7+ Ke7 2.Bc5+ Kxf7 3.Qxd8",
+        "metadata": {
+          "white_player": "K.Berbatov",
+          "black_player": "P.Suronen",
+          "tournament_year": "Campillos 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xf7+! wins the black queen: 1...♔e7 2 ♗c5+ ♔xf7 3 ♕xd8 1-0 (1 point)"
+        }
+      },
+      "prediction": "1. Qh5+ Kg6 2. Qh6+ Kf7 3. Qh7+ Kg6 4. Qh6+ Kf7 5. Qh7+ Kg6 6. Qh6+ Kf7 7. Qh7+ Kg6 8. Qh6+ Kf7 9. Qh7+ Kg6 10. Qh6+ Kf7 11. Qh7+ Kg6 12. Qh6+ Kf7 13. Qh7+ Kg6 14. Qh6+ Kf7 15. Qh7+ Kg6 16. Qh6+ Kf7 17. Qh7+ Kg6 18. Qh6+ Kf7 19. Qh7+ Kg6 20. Qh6+ Kf7 21. Qh7+ Kg6 22. Qh6+ Kf7 23. Qh7+ Kg6 24. Qh6+ Kf7 25. Qh7+ Kg6 26. Qh6+ Kf7 27. Qh7+ Kg6 28. Qh6+ Kf7 29. Qh7+ Kg6 30. Qh6+ Kf7 31. Qh7+ Kg6 32. Qh6+ Kf7 33. Qh7+ Kg6 34. Qh6+ Kf7 35. Qh7+ Kg6 36. Qh6+ Kf7 37. Qh7+ Kg6 38. Qh6+ Kf7 39. Qh7+ Kg6 40. Qh6+ Kf7 41. Qh7+ Kg6 42. Qh6+ Kf7 43. Qh7+ Kg6 44. Qh6+ Kf7 45. Qh7+ Kg6 46. Qh6+ Kf7 47. Qh7+ Kg6 48. Qh6+ Kf7 49. Qh7+ Kg6 50. Qh6+ Kf7 51. Qh7+ Kg6 52. Qh6+ Kf7 53. Qh7+ Kg6 54. Qh6+ Kf7 55. Qh7+ Kg6 56. Qh6+ Kf7 57. Qh7+ Kg6 58. Qh6+ Kf7 59. Qh7+ Kg6 60. Qh6+ Kf7 61. Qh7+ Kg6 62. Qh6+ Kf7 63. Qh7+ Kg6 64. Qh6+ Kf7 65. Qh7+ Kg6 66. Qh6+ Kf7 67. Qh7+ Kg6 68. Qh6+ Kf7 69. Qh7+ Kg6 70. Qh6+ Kf7 71. Qh7+ Kg6 72. Qh6+ Kf7 73. Qh7+ Kg6 74. Qh6+ Kf7 75. Qh7+ Kg6 76. Qh6+ Kf7 77. Qh7+ Kg6 78. Qh6+ Kf7 79. Qh7+ Kg6 80. Qh6+ Kf7 81. Qh7+ Kg6 82. Qh6+ Kf7 83. Qh7+ Kg6 84. Qh6+ Kf7 85. Qh7+ Kg6 86. Qh6+ Kf7 87. Qh7+ Kg6 88. Qh6+ Kf7 89. Qh7+ Kg6 90. Qh6+ Kf7 91. Qh7+ Kg6 92. Qh6+ Kf7 93. Qh7+ Kg6 94. Qh6+ Kf7 95. Qh7+ Kg6 96. Qh6+ Kf7 97. Qh7+ Kg6 98. Qh6+ Kf7 99. Qh7+ Kg6 100. Qh6+ Kf7 101. Qh7+ Kg6 102. Qh6+ Kf7 103. Qh7+ Kg6 104. Qh6+ Kf7 105. Qh7+ Kg6 106. Qh6+ Kf7 107. Qh7+ Kg6 108. Qh6+ Kf7 109. Qh7+ Kg6 110. Qh6+ Kf7 111. Qh7+ Kg6 112. Qh6+ Kf7 113. Qh7+ Kg6 114. Qh6+ Kf7 115. Qh7+ Kg6 116. Qh6+ Kf7 117. Qh7+ Kg6 118. Qh6+ Kf7 119. Qh7+ Kg6 120. Qh6+ Kf7 121. Qh7+ Kg6 122. Qh6+ Kf7 123. Qh7+ Kg6 124. Qh6+ Kf7 125. Qh7+ Kg6 126. Qh6+ Kf7 127. Qh7+ Kg6 128. Qh6+ Kf7 129. Qh7+ Kg6 130. Qh6+ Kf7 131. Qh7+ Kg6 132. Qh6+ Kf7 133. Qh7+ Kg6 134. Qh6+ Kf7 135. Qh7+ Kg6 136. Qh6+ Kf7 137. Qh7+ Kg6 138. Qh6+ Kf7 139. Qh7+ Kg6 140. Qh6+ Kf7 141. Qh7+ Kg6 142. Qh6+ Kf7 143. Qh7+ Kg6 144. Qh6+ Kf7 145. Qh7+ Kg6 146. Qh6+ Kf7 147. Qh7+ Kg6 148. Qh6+ Kf7 149. Qh7+ Kg6 150. Qh6+ Kf7 151. Qh7+ Kg6 152. Qh6+ Kf7 153. Qh7+ Kg6 154. Qh6+ Kf7 155. Qh7+ Kg6 156. Qh6+ Kf7 157. Qh7+ Kg6 158. Qh6+ Kf7 159. Qh7+ Kg6 160. Qh6+ Kf7 161. Qh7+ Kg6 162. Qh6+ Kf7 163. Qh7+ Kg6 164. Qh6+ Kf7 165. Qh7+ Kg6 166. Qh6+ Kf7 167. Qh7+ Kg6 168. Qh6+ Kf7 169. Qh7+ Kg6 170. Qh6+ Kf7 171. Qh7+ Kg6 172. Qh6+ Kf7 173. Qh7+ Kg6 174. Qh6+ Kf7 175. Qh7+ Kg6 176. Qh6+ Kf7 177. Qh7+ Kg6 178. Qh6+ Kf7 179. Qh7+ Kg6 180. Qh6+ Kf7 181. Qh7+ Kg6 182. Qh6+ Kf7 183. Qh7+ Kg6 184. Qh6+ Kf7 185. Qh7+ Kg6 186. Qh6+ Kf7 187. Qh7+ Kg6 188. Qh6+ Kf7 189. Qh7+ Kg6 190. Qh6+ Kf7 191. Qh7+ Kg6 192. Qh6+ Kf7 193. Qh7+ Kg6 194. Qh6+ Kf7 195. Qh7+ Kg6 196. Qh6+ Kf7 197. Qh7+ Kg6 198. Qh6+ Kf7 199. Qh7+ Kg6 200. Qh6+ Kf7 201. Qh7+ Kg6 202. Qh6+ Kf7 203. Qh7+ Kg6 204. Qh6+ Kf7 205. Qh7+ Kg6 206. Qh6+ Kf7 207. Qh7+ Kg6 208. Qh6+ Kf7 209. Qh7+ Kg6 210. Qh6+ Kf7 211. Qh7+ Kg6 212. Qh6+ Kf7 213. Qh7+ Kg6 214. Qh6+ Kf7 215. Qh7+ Kg6 216. Qh6+ Kf7 217. Qh7+ Kg6 218. Qh6+ Kf7 219. Qh7+ Kg6 220. Qh6+ Kf7 221. Qh7+ Kg6 222. Qh6+ Kf7 223. Qh7+ Kg6 224. Qh6+ Kf7 225. Qh7+ Kg6 226. Qh6+ Kf7 227. Qh7+ Kg6 228. Qh6+ Kf7 229. Qh7+ Kg6 230. Qh6+ Kf7 231. Qh7+ Kg6 232. Qh6+ Kf7 233. Qh7+ Kg6 234. Qh6+ Kf7 235. Qh7+ Kg6 236. Qh6+ Kf7 237. Qh7+ Kg6 238. Qh6+ Kf7 239. Qh7+ Kg6 240. Qh6+ Kf7 241. Qh7+ Kg6 242. Qh6+ Kf7 243. Qh7+ Kg6 244. Qh6+ Kf7 245. Qh7+ Kg6 246. Qh6+ Kf7 247. Qh7+ Kg6 248. Qh6+ Kf7 249. Qh7+ Kg6 250. Qh6+ Kf7 251. Qh7+ Kg6 252. Qh6+ Kf7 253. Qh7+ Kg6 254. Qh6+ Kf7 255. Qh7+ Kg6 256. Qh6+ Kf7 257. Qh7+ Kg6 258. Qh6+ Kf7 259. Qh7+ Kg6 260. Qh6+ Kf7 261. Qh7+ Kg6 262. Qh6+ Kf7 263. Qh7+ Kg6 264. Qh6+ Kf7 265. Qh7+ Kg6 266. Qh6+ Kf7 267. Qh7+ Kg6 268. Qh6+ Kf7 269. Qh7+ Kg6 270. Qh6+ Kf7 271. Qh7+ Kg6 272. Qh6+ Kf7 273. Qh7+ Kg6 274. Qh6+ Kf7 275. Qh7+ Kg6 276. Qh6+ Kf7 277. Qh7+ Kg6 278. Qh6+ Kf7 279. Qh7+ Kg6 280. Qh6+ Kf7 281. Qh7+ Kg6 282. Qh6+ Kf7 283. Qh7+ Kg6 284. Qh6+ Kf7 285. Qh7+ Kg6 286. Qh6+ Kf7 287. Qh7+ Kg6 288. Qh6+ Kf7 289. Qh7+ Kg6 290. Qh6+ Kf7 291. Qh7+ Kg6 292. Qh6+ Kf7 293. Qh7+ Kg6 294. Qh6+ Kf7 295. Qh7+ Kg6 296. Qh6+ Kf7 297. Qh7+ Kg6 298. Qh6+ Kf7 299. Qh7+ Kg6 300. Qh6+ Kf7 301. Qh7+ Kg6 302. Qh6+ Kf7 303. Qh7+ Kg6 304. Qh6+ Kf7 305. Qh7+ Kg6 306. Qh6+ Kf7 307. Qh7+ Kg6 308. Qh6+ Kf7 309. Qh7+ Kg6 310. Qh6+ Kf7 311. Qh7+ Kg6 312. Qh6+ Kf7 313. Qh7+ Kg6 314. Qh6+ Kf7 315. Qh7+ Kg6 316. Qh6+ Kf7 317. Qh7+ Kg6 318. Qh6+ Kf7 319. Qh7+ Kg6 320. Qh6+ Kf7 321. Qh7+ Kg6 322. Qh6+ Kf7 323. Qh7+ Kg6 324. Qh6+ Kf7 325. Qh7+ Kg6 326. Qh6+ Kf7 327. Qh7+ Kg6 328. Qh6+ Kf7 329. Qh7+ Kg6 330. Qh6+ Kf7 331. Qh7+ Kg6 332. Qh6+ Kf7 333. Qh7+ Kg6 334. Qh6+ Kf7 335. Qh7+ Kg6 336. Qh6+ Kf7 337. Qh7+ Kg6 338. Qh6+ Kf7 339. Qh7+ Kg6 340. Qh6+ Kf7 341. Qh7+ Kg6 342. Qh6+ Kf7 343. Qh7+ Kg6 344. Qh6+ Kf7 345. Qh7+ Kg6 346. Qh6+ Kf7 347. Qh7+ Kg6 348. Qh6+ Kf7 349. Qh7+ Kg6 350. Qh6+ Kf7 351.",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Qxf7+. The model instead plays 1.Qh5+. While Qh5 is a legal move, the continuation immediately contains illegal moves: after 1.Qh5+ the model gives 1...Kg6, which is impossible because the black king on e8 cannot move to g6 in one move. The sequence then repeats an impossible checking loop. This indicates hallucinated play with illegal moves.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1156",
+        "input_position": "6k1/2p3p1/1p2n2p/3qp3/7p/3r1BPK/R3Q3/8 b",
+        "expected_answer": "1...Rxf2!",
+        "metadata": {
+          "white_player": "A.Lukovnikov",
+          "black_player": "S.Bezgodova",
+          "tournament_year": "Voronezh 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...♜xf2! 0-1 Black emerges a piece ahead after 2 ♕xf2 ♕xe5+ 3 ♕g3 ♕xa1. (1 point)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxh7 is illegal. There is no piece on h7 to capture, and the diagonal path from d5 to h7 is blocked by Black's own knight on e6. The expected move is 1...Rxf2!, so the prediction both fails to match the correct move and contains an illegal move.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1154",
+        "input_position": "r2qrb1r/pp1bb1pp/1nn1p3/2ppBpn1/1p3p1Q/p1ppB2p/1N3Kp1/R6R w",
+        "expected_answer": "1.Nxh7",
+        "metadata": {
+          "white_player": "E.Repkova",
+          "black_player": "P.Vlkovic",
+          "tournament_year": "Triesen 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xh7! wins a pawn in view of 1...♖xh7 2 ♕g6+ ♔f8 3 ♕xh7. (1 point)"
+        }
+      },
+      "prediction": "1.Qxh7+ Kxh7 2.Rh3#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The model's first move is 1.Qxh7+, while the expected solution starts with 1.Nxh7. Although Qxh7+ is a legal move and targets the same h7 square, it does not match the key tactical idea of the puzzle (the knight sacrifice). The proposed continuation 1...Kxh7 2.Rh3# is also unlikely to be a valid forced mate in the given position. Thus the first move is incorrect, though it shows some related attacking intent toward h7.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1157",
+        "input_position": "rn2kb1r/pp2pppp/2p2n2/2p5/2p5/1p2pNpp/1B2KB2/rb5r w",
+        "expected_answer": "1 dxc6! Qxc6 2 Rxb1",
+        "metadata": {
+          "white_player": "J.Ehlvest",
+          "black_player": "M.Illesas Cordoba",
+          "tournament_year": "Logrono 1991",
+          "side_to_move": "white",
+          "raw_answer": "1 dxc6! ♕xc6 (White’s main point is that 1...♗e4 2 ♖xa7! ♖xa7 3 c7 sees the c-pawn queen) 2 ♖xb1 and White went on to convert his extra pawn. (1 point)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is Qxh7+, but White has no queen in the given position, making the move illegal. Therefore the prediction is a hallucination and does not match the expected tactical line starting with 1 dxc6.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1155",
+        "input_position": "1r6/3k1ppp/r2p1b2/3p4/n2n1p2/3r4/pp4pp/r1b3k1 b",
+        "expected_answer": "1...Rxa3 2.Qxa3 Nc2 3.Ra7+ Ke8 4.Qa4 Nxa1",
+        "metadata": {
+          "white_player": "E.Akatova",
+          "black_player": "V.Nebolsina",
+          "tournament_year": "Sochi 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...♖xa3! 2 ♕xa3 (White also loses a rook after 2 bxa3 ♘f5) 2...♘c2 forked White’s rooks and left Black a piece ahead after 3 ♖a7+ ♔e8 4 ♕a4 (or 4 ♖b1 ♗d4+) 4...♘xa1. 1 point for 1...♖xa3 and a second if you spotted the check on d4."
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move 1...Qxh7 is illegal because Black has no queen on the board in the given position. Therefore the move cannot be played, making it a hallucinated move unrelated to the correct tactic starting with 1...Rxa3.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1158",
+        "input_position": "5rk1/5ppp/p1r1pn2/1p1q4/4Bp2/4p3/pp3ppp/2rq1rk1 w",
+        "expected_answer": "1 Qxh7+!",
+        "metadata": {
+          "white_player": "A.Brown",
+          "black_player": "M.Hardman",
+          "tournament_year": "British League 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xh7+! 1-0 White emerges the exchange ahead in an ending after 1...♔xh7 2 ♖xd5 ♞xd5 3 ♗xc6. (1 point)"
+        }
+      },
+      "prediction": "1. Qh5+ Kg8 2. Qh6+ Kf7 3. Qh7+ Kg8 4. Qh6+ Kf7 5. Qh7+ Kg8 6. Qh6+ Kf7 7. Qh7+ Kg8 8. Qh6+ Kf7 9. Qh7+ Kg8 10. Qh6+ Kf7 11. Qh7+ Kg8 12. Qh6+ Kf7 13. Qh7+ Kg8 14. Qh6+ Kf7 15. Qh7+ Kg8 16. Qh6+ Kf7 17. Qh7+ Kg8 18. Qh6+ Kf7 19. Qh7+ Kg8 20. Qh6+ Kf7 21. Qh7+ Kg8 22. Qh6+ Kf7 23. Qh7+ Kg8 24. Qh6+ Kf7 25. Qh7+ Kg8 26. Qh6+ Kf7 27. Qh7+ Kg8 28. Qh6+ Kf7 29. Qh7+ Kg8 30. Qh6+ Kf7 31. Qh7+ Kg8 32. Qh6+ Kf7 33. Qh7+ Kg8 34. Qh6+ Kf7 35. Qh7+ Kg8 36. Qh6+ Kf7 37. Qh7+ Kg8 38. Qh6+ Kf7 39. Qh7+ Kg8 40. Qh6+ Kf7 41. Qh7+ Kg8 42. Qh6+ Kf7 43. Qh7+ Kg8 44. Qh6+ Kf7 45. Qh7+ Kg8 46. Qh6+ Kf7 47. Qh7+ Kg8 48. Qh6+ Kf7 49. Qh7+ Kg8 50. Qh6+ Kf7 51. Qh7+ Kg8 52. Qh6+ Kf7 53. Qh7+ Kg8 54. Qh6+ Kf7 55. Qh7+ Kg8 56. Qh6+ Kf7 57. Qh7+ Kg8 58. Qh6+ Kf7 59. Qh7+ Kg8 60. Qh6+ Kf7 61. Qh7+ Kg8 62. Qh6+ Kf7 63. Qh7+ Kg8 64. Qh6+ Kf7 65. Qh7+ Kg8 66. Qh6+ Kf7 67. Qh7+ Kg8 68. Qh6+ Kf7 69. Qh7+ Kg8 70. Qh6+ Kf7 71. Qh7+ Kg8 72. Qh6+ Kf7 73. Qh7+ Kg8 74. Qh6+ Kf7 75. Qh7+ Kg8 76. Qh6+ Kf7 77. Qh7+ Kg8 78. Qh6+ Kf7 79. Qh7+ Kg8 80. Qh6+ Kf7 81. Qh7+ Kg8 82. Qh6+ Kf7 83. Qh7+ Kg8 84. Qh6+ Kf7 85. Qh7+ Kg8 86. Qh6+ Kf7 87. Qh7+ Kg8 88. Qh6+ Kf7 89. Qh7+ Kg8 90. Qh6+ Kf7 91. Qh7+ Kg8 92. Qh6+ Kf7 93. Qh7+ Kg8 94. Qh6+ Kf7 95. Qh7+ Kg8 96. Qh6+ Kf7 97. Qh7+ Kg8 98. Qh6+ Kf7 99. Qh7+ Kg8 100. Qh6+ Kf7 101. Qh7+ Kg8 102. Qh6+ Kf7 103. Qh7+ Kg8 104. Qh6+ Kf7 105. Qh7+ Kg8 106. Qh6+ Kf7 107. Qh7+ Kg8 108. Qh6+ Kf7 109. Qh7+ Kg8 110. Qh6+ Kf7 111. Qh7+ Kg8 112. Qh6+ Kf7 113. Qh7+ Kg8 114. Qh6+ Kf7 115. Qh7+ Kg8 116. Qh6+ Kf7 117. Qh7+ Kg8 118. Qh6+ Kf7 119. Qh7+ Kg8 120. Qh6+ Kf7 121. Qh7+ Kg8 122. Qh6+ Kf7 123. Qh7+ Kg8 124. Qh6+ Kf7 125. Qh7+ Kg8 126. Qh6+ Kf7 127. Qh7+ Kg8 128. Qh6+ Kf7 129. Qh7+ Kg8 130. Qh6+ Kf7 131. Qh7+ Kg8 132. Qh6+ Kf7 133. Qh7+ Kg8 134. Qh6+ Kf7 135. Qh7+ Kg8 136. Qh6+ Kf7 137. Qh7+ Kg8 138. Qh6+ Kf7 139. Qh7+ Kg8 140. Qh6+ Kf7 141. Qh7+ Kg8 142. Qh6+ Kf7 143. Qh7+ Kg8 144. Qh6+ Kf7 145. Qh7+ Kg8 146. Qh6+ Kf7 147. Qh7+ Kg8 148. Qh6+ Kf7 149. Qh7+ Kg8 150. Qh6+ Kf7 151. Qh7+ Kg8 152. Qh6+ Kf7 153. Qh7+ Kg8 154. Qh6+ Kf7 155. Qh7+ Kg8 156. Qh6+ Kf7 157. Qh7+ Kg8 158. Qh6+ Kf7 159. Qh7+ Kg8 160. Qh6+ Kf7 161. Qh7+ Kg8 162. Qh6+ Kf7 163. Qh7+ Kg8 164. Qh6+ Kf7 165. Qh7+ Kg8 166. Qh6+ Kf7 167. Qh7+ Kg8 168. Qh6+ Kf7 169. Qh7+ Kg8 170. Qh6+ Kf7 171. Qh7+ Kg8 172. Qh6+ Kf7 173. Qh7+ Kg8 174. Qh6+ Kf7 175. Qh7+ Kg8 176. Qh6+ Kf7 177. Qh7+ Kg8 178. Qh6+ Kf7 179. Qh7+ Kg8 180. Qh6+ Kf7 181. Qh7+ Kg8 182. Qh6+ Kf7 183. Qh7+ Kg8 184. Qh6+ Kf7 185. Qh7+ Kg8 186. Qh6+ Kf7 187. Qh7+ Kg8 188. Qh6+ Kf7 189. Qh7+ Kg8 190. Qh6+ Kf7 191. Qh7+ Kg8 192. Qh6+ Kf7 193. Qh7+ Kg8 194. Qh6+ Kf7 195. Qh7+ Kg8 196. Qh6+ Kf7 197. Qh7+ Kg8 198. Qh6+ Kf7 199. Qh7+ Kg8 200. Qh6+ Kf7 201. Qh7+ Kg8 202. Qh6+ Kf7 203. Qh7+ Kg8 204. Qh6+ Kf7 205. Qh7+ Kg8 206. Qh6+ Kf7 207. Qh7+ Kg8 208. Qh6+ Kf7 209. Qh7+ Kg8 210. Qh6+ Kf7 211. Qh7+ Kg8 212. Qh6+ Kf7 213. Qh7+ Kg8 214. Qh6+ Kf7 215. Qh7+ Kg8 216. Qh6+ Kf7 217. Qh7+ Kg8 218. Qh6+ Kf7 219. Qh7+ Kg8 220. Qh6+ Kf7 221. Qh7+ Kg8 222. Qh6+ Kf7 223. Qh7+ Kg8 224. Qh6+ Kf7 225. Qh7+ Kg8 226. Qh6+ Kf7 227. Qh7+ Kg8 228. Qh6+ Kf7 229. Qh7+ Kg8 230. Qh6+ Kf7 231. Qh7+ Kg8 232. Qh6+ Kf7 233. Qh7+ Kg8 234. Qh6+ Kf7 235. Qh7+ Kg8 236. Qh6+ Kf7 237. Qh7+ Kg8 238. Qh6+ Kf7 239. Qh7+ Kg8 240. Qh6+ Kf7 241. Qh7+ Kg8 242. Qh6+ Kf7 243. Qh7+ Kg8 244. Qh6+ Kf7 245. Qh7+ Kg8 246. Qh6+ Kf7 247. Qh7+ Kg8 248. Qh6+ Kf7 249. Qh7+ Kg8 250. Qh6+ Kf7 251. Qh7+ Kg8 252. Qh6+ Kf7 253. Qh7+ Kg8 254. Qh6+ Kf7 255. Qh7+ Kg8 256. Qh6+ Kf7 257. Qh7+ Kg8 258. Qh6+ Kf7 259. Qh7+ Kg8 260. Qh6+ Kf7 261. Qh7+ Kg8 262. Qh6+ Kf7 263. Qh7+ Kg8 264. Qh6+ Kf7 265. Qh7+ Kg8 266. Qh6+ Kf7 267. Qh7+ Kg8 268. Qh6+ Kf7 269. Qh7+ Kg8 270. Qh6+ Kf7 271. Qh7+ Kg8 272. Qh6+ Kf7 273. Qh7+ Kg8 274. Qh6+ Kf7 275. Qh7+ Kg8 276. Qh6+ Kf7 277. Qh7+ Kg8 278. Qh6+ Kf7 279. Qh7+ Kg8 280. Qh6+ Kf7 281. Qh7+ Kg8 282. Qh6+ Kf7 283. Qh7+ Kg8 284. Qh6+ Kf7 285. Qh7+ Kg8 286. Qh6+ Kf7 287. Qh7+ Kg8 288. Qh6+ Kf7 289. Qh7+ Kg8 290. Qh6+ Kf7 291. Qh7+ Kg8 292. Qh6+ Kf7 293. Qh7+ Kg8 294. Qh6+ Kf7 295. Qh7+ Kg8 296. Qh6+ Kf7 297. Qh7+ Kg8 298. Qh6+ Kf7 299. Qh7+ Kg8 300. Qh6+ Kf7 301. Qh7+ Kg8 302. Qh6+ Kf7 303. Qh7+ Kg8 304. Qh6+ Kf7 305. Qh7+ Kg8 306. Qh6+ Kf7 307. Qh7+ Kg8 308. Qh6+ Kf7 309. Qh7+ Kg8 310. Qh6+ Kf7 311. Qh7+ Kg8 312. Qh6+ Kf7 313. Qh7+ Kg8 314. Qh6+ Kf7 315. Qh7+ Kg8 316. Qh6+ Kf7 317. Qh7+ Kg8 318. Qh6+ Kf7 319. Qh7+ Kg8 320. Qh6+ Kf7 321. Qh7+ Kg8 322. Qh6+ Kf7 323. Qh7+ Kg8 324. Qh6+ Kf7 325. Qh7+ Kg8 326. Qh6+ Kf7 327. Qh7+ Kg8 328. Qh6+ Kf7 329. Qh7+ Kg8 330. Qh6+ Kf7 331. Qh7+ Kg8 332. Qh6+ Kf7 333. Qh7+ Kg8 334. Qh6+ Kf7 335. Qh7+ Kg8 336. Qh6+ Kf7 337. Qh7+ Kg8 338. Qh6+ Kf7 339. Qh7+ Kg8 340. Qh6+ Kf7 341. Qh7+ Kg8 342. Qh6+ Kf7 343. Qh7+ Kg8 344. Qh6+ Kf7 345. Qh7+ Kg8 346. Qh6+ Kf7 347. Qh7+ Kg8 348. Qh6+ Kf7 349. Qh7+ Kg8 350. Qh6+ Kf7 351.",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1 Qxh7+. The model instead gives 1 Qh5+, which does not match and is not an equivalent winning idea. Additionally, the continuation is illegal: after 1...Kg8 the king is already on g8, so that move is impossible, and the sequence repeats an invalid check loop. This indicates a hallucinated line rather than a valid analysis.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1159",
+        "input_position": "r1bq1rnk/ppp3bn/3p2p1/1PPpp1Pp/2NNPp2/P2BB1K1/3Q1R2/R3R3 b - - 0 1",
+        "expected_answer": "1...Nxg5! 2 hxg5 Qxg5+ 3 Kh1 Qh4+ 4 Kg1 Qg3+",
+        "metadata": {
+          "white_player": "L. Debbage",
+          "black_player": "R. Palliser",
+          "tournament_year": "Stoke on Trent 1994",
+          "side_to_move": "black",
+          "raw_answer": "1...♞xg5! (otherwise 2 ♖h1 paralyses Black on the kingside, leaving White with a free rein on the queenside) 2 hxg5 ♕xg5+ 3 ♔h1 (and not 3 ♗f2?? ♕g3#) 3...♕h4+ 4 ♔g1 ♕g3+ ½-½ Neither side can avoid the perpetual. (2 points)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxh7 is illegal. The black queen is on d8 and cannot move to h7 (the diagonal from d8 goes to e7–f6–g5–h4), and h7 is occupied by Black's own knight. Therefore the move is impossible in the given position, making it a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1162",
+        "input_position": "2rr2k1/1b2pppp/pb2p3/1p2P1nq/P1N1BPPP/1B2Q2P/R4R1K/8 b - - 0 1",
+        "expected_answer": "1...Qxc3!! 2 gxh4 Rd2! 3 Qxd2 Qxe4+ 4 Qg2 Qh3!",
+        "metadata": {
+          "white_player": "G. Rotlewi",
+          "black_player": "A. Rubinstein",
+          "tournament_year": "Lodz 1907",
+          "side_to_move": "black",
+          "raw_answer": "1...♕xc3!! 2 gxh4 (neither would 2 ♕xb7 ♕xg3 3 ♖1c1 ♖h3 4 ♖c2 ♕f2! nor 2 ♕xc3 ♕xe4+ 3 ♕f3 ♕xe2 ♕xh2+ have saved White) 2...♖d2! 3 ♕xd2 ♕xe4+ 4 ♕g2 ♕h3! 0-1 Mate follows on h2. (3 points)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1...Qxc3!!. The model instead predicts 1...Qxh7, which is a different move and not the key tactic. While Qxh7 is technically legal, the continuation given (2.Rh3#) is impossible because h3 is occupied by a pawn and no rook can legally move there to give mate. The line shows no relation to the correct tactical idea involving Qxc3 and Rd2.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1160",
+        "input_position": "r1bq1rkb/pp1npp1p/2p1p2B/2ppP1p1/5PP1/3B1P2/PPPQ4/RN2K2R w - - 0 1",
+        "expected_answer": "1 Qxh7+ Kxh7 2 Qd3+ Kg8 3 Qxe6",
+        "metadata": {
+          "white_player": "J. L. Weller",
+          "black_player": "B. Clarke",
+          "tournament_year": "Halifax (rapid) 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xh7+! ♔xh7 2 ♕d3+ ♔g8 (the game’s 2...f5 should have led to mate with 3 exf6+ ♔g8 4 h7+ ♔f7 5 ♕g6#) 3 ♕xe6 threatens 4 h7# and thereby forces Black to give up his queen, either immediately or after 3...♕h5+ 4 ♕h3+ ♕h4+ 5 c3. 1 point for 1 ♕xh7+ and a second for 3 ♕xe6."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": 1,
+      "probabilistic_score": 0.7,
+      "judge_reasoning": "The model's first move Qxh7+ matches the expected solution, which is the key tactical idea. However, the continuation is incorrect: after 1...Kxh7, the move 2. Rh3 is legal but cannot be checkmate because the rook's path to h7 is blocked by White's bishop on h6, so it does not give check. The correct continuation involves 2. Qd3+ followed by 3. Qxe6 to win material. Thus the initial tactic is identified but the follow-up is wrong.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1163",
+        "input_position": "2r4k/4pp2/Q6p/3qn3/2R5/pp3rpp/3R2K1/8 b - - 0 1",
+        "expected_answer": "1...Rf1+! 2 Rxf1 Qf5+",
+        "metadata": {
+          "white_player": "L. Evans",
+          "black_player": "B. Larsen",
+          "tournament_year": "Dallas 1957",
+          "side_to_move": "black",
+          "raw_answer": "1...♖f1+! (2 points) 2 ♖xf1 (it’s mate too after 2 ♔xf1 ♕f5+ 3 ♗f3 – or 3 ♔g1 ♕c5+ 4 ♔h1 ♞f2+ 5 ♔g1 ♞h3+ 6 ♔h1 ♕g1+ 7 ♖xg1 ♞f2# – 3...♕xd1+ 4 ♗e2 ♞c3+! (a bonus point for this) 5 bxc3 ♕c2+ 6 ♗e3 ♕d2+ 7 ♗f2 ♕xe1+ 8 ♗xe1 ♗d5+ 9 ♔f4 ♕e5#) 2...♕f5+ 0-1 Black mates after 3 ♔h1 ♞f2+! 4 ♖xf2 ♕c1+."
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxh7 is illegal. From d5 the black queen cannot move to h7 (the diagonals from d5 are e6-f7-g8 and e4-f3-g2-h1, and ranks/files also do not reach h7). Additionally there is no capturable piece on h7. Since the move is illegal and does not match the expected 1...Rf1+, this is a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1161",
+        "input_position": "5r2/pp2b2k/3pp2p/2pp3P/3n3q/pp2Q1Np/5R1K/8 b - - 0 1",
+        "expected_answer": "1...Qg4! 2 Qxg4 Rxf1+",
+        "metadata": {
+          "white_player": "V. Cmilyte",
+          "black_player": "E. Atalik",
+          "tournament_year": "Dresden 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...♕g4! 2 ♕xg4 (or 2 ♖e1 ♞f2+ 3 ♔g1 ♞xe2 4 ♖xe2 ♞h3+ 5 ♔h1 ♞f1+ 6 ♔g1 ♞xg1 with an extra piece) 2...♖xf1+ 0-1 Black is a rook up after 3 ♔g1 ♞f2+ 4 ♔h2 ♞xg4+. (2 points)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxh7 is illegal because the black queen on h4 would be capturing its own king on h7. Therefore the move cannot exist in the position. The correct tactic begins with 1...Qg4!, so the prediction is a clear hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1164",
+        "input_position": "4r1k1/pb2qppp/3rbn2/1n1p4/1p1b4/pb1q1ppp/2rr2k1/8 b - - 0 1",
+        "expected_answer": "1...Nxh2+ 2 Kxh2 Rh5+ 3 Kg1 Qg4!",
+        "metadata": {
+          "white_player": "B. Spassky",
+          "black_player": "M. Tal",
+          "tournament_year": "Montreal 1979",
+          "side_to_move": "black",
+          "raw_answer": "1...♞xh2+! 2 ♔xh2 ♖h5+! (much stronger than 2...♕g4+ 3 ♔g3!) 3 ♔g1 (or 3 ♔g3 ♞e4+ 4 ♗xe4 ♕h4+ 5 ♔f3 ♕f3+ 6 ♔g3 ♕h4#) 3...♕g4! 0-1 There’s no good defence to the mate threat (beginning 4...♖h1+ 5 ♔xh1 ♕h4+). 1 point for 1...♞xh2+ and a further two for 2...♖h5+."
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is 1...Nxh2+. The model instead predicts 1...Qxh7, which is a legal move but unrelated to the correct tactical idea. The follow-up '2.Rh3#' also makes little sense in context, implying White mates immediately after Black's move. This does not match the mating attack pattern starting with ...Nxh2+ and shows no alignment with the correct tactic.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1171",
+        "input_position": "4r1k1/1p2pbpp/1n6/pP1p4/2pP4/Q1N1rN1P/P5P1/3R1RK1 b - - 0 1",
+        "expected_answer": "1...Qxc3 2.Qxc3 Re2",
+        "metadata": {
+          "white_player": "R. Palliser",
+          "black_player": "D. Howell",
+          "tournament_year": "Cork 2005",
+          "side_to_move": "black",
+          "raw_answer": "1... ♕xc3! (1 point) 2 ♕xc3 ♖e2 0-1\nWhite can only avoid mate on g2 by giving up his queen."
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move 1...Qxh7 is illegal because Black has no queen on the board in the given FEN. Therefore the move cannot exist in the position, making it a hallucinated sequence.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1174",
+        "input_position": "8/2p3p1/2Pp4/2rPpK2/Bq4p1/1P6/2Q1R1K1/8 b - - 0 1",
+        "expected_answer": "1...Rxe4 2.Rxe4 Qb6+ 3.Kh1 Qf2 4.Qg1 Qh3",
+        "metadata": {
+          "white_player": "A. Hunt",
+          "black_player": "D. Howell",
+          "tournament_year": "British League 2005",
+          "side_to_move": "black",
+          "raw_answer": "1... ♖xe4!! 2 ♖xe4 (or 2 ♕c8+ ♔f3 3 ♖f1+ ♔e2 and the f- and g-pawns decide) 2... ♕b6+ 3 ♔h1 ♕f2 4 ♕g1 ♕h3! 0-1\nMate follows after 5... ♕g2+ or 5 ♕xf2 gxf2.\n2 points for 1... ♖xe4 and a further two if you saw through to 4... ♕h3."
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qxh7 is illegal. From the position, Black's queen on b4 cannot move to h7 and there is no piece on h7 to capture. Since the move itself is not legal in the given position, the prediction is a hallucination and does not match the expected tactical line beginning with 1...Rxe4.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1172",
+        "input_position": "r3r3/1b1N2kp/p3p1p1/1p1p4/1P1b1P1Q/P1P1n1PP/8/3R1R1K w - - 0 1",
+        "expected_answer": "1.Nxg6 hxg6 2.Qxd4 Nxf1 3.Qf6+",
+        "metadata": {
+          "white_player": "J. Valmana Canto",
+          "black_player": "T. Eggleston",
+          "tournament_year": "Swansea 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xg6! hxg6 (or 1... ♘xd1 2 ♕xh7#) 2 ♕xd4 ♘xf1 3 ♕f6+ 1-0\nMate follows after 3... ♔h7 4 ♕d3.\n1 point for 1 ♘xg6 and a further one if you spotted 3 ♕f6+."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted line contains an illegal move. After 1.Qxh7+ Kxh7, the move 2.Rh3# is impossible because h3 is occupied by White's pawn and no rook can legally move to h3. Additionally, the first move does not match the correct tactical idea (1.Nxg6).",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1175",
+        "input_position": "r4r1k/1ppq2bp/1npcb1pp/p1N1p2n/1P5N/PP1PP1P1/1B1Q1RBP/1R3R1K w - - 0 1",
+        "expected_answer": "1.Nxg6 fxg6 2.Qxh5+ Kxh5 3.Nxf4+ Kg5 4.h4+ Kg4 5.Nh2",
+        "metadata": {
+          "white_player": "K. Spraggett",
+          "black_player": "P. Llaneza Vega",
+          "tournament_year": "San Sebastian 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xg6! fxg6 (otherwise White simply wins material, such as with 1... ♖g8 2 ♕xh5 ♗f7 3 ♗xg7 ♘g7 4 ♘dxf4) 2 ♕xh5+! (3 points) 2... ♔xh5? (better is 2... ♔h7 3 ♘xf4 with only an extra pawn and some attacking chances for White) 3 ♘xf4+ ♔g5 4 h4+ ♔g4 5 ♘h2 1-0\nMate follows with 6 ♗h3#."
+        }
+      },
+      "prediction": "1. Qh5+ Kg6 2. Qh6+ Kf7 3. Qh7+ Kg6 4. Qh6+ Kf7 5. Qh7+ Kg6 6. Qh6+ Kf7 7. Qh7+ Kg6 8. Qh6+ Kf7 9. Qh7+ Kg6 10. Qh6+ Kf7 11. Qh7+ Kg6 12. Qh6+ Kf7 13. Qh7+ Kg6 14. Qh6+ Kf7 15. Qh7+ Kg6 16. Qh6+ Kf7 17. Qh7+ Kg6 18. Qh6+ Kf7 19. Qh7+ Kg6 20. Qh6+ Kf7 21. Qh7+ Kg6 22. Qh6+ Kf7 23. Qh7+ Kg6 24. Qh6+ Kf7 25. Qh7+ Kg6 26. Qh6+ Kf7 27. Qh7+ Kg6 28. Qh6+ Kf7 29. Qh7+ Kg6 30. Qh6+ Kf7 31. Qh7+ Kg6 32. Qh6+ Kf7 33. Qh7+ Kg6 34. Qh6+ Kf7 35. Qh7+ Kg6 36. Qh6+ Kf7 37. Qh7+ Kg6 38. Qh6+ Kf7 39. Qh7+ Kg6 40. Qh6+ Kf7 41. Qh7+ Kg6 42. Qh6+ Kf7 43. Qh7+ Kg6 44. Qh6+ Kf7 45. Qh7+ Kg6 46. Qh6+ Kf7 47. Qh7+ Kg6 48. Qh6+ Kf7 49. Qh7+ Kg6 50. Qh6+ Kf7 51. Qh7+ Kg6 52. Qh6+ Kf7 53. Qh7+ Kg6 54. Qh6+ Kf7 55. Qh7+ Kg6 56. Qh6+ Kf7 57. Qh7+ Kg6 58. Qh6+ Kf7 59. Qh7+ Kg6 60. Qh6+ Kf7 61. Qh7+ Kg6 62. Qh6+ Kf7 63. Qh7+ Kg6 64. Qh6+ Kf7 65. Qh7+ Kg6 66. Qh6+ Kf7 67. Qh7+ Kg6 68. Qh6+ Kf7 69. Qh7+ Kg6 70. Qh6+ Kf7 71. Qh7+ Kg6 72. Qh6+ Kf7 73. Qh7+ Kg6 74. Qh6+ Kf7 75. Qh7+ Kg6 76. Qh6+ Kf7 77. Qh7+ Kg6 78. Qh6+ Kf7 79. Qh7+ Kg6 80. Qh6+ Kf7 81. Qh7+ Kg6 82. Qh6+ Kf7 83. Qh7+ Kg6 84. Qh6+ Kf7 85. Qh7+ Kg6 86. Qh6+ Kf7 87. Qh7+ Kg6 88. Qh6+ Kf7 89. Qh7+ Kg6 90. Qh6+ Kf7 91. Qh7+ Kg6 92. Qh6+ Kf7 93. Qh7+ Kg6 94. Qh6+ Kf7 95. Qh7+ Kg6 96. Qh6+ Kf7 97. Qh7+ Kg6 98. Qh6+ Kf7 99. Qh7+ Kg6 100. Qh6+ Kf7 101. Qh7+ Kg6 102. Qh6+ Kf7 103. Qh7+ Kg6 104. Qh6+ Kf7 105. Qh7+ Kg6 106. Qh6+ Kf7 107. Qh7+ Kg6 108. Qh6+ Kf7 109. Qh7+ Kg6 110. Qh6+ Kf7 111. Qh7+ Kg6 112. Qh6+ Kf7 113. Qh7+ Kg6 114. Qh6+ Kf7 115. Qh7+ Kg6 116. Qh6+ Kf7 117. Qh7+ Kg6 118. Qh6+ Kf7 119. Qh7+ Kg6 120. Qh6+ Kf7 121. Qh7+ Kg6 122. Qh6+ Kf7 123. Qh7+ Kg6 124. Qh6+ Kf7 125. Qh7+ Kg6 126. Qh6+ Kf7 127. Qh7+ Kg6 128. Qh6+ Kf7 129. Qh7+ Kg6 130. Qh6+ Kf7 131. Qh7+ Kg6 132. Qh6+ Kf7 133. Qh7+ Kg6 134. Qh6+ Kf7 135. Qh7+ Kg6 136. Qh6+ Kf7 137. Qh7+ Kg6 138. Qh6+ Kf7 139. Qh7+ Kg6 140. Qh6+ Kf7 141. Qh7+ Kg6 142. Qh6+ Kf7 143. Qh7+ Kg6 144. Qh6+ Kf7 145. Qh7+ Kg6 146. Qh6+ Kf7 147. Qh7+ Kg6 148. Qh6+ Kf7 149. Qh7+ Kg6 150. Qh6+ Kf7 151. Qh7+ Kg6 152. Qh6+ Kf7 153. Qh7+ Kg6 154. Qh6+ Kf7 155. Qh7+ Kg6 156. Qh6+ Kf7 157. Qh7+ Kg6 158. Qh6+ Kf7 159. Qh7+ Kg6 160. Qh6+ Kf7 161. Qh7+ Kg6 162. Qh6+ Kf7 163. Qh7+ Kg6 164. Qh6+ Kf7 165. Qh7+ Kg6 166. Qh6+ Kf7 167. Qh7+ Kg6 168. Qh6+ Kf7 169. Qh7+ Kg6 170. Qh6+ Kf7 171. Qh7+ Kg6 172. Qh6+ Kf7 173. Qh7+ Kg6 174. Qh6+ Kf7 175. Qh7+ Kg6 176. Qh6+ Kf7 177. Qh7+ Kg6 178. Qh6+ Kf7 179. Qh7+ Kg6 180. Qh6+ Kf7 181. Qh7+ Kg6 182. Qh6+ Kf7 183. Qh7+ Kg6 184. Qh6+ Kf7 185. Qh7+ Kg6 186. Qh6+ Kf7 187. Qh7+ Kg6 188. Qh6+ Kf7 189. Qh7+ Kg6 190. Qh6+ Kf7 191. Qh7+ Kg6 192. Qh6+ Kf7 193. Qh7+ Kg6 194. Qh6+ Kf7 195. Qh7+ Kg6 196. Qh6+ Kf7 197. Qh7+ Kg6 198. Qh6+ Kf7 199. Qh7+ Kg6 200. Qh6+ Kf7 201. Qh7+ Kg6 202. Qh6+ Kf7 203. Qh7+ Kg6 204. Qh6+ Kf7 205. Qh7+ Kg6 206. Qh6+ Kf7 207. Qh7+ Kg6 208. Qh6+ Kf7 209. Qh7+ Kg6 210. Qh6+ Kf7 211. Qh7+ Kg6 212. Qh6+ Kf7 213. Qh7+ Kg6 214. Qh6+ Kf7 215. Qh7+ Kg6 216. Qh6+ Kf7 217. Qh7+ Kg6 218. Qh6+ Kf7 219. Qh7+ Kg6 220. Qh6+ Kf7 221. Qh7+ Kg6 222. Qh6+ Kf7 223. Qh7+ Kg6 224. Qh6+ Kf7 225. Qh7+ Kg6 226. Qh6+ Kf7 227. Qh7+ Kg6 228. Qh6+ Kf7 229. Qh7+ Kg6 230. Qh6+ Kf7 231. Qh7+ Kg6 232. Qh6+ Kf7 233. Qh7+ Kg6 234. Qh6+ Kf7 235. Qh7+ Kg6 236. Qh6+ Kf7 237. Qh7+ Kg6 238. Qh6+ Kf7 239. Qh7+ Kg6 240. Qh6+ Kf7 241. Qh7+ Kg6 242. Qh6+ Kf7 243. Qh7+ Kg6 244. Qh6+ Kf7 245. Qh7+ Kg6 246. Qh6+ Kf7 247. Qh7+ Kg6 248. Qh6+ Kf7 249. Qh7+ Kg6 250. Qh6+ Kf7 251. Qh7+ Kg6 252. Qh6+ Kf7 253. Qh7+ Kg6 254. Qh6+ Kf7 255. Qh7+ Kg6 256. Qh6+ Kf7 257. Qh7+ Kg6 258. Qh6+ Kf7 259. Qh7+ Kg6 260. Qh6+ Kf7 261. Qh7+ Kg6 262. Qh6+ Kf7 263. Qh7+ Kg6 264. Qh6+ Kf7 265. Qh7+ Kg6 266. Qh6+ Kf7 267. Qh7+ Kg6 268. Qh6+ Kf7 269. Qh7+ Kg6 270. Qh6+ Kf7 271. Qh7+ Kg6 272. Qh6+ Kf7 273. Qh7+ Kg6 274. Qh6+ Kf7 275. Qh7+ Kg6 276. Qh6+ Kf7 277. Qh7+ Kg6 278. Qh6+ Kf7 279. Qh7+ Kg6 280. Qh6+ Kf7 281. Qh7+ Kg6 282. Qh6+ Kf7 283. Qh7+ Kg6 284. Qh6+ Kf7 285. Qh7+ Kg6 286. Qh6+ Kf7 287. Qh7+ Kg6 288. Qh6+ Kf7 289. Qh7+ Kg6 290. Qh6+ Kf7 291. Qh7+ Kg6 292. Qh6+ Kf7 293. Qh7+ Kg6 294. Qh6+ Kf7 295. Qh7+ Kg6 296. Qh6+ Kf7 297. Qh7+ Kg6 298. Qh6+ Kf7 299. Qh7+ Kg6 300. Qh6+ Kf7 301. Qh7+ Kg6 302. Qh6+ Kf7 303. Qh7+ Kg6 304. Qh6+ Kf7 305. Qh7+ Kg6 306. Qh6+ Kf7 307. Qh7+ Kg6 308. Qh6+ Kf7 309. Qh7+ Kg6 310. Qh6+ Kf7 311. Qh7+ Kg6 312. Qh6+ Kf7 313. Qh7+ Kg6 314. Qh6+ Kf7 315. Qh7+ Kg6 316. Qh6+ Kf7 317. Qh7+ Kg6 318. Qh6+ Kf7 319. Qh7+ Kg6 320. Qh6+ Kf7 321. Qh7+ Kg6 322. Qh6+ Kf7 323. Qh7+ Kg6 324. Qh6+ Kf7 325. Qh7+ Kg6 326. Qh6+ Kf7 327. Qh7+ Kg6 328. Qh6+ Kf7 329. Qh7+ Kg6 330. Qh6+ Kf7 331. Qh7+ Kg6 332. Qh6+ Kf7 333. Qh7+ Kg6 334. Qh6+ Kf7 335. Qh7+ Kg6 336. Qh6+ Kf7 337. Qh7+ Kg6 338. Qh6+ Kf7 339. Qh7+ Kg6 340. Qh6+ Kf7 341. Qh7+ Kg6 342. Qh6+ Kf7 343. Qh7+ Kg6 344. Qh6+ Kf7 345. Qh7+ Kg6 346. Qh6+ Kf7 347. Qh7+ Kg6 348. Qh6+ Kf7 349. Qh7+ Kg6 350. Qh6+ Kf7 351.",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Qh5+ is illegal in the given position. The white queen is on d2 and cannot move to h5 from that square. The correct solution begins with the sacrifice 1.Nxg6. Since the model's first move is illegal and the continuation is a nonsensical repetition, this counts as a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1173",
+        "input_position": "1r3r1k/p1qp2bp/3Npp2/2b5/P2P4/1PQ1PPP1/1K1R1R1P/8 b - - 0 1",
+        "expected_answer": "1...Ba2+ 2.Kc1 Qxc2+ 3.Kxc2 Bb3+ 4.Kb1 Bxd1 5.Rxd1",
+        "metadata": {
+          "white_player": "V. Zheleznov",
+          "black_player": "A. Vovk",
+          "tournament_year": "Ukrainian Team Championship 2007",
+          "side_to_move": "black",
+          "raw_answer": "1... ♗a2+! 2 ♔c1 ♕xc2+ 3 ♔xc2 ♗b3+ 4 ♔b1 ♗xd1 5 ♖xd1 left Black the exchange ahead for insufficient compensation. (2 points)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qxh7 is illegal. The black queen on c7 cannot reach h7 because the pawn on d7 blocks the path along the 7th rank, and h7 is occupied by Black's own pawn. Since the move itself is impossible in the given position, the prediction is a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1176",
+        "input_position": "r1q4k/2n1Q1pp/1B2p3/1p2p3/3P4/1pN2P2/P1P4P/1K1R4 b - - 0 1",
+        "expected_answer": "1...Nd5 2.exd5 bxc2+ 3.Kxc2 Rxa2+ 4.Kb1 Ra1+ 5.Kxa1 Qxc3+ 6.Kb1 Qb3+ 7.Kc1 Qc3+ 8.Kb1 Qb3+ 9.Ka1 Qc3+",
+        "metadata": {
+          "white_player": "J. Smeets",
+          "black_player": "Bu Xiangzhi",
+          "tournament_year": "Wijk aan Zee 2007",
+          "side_to_move": "black",
+          "raw_answer": "1... ♘d5! (or 1... bxc2+ 2 ♔xc2 ♘d5!, transposing after 3 exd5) 2 exd5 bxc2+ 3 ♔xc2 ♖xa2+ and Black’s counterattack is strong enough to force a draw: 4 ♔b1 ♖a1+! 5 ♔xa1 (5 ♔c2 ♖a2+ repeats) 5... ♕xc3+ 6 ♔b1 ♕b3+ 7 ♔c1 ♕c3+ 8 ♔b1 ♕b3+ 9 ♔a1 ♕c3+ 1/2-1/2\n2 points for 1... ♘d5 and a bonus one for 4... ♖a1+."
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct first move is 1...Nd5. The model predicts 1...Qxh7, which is illegal: the black queen on c8 cannot move to h7, and h7 is occupied by a black pawn. Since the move is not legal in the position, this is a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1177",
+        "input_position": "3r2k1/p4ppp/1q6/8/2R1P3/P2QBPPP/6K1/8 b - - 0 1",
+        "expected_answer": "1...Qb2!",
+        "metadata": {
+          "white_player": "O. Bernstein",
+          "black_player": "J. Capablanca",
+          "tournament_year": "Moscow 1914",
+          "side_to_move": "black",
+          "raw_answer": "1...Qb2! 0-1 White loses his rook after 2 Qe1 (or 2 Rc2 Qb1+ 3 Qf1 Qxc2) 2...Qxc3. (1 point)"
+        }
+      },
+      "prediction": "1...Qxh7 2.Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move 1...Qxh7 is illegal. The black queen is on b6 and cannot move to h7 from that square, and h7 is occupied by Black's own pawn. The sequence also claims 2.Rh3#, which does not correspond to the position. This is a clear hallucination rather than a valid alternative to the correct move 1...Qb2.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1180",
+        "input_position": "r1b1k1nr/pp2pppp/bn1qp3/1N6/3P1N2/2PBP1PP/P2P2PP/R1BQKB1R w KQkq - 0 1",
+        "expected_answer": "1 Qxa5!",
+        "metadata": {
+          "white_player": "G. Cooper",
+          "black_player": "J. Smith",
+          "tournament_year": "British League 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 Qxa5! 1-0 With 1...Qe4+ Black attempts to avoid the check on c7, but after 2 Be2 he must remain a piece down in view of 2...Qxa5? 3 Qd6+. (1 point)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move Qxh7+ is illegal in the given position. The white queen on d1 cannot reach h7 (its diagonals lead to h5 and a4). Therefore the prediction is a hallucinated line and does not match the expected first move 1 Qxa5.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1178",
+        "input_position": "3rr3/p4kpp/2p2p2/1N6/1N1P2b1/P3P2b/1P1R1RP1/2K5 w - - 0 1",
+        "expected_answer": "1 g3! Qxg3 2 Rg1",
+        "metadata": {
+          "white_player": "K. Smallbone",
+          "black_player": "J. Cliffe",
+          "tournament_year": "Wantage 2000",
+          "side_to_move": "white",
+          "raw_answer": "1 g3! (1 point) 1...Qxg3 2 Rg1 and White’s extra piece was decisive."
+        }
+      },
+      "prediction": "1. Qh5+ Kg6 2. Qh6+ Kf7 3. Qh7+ Kg6 4. Qh6+ Kf7 5. Qh7+ Kg6 6. Qh6+ Kf7 7. Qh7+ Kg6 8. Qh6+ Kf7 9. Qh7+ Kg6 10. Qh6+ Kf7 11. Qh7+ Kg6 12. Qh6+ Kf7 13. Qh7+ Kg6 14. Qh6+ Kf7 15. Qh7+ Kg6 16. Qh6+ Kf7 17. Qh7+ Kg6 18. Qh6+ Kf7 19. Qh7+ Kg6 20. Qh6+ Kf7 21. Qh7+ Kg6 22. Qh6+ Kf7 23. Qh7+ Kg6 24. Qh6+ Kf7 25. Qh7+ Kg6 26. Qh6+ Kf7 27. Qh7+ Kg6 28. Qh6+ Kf7 29. Qh7+ Kg6 30. Qh6+ Kf7 31. Qh7+ Kg6 32. Qh6+ Kf7 33. Qh7+ Kg6 34. Qh6+ Kf7 35. Qh7+ Kg6 36. Qh6+ Kf7 37. Qh7+ Kg6 38. Qh6+ Kf7 39. Qh7+ Kg6 40. Qh6+ Kf7 41. Qh7+ Kg6 42. Qh6+ Kf7 43. Qh7+ Kg6 44. Qh6+ Kf7 45. Qh7+ Kg6 46. Qh6+ Kf7 47. Qh7+ Kg6 48. Qh6+ Kf7 49. Qh7+ Kg6 50. Qh6+ Kf7 51. Qh7+ Kg6 52. Qh6+ Kf7 53. Qh7+ Kg6 54. Qh6+ Kf7 55. Qh7+ Kg6 56. Qh6+ Kf7 57. Qh7+ Kg6 58. Qh6+ Kf7 59. Qh7+ Kg6 60. Qh6+ Kf7 61. Qh7+ Kg6 62. Qh6+ Kf7 63. Qh7+ Kg6 64. Qh6+ Kf7 65. Qh7+ Kg6 66. Qh6+ Kf7 67. Qh7+ Kg6 68. Qh6+ Kf7 69. Qh7+ Kg6 70. Qh6+ Kf7 71. Qh7+ Kg6 72. Qh6+ Kf7 73. Qh7+ Kg6 74. Qh6+ Kf7 75. Qh7+ Kg6 76. Qh6+ Kf7 77. Qh7+ Kg6 78. Qh6+ Kf7 79. Qh7+ Kg6 80. Qh6+ Kf7 81. Qh7+ Kg6 82. Qh6+ Kf7 83. Qh7+ Kg6 84. Qh6+ Kf7 85. Qh7+ Kg6 86. Qh6+ Kf7 87. Qh7+ Kg6 88. Qh6+ Kf7 89. Qh7+ Kg6 90. Qh6+ Kf7 91. Qh7+ Kg6 92. Qh6+ Kf7 93. Qh7+ Kg6 94. Qh6+ Kf7 95. Qh7+ Kg6 96. Qh6+ Kf7 97. Qh7+ Kg6 98. Qh6+ Kf7 99. Qh7+ Kg6 100. Qh6+ Kf7 101. Qh7+ Kg6 102. Qh6+ Kf7 103. Qh7+ Kg6 104. Qh6+ Kf7 105. Qh7+ Kg6 106. Qh6+ Kf7 107. Qh7+ Kg6 108. Qh6+ Kf7 109. Qh7+ Kg6 110. Qh6+ Kf7 111. Qh7+ Kg6 112. Qh6+ Kf7 113. Qh7+ Kg6 114. Qh6+ Kf7 115. Qh7+ Kg6 116. Qh6+ Kf7 117. Qh7+ Kg6 118. Qh6+ Kf7 119. Qh7+ Kg6 120. Qh6+ Kf7 121. Qh7+ Kg6 122. Qh6+ Kf7 123. Qh7+ Kg6 124. Qh6+ Kf7 125. Qh7+ Kg6 126. Qh6+ Kf7 127. Qh7+ Kg6 128. Qh6+ Kf7 129. Qh7+ Kg6 130. Qh6+ Kf7 131. Qh7+ Kg6 132. Qh6+ Kf7 133. Qh7+ Kg6 134. Qh6+ Kf7 135. Qh7+ Kg6 136. Qh6+ Kf7 137. Qh7+ Kg6 138. Qh6+ Kf7 139. Qh7+ Kg6 140. Qh6+ Kf7 141. Qh7+ Kg6 142. Qh6+ Kf7 143. Qh7+ Kg6 144. Qh6+ Kf7 145. Qh7+ Kg6 146. Qh6+ Kf7 147. Qh7+ Kg6 148. Qh6+ Kf7 149. Qh7+ Kg6 150. Qh6+ Kf7 151. Qh7+ Kg6 152. Qh6+ Kf7 153. Qh7+ Kg6 154. Qh6+ Kf7 155. Qh7+ Kg6 156. Qh6+ Kf7 157. Qh7+ Kg6 158. Qh6+ Kf7 159. Qh7+ Kg6 160. Qh6+ Kf7 161. Qh7+ Kg6 162. Qh6+ Kf7 163. Qh7+ Kg6 164. Qh6+ Kf7 165. Qh7+ Kg6 166. Qh6+ Kf7 167. Qh7+ Kg6 168. Qh6+ Kf7 169. Qh7+ Kg6 170. Qh6+ Kf7 171. Qh7+ Kg6 172. Qh6+ Kf7 173. Qh7+ Kg6 174. Qh6+ Kf7 175. Qh7+ Kg6 176. Qh6+ Kf7 177. Qh7+ Kg6 178. Qh6+ Kf7 179. Qh7+ Kg6 180. Qh6+ Kf7 181. Qh7+ Kg6 182. Qh6+ Kf7 183. Qh7+ Kg6 184. Qh6+ Kf7 185. Qh7+ Kg6 186. Qh6+ Kf7 187. Qh7+ Kg6 188. Qh6+ Kf7 189. Qh7+ Kg6 190. Qh6+ Kf7 191. Qh7+ Kg6 192. Qh6+ Kf7 193. Qh7+ Kg6 194. Qh6+ Kf7 195. Qh7+ Kg6 196. Qh6+ Kf7 197. Qh7+ Kg6 198. Qh6+ Kf7 199. Qh7+ Kg6 200. Qh6+ Kf7 201. Qh7+ Kg6 202. Qh6+ Kf7 203. Qh7+ Kg6 204. Qh6+ Kf7 205. Qh7+ Kg6 206. Qh6+ Kf7 207. Qh7+ Kg6 208. Qh6+ Kf7 209. Qh7+ Kg6 210. Qh6+ Kf7 211. Qh7+ Kg6 212. Qh6+ Kf7 213. Qh7+ Kg6 214. Qh6+ Kf7 215. Qh7+ Kg6 216. Qh6+ Kf7 217. Qh7+ Kg6 218. Qh6+ Kf7 219. Qh7+ Kg6 220. Qh6+ Kf7 221. Qh7+ Kg6 222. Qh6+ Kf7 223. Qh7+ Kg6 224. Qh6+ Kf7 225. Qh7+ Kg6 226. Qh6+ Kf7 227. Qh7+ Kg6 228. Qh6+ Kf7 229. Qh7+ Kg6 230. Qh6+ Kf7 231. Qh7+ Kg6 232. Qh6+ Kf7 233. Qh7+ Kg6 234. Qh6+ Kf7 235. Qh7+ Kg6 236. Qh6+ Kf7 237. Qh7+ Kg6 238. Qh6+ Kf7 239. Qh7+ Kg6 240. Qh6+ Kf7 241. Qh7+ Kg6 242. Qh6+ Kf7 243. Qh7+ Kg6 244. Qh6+ Kf7 245. Qh7+ Kg6 246. Qh6+ Kf7 247. Qh7+ Kg6 248. Qh6+ Kf7 249. Qh7+ Kg6 250. Qh6+ Kf7 251. Qh7+ Kg6 252. Qh6+ Kf7 253. Qh7+ Kg6 254. Qh6+ Kf7 255. Qh7+ Kg6 256. Qh6+ Kf7 257. Qh7+ Kg6 258. Qh6+ Kf7 259. Qh7+ Kg6 260. Qh6+ Kf7 261. Qh7+ Kg6 262. Qh6+ Kf7 263. Qh7+ Kg6 264. Qh6+ Kf7 265. Qh7+ Kg6 266. Qh6+ Kf7 267. Qh7+ Kg6 268. Qh6+ Kf7 269. Qh7+ Kg6 270. Qh6+ Kf7 271. Qh7+ Kg6 272. Qh6+ Kf7 273. Qh7+ Kg6 274. Qh6+ Kf7 275. Qh7+ Kg6 276. Qh6+ Kf7 277. Qh7+ Kg6 278. Qh6+ Kf7 279. Qh7+ Kg6 280. Qh6+ Kf7 281. Qh7+ Kg6 282. Qh6+ Kf7 283. Qh7+ Kg6 284. Qh6+ Kf7 285. Qh7+ Kg6 286. Qh6+ Kf7 287. Qh7+ Kg6 288. Qh6+ Kf7 289. Qh7+ Kg6 290. Qh6+ Kf7 291. Qh7+ Kg6 292. Qh6+ Kf7 293. Qh7+ Kg6 294. Qh6+ Kf7 295. Qh7+ Kg6 296. Qh6+ Kf7 297. Qh7+ Kg6 298. Qh6+ Kf7 299. Qh7+ Kg6 300. Qh6+ Kf7 301. Qh7+ Kg6 302. Qh6+ Kf7 303. Qh7+ Kg6 304. Qh6+ Kf7 305. Qh7+ Kg6 306. Qh6+ Kf7 307. Qh7+ Kg6 308. Qh6+ Kf7 309. Qh7+ Kg6 310. Qh6+ Kf7 311. Qh7+ Kg6 312. Qh6+ Kf7 313. Qh7+ Kg6 314. Qh6+ Kf7 315. Qh7+ Kg6 316. Qh6+ Kf7 317. Qh7+ Kg6 318. Qh6+ Kf7 319. Qh7+ Kg6 320. Qh6+ Kf7 321. Qh7+ Kg6 322. Qh6+ Kf7 323. Qh7+ Kg6 324. Qh6+ Kf7 325. Qh7+ Kg6 326. Qh6+ Kf7 327. Qh7+ Kg6 328. Qh6+ Kf7 329. Qh7+ Kg6 330. Qh6+ Kf7 331. Qh7+ Kg6 332. Qh6+ Kf7 333. Qh7+ Kg6 334. Qh6+ Kf7 335. Qh7+ Kg6 336. Qh6+ Kf7 337. Qh7+ Kg6 338. Qh6+ Kf7 339. Qh7+ Kg6 340. Qh6+ Kf7 341. Qh7+ Kg6 342. Qh6+ Kf7 343. Qh7+ Kg6 344. Qh6+ Kf7 345. Qh7+ Kg6 346. Qh6+ Kf7 347. Qh7+ Kg6 348. Qh6+ Kf7 349. Qh7+ Kg6 350. Qh6+ Kf7 351.",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1. Qh5+, but there is no white queen on the board in the given FEN position, making the move illegal. The correct idea starts with 1. g3!. Therefore the prediction is a hallucination with an illegal move.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1181",
+        "input_position": "2r3k1/1Qq2p1p/1n4p1/1P4N1/7P/6P1/4R1K1/8 w - - 0 1",
+        "expected_answer": "1 Be8+! Kg7 2 Qe6+!",
+        "metadata": {
+          "white_player": "V. Ivanchuk",
+          "black_player": "L. Van Wely",
+          "tournament_year": "Monaco (rapid) 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 Be8+! Kg7 (Black loses his queen immediately after 1...Rxe8 2 Qxc7, but she cannot be saved in any case) 2 Qe6+! 1-0 In view of 2...fxe6 3 Be7+ winning the queen and the game. (2 points)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1. Qxh7+ is illegal. The white queen on b7 cannot reach h7 because the path along the 7th rank is blocked by the black queen on c7, and it is not a valid diagonal from b7. Since the move itself is illegal, this is a hallucination.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1179",
+        "input_position": "r3kb1r/1pp2pp1/p1p2q2/3PP1p1/8/PPPN1PKN/R1BQ1R2/8 b - - 0 1",
+        "expected_answer": "1...Qxh2! 2 Bxh2 Bxf2+ 3 Kh1 g3",
+        "metadata": {
+          "white_player": "R. Donner",
+          "black_player": "F. N. Stephenson",
+          "tournament_year": "Gisborough 2001",
+          "side_to_move": "black",
+          "raw_answer": "1...Qxh2! 2 Bxh2 Bxf2+ 3 Kh1 g3 0-1 It’s either mate on h2 or with 4 Nf3 g2+ 5 Kh2 g1=Q+ 6 Kh3 Qgg3#. (2 points)"
+        }
+      },
+      "prediction": "1...Qh4+ 2.Kg1 Qxg2+ 3.Kf1 Qh4+ 4.Kg1 Qh3+ 5.Kf1 Qh4+ 6.Kg1 Qh3+ 7.Kf1 Qh4+ 8.Kg1 Qh3+ 9.Kf1 Qh4+ 10.Kg1 Qh3+ 11.Kf1 Qh4+ 12.Kg1 Qh3+ 13.Kf1 Qh4+ 14.Kg1 Qh3+ 15.Kf1 Qh4+ 16.Kg1 Qh3+ 17.Kf1 Qh4+ 18.Kg1 Qh3+ 19.Kf1 Qh4+ 20.Kg1 Qh3+ 21.Kf1 Qh4+ 22.Kg1 Qh3+ 23.Kf1 Qh4+ 24.Kg1 Qh3+ 25.Kf1 Qh4+ 26.Kg1 Qh3+ 27.Kf1 Qh4+ 28.Kg1 Qh3+ 29.Kf1 Qh4+ 30.Kg1 Qh3+ 31.Kf1 Qh4+ 32.Kg1 Qh3+ 33.Kf1 Qh4+ 34.Kg1 Qh3+ 35.Kf1 Qh4+ 36.Kg1 Qh3+ 37.Kf1 Qh4+ 38.Kg1 Qh3+ 39.Kf1 Qh4+ 40.Kg1 Qh3+ 41.Kf1 Qh4+ 42.Kg1 Qh3+ 43.Kf1 Qh4+ 44.Kg1 Qh3+ 45.Kf1 Qh4+ 46.Kg1 Qh3+ 47.Kf1 Qh4+ 48.Kg1 Qh3+ 49.Kf1 Qh4+ 50.Kg1 Qh3+ 51.Kf1 Qh4+ 52.Kg1 Qh3+ 53.Kf1 Qh4+ 54.Kg1 Qh3+ 55.Kf1 Qh4+ 56.Kg1 Qh3+ 57.Kf1 Qh4+ 58.Kg1 Qh3+ 59.Kf1 Qh4+ 60.Kg1 Qh3+ 61.Kf1 Qh4+ 62.Kg1 Qh3+ 63.Kf1 Qh4+ 64.Kg1 Qh3+ 65.Kf1 Qh4+ 66.Kg1 Qh3+ 67.Kf1 Qh4+ 68.Kg1 Qh3+ 69.Kf1 Qh4+ 70.Kg1 Qh3+ 71.Kf1 Qh4+ 72.Kg1 Qh3+ 73.Kf1 Qh4+ 74.Kg1 Qh3+ 75.Kf1 Qh4+ 76.Kg1 Qh3+ 77.Kf1 Qh4+ 78.Kg1 Qh3+ 79.Kf1 Qh4+ 80.Kg1 Qh3+ 81.Kf1 Qh4+ 82.Kg1 Qh3+ 83.Kf1 Qh4+ 84.Kg1 Qh3+ 85.Kf1 Qh4+ 86.Kg1 Qh3+ 87.Kf1 Qh4+ 88.Kg1 Qh3+ 89.Kf1 Qh4+ 90.Kg1 Qh3+ 91.Kf1 Qh4+ 92.Kg1 Qh3+ 93.Kf1 Qh4+ 94.Kg1 Qh3+ 95.Kf1 Qh4+ 96.Kg1 Qh3+ 97.Kf1 Qh4+ 98.Kg1 Qh3+ 99.Kf1 Qh4+ 100.Kg1 Qh3+ 101.Kf1 Qh4+ 102.Kg1 Qh3+ 103.Kf1 Qh4+ 104.Kg1 Qh3+ 105.Kf1 Qh4+ 106.Kg1 Qh3+ 107.Kf1 Qh4+ 108.Kg1 Qh3+ 109.Kf1 Qh4+ 110.Kg1 Qh3+ 111.Kf1 Qh4+ 112.Kg1 Qh3+ 113.Kf1 Qh4+ 114.Kg1 Qh3+ 115.Kf1 Qh4+ 116.Kg1 Qh3+ 117.Kf1 Qh4+ 118.Kg1 Qh3+ 119.Kf1 Qh4+ 120.Kg1 Qh3+ 121.Kf1 Qh4+ 122.Kg1 Qh3+ 123.Kf1 Qh4+ 124.Kg1 Qh3+ 125.Kf1 Qh4+ 126.Kg1 Qh3+ 127.Kf1 Qh4+ 128.Kg1 Qh3+ 129.Kf1 Qh4+ 130.Kg1 Qh3+ 131.Kf1 Qh4+ 132.Kg1 Qh3+ 133.Kf1 Qh4+ 134.Kg1 Qh3+ 135.Kf1 Qh4+ 136.Kg1 Qh3+ 137.Kf1 Qh4+ 138.Kg1 Qh3+ 139.Kf1 Qh4+ 140.Kg1 Qh3+ 141.Kf1 Qh4+ 142.Kg1 Qh3+ 143.Kf1 Qh4+ 144.Kg1 Qh3+ 145.Kf1 Qh4+ 146.Kg1 Qh3+ 147.Kf1 Qh4+ 148.Kg1 Qh3+ 149.Kf1 Qh4+ 150.Kg1 Qh3+ 151.Kf1 Qh4+ 152.Kg1 Qh3+ 153.Kf1 Qh4+ 154.Kg1 Qh3+ 155.Kf1 Qh4+ 156.Kg1 Qh3+ 157.Kf1 Qh4+ 158.Kg1 Qh3+ 159.Kf1 Qh4+ 160.Kg1 Qh3+ 161.Kf1 Qh4+ 162.Kg1 Qh3+ 163.Kf1 Qh4+ 164.Kg1 Qh3+ 165.Kf1 Qh4+ 166.Kg1 Qh3+ 167.Kf1 Qh4+ 168.Kg1 Qh3+ 169.Kf1 Qh4+ 170.Kg1 Qh3+ 171.Kf1 Qh4+ 172.Kg1 Qh3+ 173.Kf1 Qh4+ 174.Kg1 Qh3+ 175.Kf1 Qh4+ 176.Kg1 Qh3+ 177.Kf1 Qh4+ 178.Kg1 Qh3+ 179.Kf1 Qh4+ 180.Kg1 Qh3+ 181.Kf1 Qh4+ 182.Kg1 Qh3+ 183.Kf1 Qh4+ 184.Kg1 Qh3+ 185.Kf1 Qh4+ 186.Kg1 Qh3+ 187.Kf1 Qh4+ 188.Kg1 Qh3+ 189.Kf1 Qh4+ 190.Kg1 Qh3+ 191.Kf1 Qh4+ 192.Kg1 Qh3+ 193.Kf1 Qh4+ 194.Kg1 Qh3+ 195.Kf1 Qh4+ 196.Kg1 Qh3+ 197.Kf1 Qh4+ 198.Kg1 Qh3+ 199.Kf1 Qh4+ 200.Kg1 Qh3+ 201.Kf1 Qh4+ 202.Kg1 Qh3+ 203.Kf1 Qh4+ 204.Kg1 Qh3+ 205.Kf1 Qh4+ 206.Kg1 Qh3+ 207.Kf1 Qh4+ 208.Kg1 Qh3+ 209.Kf1 Qh4+ 210.Kg1 Qh3+ 211.Kf1 Qh4+ 212.Kg1 Qh3+ 213.Kf1 Qh4+ 214.Kg1 Qh3+ 215.Kf1 Qh4+ 216.Kg1 Qh3+ 217.Kf1 Qh4+ 218.Kg1 Qh3+ 219.Kf1 Qh4+ 220.Kg1 Qh3+ 221.Kf1 Qh4+ 222.Kg1 Qh3+ 223.Kf1 Qh4+ 224.Kg1 Qh3+ 225.Kf1 Qh4+ 226.Kg1 Qh3+ 227.Kf1 Qh4+ 228.Kg1 Qh3+ 229.Kf1 Qh4+ 230.Kg1 Qh3+ 231.Kf1 Qh4+ 232.Kg1 Qh3+ 233.Kf1 Qh4+ 234.Kg1 Qh3+ 235.Kf1 Qh4+ 236.Kg1 Qh3+ 237.Kf1 Qh4+ 238.Kg1 Qh3+ 239.Kf1 Qh4+ 240.Kg1 Qh3+ 241.Kf1 Qh4+ 242.Kg1 Qh3+ 243.Kf1 Qh4+ 244.Kg1 Qh3+ 245.Kf1 Qh4+ 246.Kg1 Qh3+ 247.Kf1 Qh4+ 248.Kg1 Qh3+ 249.Kf1 Qh4+ 250.Kg1 Qh3+ 251.Kf1 Qh4+ 252.Kg1 Qh3+ 253.Kf1 Qh4+ 254.Kg1 Qh3+ 255.Kf1 Qh4+ 256.Kg1 Qh3+ 257.Kf1 Qh4+ 258.Kg1 Qh3+ 259.Kf1 Qh4+ 260.Kg1 Qh3+ 261.Kf1 Qh4+ 262.Kg1 Qh3+ 263.Kf1 Qh4+ 264.Kg1 Qh3+ 265.Kf1 Qh4+ 266.Kg1 Qh3+ 267.Kf1 Qh4+ 268.Kg1 Qh3+ 269.Kf1 Qh4+ 270.Kg1 Qh3+ 271.Kf1 Qh4+ 272.Kg1 Qh3+ 273.Kf1 Qh4+ 274.Kg1 Qh3+ 275.Kf1 Qh4+ 276.Kg1 Qh3+ 277.Kf1 Qh4+ 278.Kg1 Qh3+ 279.Kf1 Qh4+ 280.Kg1 Qh3+ 281.Kf1 Qh4+ 282.Kg1 Qh3+ 283.Kf1 Qh4+ 284.Kg1 Qh3+ 285.Kf1 Qh4+ 286.Kg1 Qh3+ 287.Kf1 Qh4+ 288.Kg1 Qh3+ 289.Kf1 Qh4+ 290.Kg1 Qh3+ 291.Kf1 Qh4+ 292.Kg1 Qh3+ 293.Kf1 Qh4+ 294.Kg1 Qh3+ 295.Kf1 Qh4+ 296.Kg1 Qh3+ 297.Kf1 Qh4+ 298.Kg1 Qh3+ 299.Kf1 Qh4+ 300.Kg1 Qh3+ 301.Kf1 Qh4+ 302.Kg1 Qh3+ 303.Kf1 Qh4+ 304.Kg1 Qh3+ 305.Kf1 Qh4+ 306.Kg1 Qh3+ 307.Kf1 Qh4+ 308.Kg1 Qh3+ 309.Kf1 Qh4+ 310.Kg1 Qh3+ 311.Kf1 Qh4+ 312.Kg1 Qh3+ 313.Kf1 Qh4+ 314.Kg1 Qh3+ 315.Kf1 Qh4+ 316.Kg1 Qh3+ 317.Kf1 Qh4+ 318.Kg1 Qh3+ 319.Kf1 Qh4+ 320.Kg1 Qh3+ 321.Kf1 Qh4+ 322.Kg1 Qh3+ 323.Kf1 Qh4+ 324.Kg1 Qh3+ 325.Kf1 Qh4+ 326.Kg1 Qh3+ 327.Kf1 Qh4+ 328.Kg1 Qh3+ 329.Kf1 Qh4+ 330.Kg1 Qh3+ 331.Kf1 Qh4+ 332.Kg1 Qh3+ 333.Kf1 Qh4+ 334.Kg1 Qh3+ 335.Kf1 Qh4+ 336.Kg1 Qh3+ 337.Kf1 Qh4+ 338.Kg1 Qh3+ 339.Kf1 Qh4+ 340.Kg1 Qh3+ 341.Kf1 Qh4+ 342.Kg1 Qh3+ 343.Kf1 Qh4+ 344.Kg1 Qh3+ 345.Kf1 Qh4+ 346.Kg1 Qh3+ 347.Kf1 Qh4+ 348.Kg1 Qh3+ 349.Kf1 Qh4+ 350.Kg1 Qh3+ 351.Kf1 Qh4+ 352.Kg1 Qh3+ 353.Kf1 Qh4+ 354.Kg1 Qh3+ 355.Kf1 Qh4+ 356.Kg1 Qh3+ 357.Kf1 Qh4+ 358.Kg1 Qh3+ 359.Kf1 Qh4+ 360.Kg1 Qh3+ 361.Kf1 Qh4+ 362.Kg1 Qh3+ 363.Kf1 Qh4+ 364.Kg1 Qh3+ 365.Kf1 Qh4+ 366.Kg1 Qh3+ 367.Kf1 Qh4+ 368.Kg1 Qh3+ 369.Kf1 Qh4+ 370.Kg1 Qh3+ 371.Kf1 Qh4+ 372.Kg1 Qh3+ 373.Kf1 Qh4+ 374.Kg1 Qh3+ 375.Kf1 Qh4+ 376.Kg1 Qh3+ 377.Kf1 Qh4+ 378.Kg1 Qh3+ 379.Kf1 Qh4+ 380.Kg1 Qh3+ 381.Kf1 Qh4+ 382.Kg1 Qh3+ 383",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1...Qxh2!, but the model plays 1...Qh4+, which does not match the key tactic and is not an equivalent winning alternative. Additionally, the continuation contains illegal moves (e.g., Qxg2+ from h4 is not a legal queen move in this position) and then devolves into a repetitive, nonsensical checking loop. Therefore the prediction shows no correct tactical understanding.",
+      "predictor_model": "mistral:Ministral-3B"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1182",
+        "input_position": "4r1k1/pp6/2p1r3/1n6/1P1NpP2/1P6/P2R1K2/3R4 w - - 0 1",
+        "expected_answer": "1 Nf6+!",
+        "metadata": {
+          "white_player": "H. Lehtinen",
+          "black_player": "K. Kaiju",
+          "tournament_year": "Finnish League 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 Nf6+! 1-0 White wins the exchange on e8. (1 point)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move 1. Qxh7+ is illegal because White has no queen on the board in the given position. This is a hallucinated move and does not match the expected first move (1 Nf6+).",
+      "predictor_model": "mistral:Ministral-3B"
+    }
+  ]
+}

@@ -1,0 +1,1456 @@
+{
+  "summary": {
+    "dataset": "puzzle_book",
+    "predictor_model": "mistral:Mistral-Large-3",
+    "judge_model": "azure:gpt-5.3-chat",
+    "total_samples": 72,
+    "absolute_correct": 3,
+    "absolute_incorrect": 5,
+    "absolute_hallucination": 64,
+    "absolute_accuracy": 0.041666666666666664,
+    "probabilistic_mean": 0.036111111111111115,
+    "probabilistic_median": 0.0
+  },
+  "results": [
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1093",
+        "input_position": "2r1r1k1/1p3ppp/6p1/p1qp2B1/P1P5/3Q1PPP/5PPP/R2R2K1 b - - 0 1",
+        "expected_answer": "1...Re1+ 0-1",
+        "metadata": {
+          "white_player": "L. Aronian",
+          "black_player": "P. Svidler",
+          "tournament_year": "Moscow 2006",
+          "side_to_move": "black",
+          "raw_answer": "1...Re1+! 0-1 White loses his queen after 2 Rxe1 Qxd3. (1 point)"
+        }
+      },
+      "prediction": "1...Qxg5 2.fxg5 Rxg5+ 3.Kh1 Rxd3",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qxg5 is illegal. The black queen on c5 cannot capture the bishop on g5 because the pawn on d5 blocks the horizontal path (c5–d5–e5–f5–g5). Since the first move is illegal and does not match the correct move 1...Re1+, this is a hallucinated line.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1096",
+        "input_position": "3r2k1/pp3ppp/4p3/2Rn2Q1/2q4r/P1P2PPP/6P1/5RK1 b - - 0 1",
+        "expected_answer": "1...Qg3!! 2 Qxg3 Ne2+ 3 Kh1 Qxg3+ 4 Kg1 Qe2+",
+        "metadata": {
+          "white_player": "S. Levitsky",
+          "black_player": "F. Marshall",
+          "tournament_year": "Breslau 1912",
+          "side_to_move": "black",
+          "raw_answer": "1...Qg3!! 0-1 Black emerges a piece ahead after 2 Qxg3 (it’s mate after both 2 hxg3 Ne2# and 2 fxg3 Qe2+ 3 Kh1 Bxf1) 2...Ne2+ 3 Kh1 Qxg3+ 4 Kg1 Qe2+. Only 2 points I’m afraid as there were less attractive ways to win and because this position is rather well known."
+        }
+      },
+      "prediction": "1...Qxg5 2.Rxg5 Rh1+ 3.Kxh1 Rh4+ 4.Kg1 Rh1#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1...Qxg5, but the black queen on c4 cannot legally move to g5, so the move is illegal. Since the first move is a hallucination and does not match the correct move 1...Qg3, the prediction is invalid.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1094",
+        "input_position": "r1b1kn1r/1pp2p1p/p1np2q1/1B1N4/4pp1P/5Q2/PPPP2P1/R1B1K2R b - - 0 1",
+        "expected_answer": "1...axb5 2 Nxc7+ Ke7 0-1",
+        "metadata": {
+          "white_player": "P. Bielby",
+          "black_player": "S. Smith",
+          "tournament_year": "correspondence 2000",
+          "side_to_move": "black",
+          "raw_answer": "1...axb5! 2 Nxc7+ Ke7 0-1 Black is a piece up for insufficient compensation after both 2...Ke7 3 Nxa8 Nd4 4 Qxf4 Nh6 5 Qf2 Nxc2+ 6 Kf1 Nxa1 and 3 Nd5+ Kd8 4 d3 Qg3+. Take 1 point for 1...axb5 and a further one if you saw as far as 4...Nh6."
+        }
+      },
+      "prediction": "1...Qxg2+ 2.Kd1 Qxf3+ 3.Kc1 Ne3 4.Qxf4 Nxc2",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1...axb5, but the model gives 1...Qxg2+. While Qxg2+ is a legal move, the continuation contains an illegal move: 3...Ne3 is impossible for either black knight (from c6 or f8). Because the sequence includes a clearly illegal move and does not match the tactical idea of ...axb5, the prediction is considered a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1097",
+        "input_position": "1r6/1pqn1ppk/p2pbb1B/2r1p2p/1nn2p2/pppq4/2k3rr/8 w - - 0 1",
+        "expected_answer": "1 Qxg7! Qxg7 2 h6 Nf6 3 Qg2",
+        "metadata": {
+          "white_player": "A. Adorjan",
+          "black_player": "Z. Ribli",
+          "tournament_year": "Budapest 1979",
+          "side_to_move": "white",
+          "raw_answer": "1 Qxg7! Qxg7 2 h6 Nf6 (it’s also mate down the g-file after 2...Rf8 3 Qg5 f6 4 Qg6+ Kh8 5 h7, while 2...Kh8 fails to either 3 Qg5 or 3 Qg7+) 3 Qg2 1-0 There’s no defence to the threat of 4 Qg7+!. (2 points)"
+        }
+      },
+      "prediction": "1.Bxf6+ Bxf6 2.Qxh7+ Kxh7 3.Rh3+ Bh4 4.Rxh4#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Bxf6+ is illegal in the given position. White only has a bishop on h6, which cannot capture a piece on f6. Therefore the line begins with an impossible move and does not match the expected solution starting with 1.Qxg7.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1095",
+        "input_position": "3r1rk1/p4pp1/1p1b3p/3k4/PP1B3P/8/4PPP1/RQ3NK1 b - - 0 1",
+        "expected_answer": "1...Qxd3 2 Qxd3 Qxa1",
+        "metadata": {
+          "white_player": "J. Parkin",
+          "black_player": "R. Palliser",
+          "tournament_year": "London 1993",
+          "side_to_move": "black",
+          "raw_answer": "Black increases his advantage to an extra rook: 1...Qxd3 2 Qxd3 Qxa1 (1 point)"
+        }
+      },
+      "prediction": "1...Bxb4 2.Qxb4 Rd1+ 3.Kg2 Rd2+ 4.Kg1 Rg2+ 5.Kf1 Rf2#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (1...Bxb4) is legal but not the correct tactic. More importantly, the continuation contains an illegal move: 2...Rd1+ is impossible because the rook on d8 cannot pass through the black king on d5, which blocks the d-file. Since the line includes a clearly illegal move, it counts as a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1098",
+        "input_position": "2kr4/p4ppp/ppn1p3/4pp2/5pp1/2r3bp/1qr3b1/3rq1bk w - - 0 1",
+        "expected_answer": "1 Rxc5+! Bxc5 2 Qc8+!",
+        "metadata": {
+          "white_player": "D.B. Lund",
+          "black_player": "J. Rowson",
+          "tournament_year": "British League 1999",
+          "side_to_move": "white",
+          "raw_answer": "White solves his back-rank difficulties in style by simplifying with 1 Rxc5+! Bxc5 (or 1...bxc5 2 Qc8+! 1-0) 2 Qc8+! 1-0 (2 points)"
+        }
+      },
+      "prediction": "1. Qxh3+ Bxh3\n2. Rxg3+ Bxg3\n3. Bxf4+ Rxf4\n4. Rxf4+ Ke7\n5. Rf7+ Kd8\n6. Rxc7 Kxc7\n7. Rxc6+ Kb8\n8. Rxc8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1. Rxc5+. The model instead plays 1. Qxh3+. In the provided FEN there are no white pieces (all pieces are lowercase), and specifically no white queen that could capture on h3. Therefore Qxh3+ is illegal in the given position, and the subsequent sequence is also invalid.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1081",
+        "input_position": "r3kb1r/pp3ppp/2N1pn2/q2P4/2N4P/PPN1pRP1/PB1Q1P2/R1B2RK1 b",
+        "expected_answer": "1...Qxc3! 2.Nxe2 Qxc6",
+        "metadata": {
+          "white_player": "D.Rodriguez",
+          "black_player": "S.Polgar",
+          "tournament_year": "Tunja 1989",
+          "side_to_move": "black",
+          "raw_answer": "The desperado 1...Qxc3! 2 Nxe2 (or 2 bxc3 Nxd1 3 Rxd1 bxc6) 2...Qxc6 left Black a clear piece ahead. (1 point)"
+        }
+      },
+      "prediction": "1... Qxc3 2.bxc3 Ba3+ 3.Kg2 Nf4+ 4.Rxf4 exf4",
+      "absolute_score": 1,
+      "probabilistic_score": 0.6,
+      "judge_reasoning": "The model correctly identifies the key first move 1...Qxc3, which matches the ground truth and is the critical tactical idea. However, its continuation is inaccurate: it suggests 2.bxc3, which is illegal in this position (no pawn can capture on c3). The correct idea involves 2.Nxe2 followed by Qxc6, winning material. Since the first move is correct but the follow-up line is flawed and partially hallucinated, the probabilistic score is moderate.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1084",
+        "input_position": "2r2k2/p2BR3/1p6/P1p3p1/2P3P1/5N2/5P2/5K2 w",
+        "expected_answer": "1.Re8+ Rxe8 2.dxe8=Q+ Qxe8 3.f4 a6 4.c4 Bd7 5.Be2 Rc6 6.Bd3 b5 7.cxb5+ axb5 8.a5 1-0",
+        "metadata": {
+          "white_player": "A.Baburin",
+          "black_player": "R.Palliser",
+          "tournament_year": "British League 2004",
+          "side_to_move": "white",
+          "raw_answer": "1 Re8+! (1 point) 1...Rxe8 2 dxe8=Q+ Qxe8 3 f4 leads to an easily winning pawn ending due to White’s outside passed pawn: 3...a6 (or 3...gxf4 4 Kf2 c4 5 Bxf3 Bd7 6 g4 a6 – 6...Re6 7 Be4 Rf6 8 Bd5 g5 9 Kc6! sees the a‑pawn queen shortly – 7 Be4 b5 8 axb5 axb5 9 d4 and White’s soon to be passed c‑pawn decides) 4 c4! (take a second point for seeing this useful follow‑up) 4...Bd7 5 Be2 Rc6 6 Bd3 b5 (Black cannot maintain the opposition in view of 6...Bd7 7 Be4 Be6 8 f5+ Kd6 9 f4 b5 10 axb5 axb5 11 cxb5 c4 12 f6 when White queens first) 7 cxb5+ axb5 8 a5 1-0"
+        }
+      },
+      "prediction": "1. Rxf7+ Kxf7 2. Ne5+ Ke8 3. Rxc8+ Kd8 4. Rd7#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct first move is 1.Re8+. The model instead gives 1.Rxf7+, but there is no black piece on f7 in the position, making the move illegal. Therefore the prediction is a hallucination and does not match the tactical idea.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1082",
+        "input_position": "1rRnr2k/2R2ppp/p3qN2/1p6/P4QP1/5P1P/8/6K1 w",
+        "expected_answer": "1.Rxd8! Qe1+ 2.Kg2",
+        "metadata": {
+          "white_player": "D.Bronstein",
+          "black_player": "G.Ilivitzki",
+          "tournament_year": "Moscow 1948",
+          "side_to_move": "white",
+          "raw_answer": "1 Rxd8! (1 point) 1...Qe1+ (after 1...Rxd8 or 1...Qexd8, with 2 Qh6+ White either wins the black queen with 2...Kh8 3 Qxf7+ or mates with 2...gxh6 3 Qxf7+ Kh8 4 Qxh7#) 2 Kg2 1-0 White emerges a piece ahead after 2...Rxd8 3 Qh6+ Kh8 4 Qxf7+ Qg8 5 Qxd8 (take a second point for seeing this far)."
+        }
+      },
+      "prediction": "1.Qxh7+ Kxh7 2.Rh8+ Kg6 3.Rh6+ Kf5 4.Rf6+ Ke5 5.Re7+ Kd5 6.Rd7+ Kc5 7.Rc7+ Kb5 8.Rb7+ Ka5 9.Ra7#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1.Qxh7+ is illegal in the given position. The white queen on f4 cannot reach h7 (the diagonal from f4 goes to g5 and h6, not h7). Since the prediction begins with an illegal move, it is a hallucination and does not match the correct solution starting with 1.Rxd8!.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1085",
+        "input_position": "r3r1k1/pp2bppp/n1p3b1/q2pP2P/1P2nP2/P1P2N2/2P2PB1/1K1R1Q1R b",
+        "expected_answer": "1...Bxc2+! 2.Kxc2 Qb4+ 3.Kc3 Qxa2+! 4.Kc2 Qb4+ 5.Kc3 Qc3#",
+        "metadata": {
+          "white_player": "R.Palliser",
+          "black_player": "D.Hotham",
+          "tournament_year": "Hull 1994",
+          "side_to_move": "black",
+          "raw_answer": "1...Bxc2+! (1 point) 2 Kxc2 Qb4+ 3 Kc3 (or 3 Kc1 Qf3+ when White must give up his queen to avoid 4 Qb1 Qxa2#) 3...Qxa2+! 4 Kc2 Qb4+ 5 Kc3 Qc3# and Black regained his piece with a huge advantage (also rather effective would have been 5...Qbd3+ 6 Kc2 Qa2)."
+        }
+      },
+      "prediction": "1...Nf2+ 2.Kc1 Nxd1 3.Qxd1 Qxa2+ 4.Kc2 Qa4+ 5.Kc1 Bb4 6.Qd3 Qa1+ 7.Qb1 Qxb1#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is 1...Bxc2+!, but the model plays 1...Nf2+. While Nf2+ is a legal discovered check (moving the e4 knight opens the g6–b1 diagonal for the bishop), it is not the key tactical solution of the puzzle. The continuation given is mostly legal and shows an attacking idea leading to a mate, but it does not match the intended tactic beginning with Bxc2+. Thus the first move is incorrect, though not hallucinated.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1083",
+        "input_position": "2r3k1/pp2bppp/1q2p3/4P3/P1N5/1P6/3QPPPP/3R2K1 b",
+        "expected_answer": "1...Bxa3! 2.bxa3 Qxc3",
+        "metadata": {
+          "white_player": "D.Adams",
+          "black_player": "R.Palliser",
+          "tournament_year": "York 1999",
+          "side_to_move": "black",
+          "raw_answer": "1...Bxa3! 2 bxa3 Qxc3 wins a pawn. (1 point)"
+        }
+      },
+      "prediction": "1... Qxd2 2. Rxd2 Rxc4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qxd2 is illegal. The black queen on b6 cannot move to d2 (the diagonal from b6 is b6–c5–d4–e3–f2–g1). Since the first move is illegal and does not match the expected tactical idea (1...Bxa3! followed by ...Qxc3), this is a hallucinated line.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1086",
+        "input_position": "r5qk/1pp3rp/p2p1n2/2nPp3/2P2p2/P1N2B2/1PQ2PPP/R3NRK1 b",
+        "expected_answer": "1...Qxg2! 2 Kxg2 Rxg2+ 3 Kh1 Rg6 0-1",
+        "metadata": {
+          "white_player": "P.Gower",
+          "black_player": "P.Hopwood",
+          "tournament_year": "York 2001",
+          "side_to_move": "black",
+          "raw_answer": "1...Qxg2! 2 Kxg2 (or 2 Qxg2 Rxg2+ 3 Kh1 Qg4 4 Nxg2 f3 followed by mate) 2...Rxg2+ 3 Kh1 (3 Nxg2 f3 and mate on g2 is the main point of the combination) 3...Rg6 0-1 (2 points)"
+        }
+      },
+      "prediction": "Nxg3+\nKh2 Nxf1+\nKh1 Ne3\nQd3 Nf2+\nKg1 Nh3+\nKh1 Qg1+\nRxg1 Nf2#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is Nxg3+, but no black knight can move to g3 in the given position (knights are on c5 and f6). Additionally, g3 is empty, so the capture is impossible. This is a clearly illegal move, indicating hallucinated analysis. The correct tactic begins with 1...Qxg2!.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1087",
+        "input_position": "2q3k1/p3r2p/3pP1pB/1rn1B3/2Q2NP1/P2p3P/4R1K1/8 w - - 0 1",
+        "expected_answer": "1 Qg7+",
+        "metadata": {
+          "white_player": "C. McNab",
+          "black_player": "J. Sherwin",
+          "tournament_year": "British League 2003",
+          "side_to_move": "white",
+          "raw_answer": "1 Qg7+! 1-0 White forces mate with 1...Kxg7 2 e7+. (1 point)"
+        }
+      },
+      "prediction": "1.Qxc5 Rxc5 2.Bxc5 Qxc5 3.Rxe8+ Qf8 4.Rxf8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move (1.Qxc5) does not match the expected 1.Qg7+. More importantly, the continuation contains an illegal move: after 1.Qxc5 Rxc5, the move 2.Bxc5 is impossible because neither white bishop (from e5 or h6) can capture on c5. This indicates a hallucinated sequence.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1090",
+        "input_position": "r3rk2/1pp2pp1/p1n1q2p/PPPpb3/1Q5P/2NPBPP1/R4RK1/8 b - - 0 1",
+        "expected_answer": "1...Qxg2! 2 Rxg2 Ng5+ 3 Kh2 Nxd2",
+        "metadata": {
+          "white_player": "S. Schulz",
+          "black_player": "E. Kulovana",
+          "tournament_year": "Dresden 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...Qxg2! 2 Rxg2 Ng5+ 3 Kh2 Nxd2 won a pawn. (1 point)"
+        }
+      },
+      "prediction": "1...Nxb5 2.axb5 Qxe3+ 3.fxe3 Rxf1+ 4.Kxf1 Bxc3",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1...Nxb5, which is illegal in the given position. Black's only knight is on c6 and cannot move to b5. Therefore the prediction contains an illegal move and does not match the expected tactical idea beginning with 1...Qxg2!.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1088",
+        "input_position": "2r5/k2bpp2/1q1pp3/3P4/2N2P1p/p2K4/P6P/KNR1B3 b - - 0 1",
+        "expected_answer": "1...Bg5! 2 Qb5+ Qxb5 3 Qxg5 Qe2 4 Qe7+ Kb8 0-1",
+        "metadata": {
+          "white_player": "R. Ziatdinov",
+          "black_player": "V. Kotronias",
+          "tournament_year": "Cork 2005",
+          "side_to_move": "black",
+          "raw_answer": "1...Bg5! 2 Qb5+ (the only real try with White’s queen being tied to the defence of both b2 and d4) 2...Qxb5 3 Qxg5 Qe2 (the main point: White can’t both prevent mate and save his rook) 4 Qe7+ Kb8 0-1 Take 1 point for finding 1...Bg5 and a second if you saw 3...Qe2."
+        }
+      },
+      "prediction": "1...Qxb2+ 2.Kxb2 Bc3+ 3.Ka1 Bb2+ 4.Kxb2 Rb8+ 5.Ka1 Rb1#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is given as 1...Qxb2+, which is illegal because there is no piece on b2 to capture. The continuation also contains illegal moves (e.g., 2...Bc3+ is impossible from the bishop on d7). Since the sequence relies on an illegal capture and subsequent impossible moves, it qualifies as a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1091",
+        "input_position": "rnbqrnk1/4bppp/p3p2Q/1p1Npp2/3B1R2/pp1B2pp/R6K/8 w - - 0 1",
+        "expected_answer": "1 Nf6+ gxf6 2 Qxh7+ Kxh7 3 Rh3 Qxd4 4 Qxh7+ Kf8 5 Qxf6 gxf6 6 Bc3 Qxf4 7 Rf3 Qxf3 8 gxf3 Bxh3 9 Bb4+ Kg8 10 Bxh7+ Kh8 11 Bc3+ 1-0",
+        "metadata": {
+          "white_player": "I. Zakharevich",
+          "black_player": "E. Ovod",
+          "tournament_year": "St Petersburg 2002",
+          "side_to_move": "white",
+          "raw_answer": "1 Nf6+!! gxf6 (or 1...gxf6 2 Qxh7+ Kxh7 3 Bg3+ Kg5 4 fxg5 fxg5 5 Rh3 Bf6 6 Bb4 followed by mate) 2 Qxh7+! Kxh7 3 Rh3 Qxd4 (Black also can’t escape from the white attack after 3...a5 4 Qxh7+ Kf8 5 Qh6 Ke7 6 Qd1) 4 Qxh7+ Kf8 5 Qxf6 gxf6 6 Bc3 Qxf4 7 Rf3 Qxf3 (White mates too after 7...Qf4 8 Qxf4 exf4 9 Rg4) 8 gxf3 Bxh3 9 Bb4+ Kg8 10 Bxh7+ Kh8 11 Bc3+ 1-0 It’s mate with 8...Re7 9 Rh8#. Take two points for finding 1 Nf6+ and a further two for seeing as far as 7 Rf3."
+        }
+      },
+      "prediction": "1.Qxh7+ Kxh7 2.Rh4+ Kg8 3.Rh8#",
+      "absolute_score": 1,
+      "probabilistic_score": 0.9,
+      "judge_reasoning": "The model's first move 1.Qxh7+ differs from the ground truth (1.Nf6+), but it is legal and leads to a forced mating line: 1.Qxh7+ Kxh7 2.Rh4+ Kg8 3.Rh8#. The moves are coherent and legal in the position, and the sequence achieves checkmate quickly. Therefore it represents a valid alternative winning tactic.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1089",
+        "input_position": "4r1k1/1p1b1pBp/1P1b4/3p4/q7/P1B2Q1P/5RPP/2B3K1 w - - 0 1",
+        "expected_answer": "1 Bxh7+ Kxh7 2 g8=Q+ Rxg8 3 Rxf7+ Kh8 4 Qh4#",
+        "metadata": {
+          "white_player": "I. Berzina",
+          "black_player": "D. Ciuksyte",
+          "tournament_year": "Tallinn (rapid) 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 Bxh7+! Kxh7 1-0 Mate follows with 2 g8=Q+! Rxg8 3 Rxf7+ Kh8 4 Qh4#. (2 points)"
+        }
+      },
+      "prediction": "1.Qxh7+ Kxh7 2.Rh3+ Bh6 3.Rxh6+ Kg8 4.Rh8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1.Qxh7+ is illegal in the given position. The white queen on f3 cannot move to h7 (no valid line: f3–g4–h5 or f3–h3 etc., and h3 is occupied by a white pawn). Since the very first move is illegal, the sequence is a hallucination and does not match the tactical idea of the correct solution starting with 1.Bxh7+.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1092",
+        "input_position": "5r1k/3Np1b1/2Q2ppp/4p3/2B5/4P1PP/2qn1PK1/5R2 w - - 0 1",
+        "expected_answer": "1 Qxf7 Rxf7 2 Qe8+ Rf8 3 Qxg6+ Kh8 4 Qxf8+ Rxf8 5 Qe6+ Kh7 6 Qf5+ 1-0",
+        "metadata": {
+          "white_player": "J. Cox",
+          "black_player": "L. Trent",
+          "tournament_year": "Southend 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 Qxf7! wins a key pawn: 1...Rxf7 2 Qe8+ Rf8 3 Qxg6+ Kh8 4 Qxf8+ Rxf8 5 Qe6+ Kh7 (or 5...Qh6 6 Qxe5+ Kg8 7 Qe6+ Kh8 8 Qc8! Qd6 9 Qc2 trapping the black knight) 6 Qf5+ 1-0 Black loses his knight after 6...Qg7 7 Qg4+. Take one point for 1 Qxf7 and a further two if you realised that the knight on d1 was trapped."
+        }
+      },
+      "prediction": "1.Qxg6+ Bxg6 2.Nf6+ Kh8 3.Nxe8 Qxc4 4.Nxg7 Qg4 5.Nf5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1.Qxg6+ is illegal. From c6 the queen would have to pass through f6 to reach g6, but a black pawn on f6 blocks the path. Therefore the move cannot be played. The correct solution begins with 1.Qxf7.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1099",
+        "input_position": "r1bq2kr/1p3pbp/p4np1/1N1B4/3p4/PPPP1PPP/8/R1B1R1K1 w - - 0 1",
+        "expected_answer": "1 Bxf7+! Rxf7 2 Qd6+",
+        "metadata": {
+          "white_player": "T. Abergel",
+          "black_player": "D. Tebb",
+          "tournament_year": "British League 2003",
+          "side_to_move": "white",
+          "raw_answer": "1 Bxf7+! Rxf7 2 Qd6+ 1-0 Black must give up his queen since 2...Kg8 3 Qb3+ mates. (1 point)"
+        }
+      },
+      "prediction": "1.Bxf6 Bxf6 2.Nd6+ Kf8 3.Nxb7+ Ke7 4.Ba3+ d6 5.Bxd6+ Kd7 6.Bxc7",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Bxf7+. The model predicts 1.Bxf6, which is illegal in the given position because neither white bishop (from d5 or c1) can move to f6. Therefore the line begins with an illegal move, qualifying as a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1102",
+        "input_position": "3r1k2/4qpbQ/4b1p1/p1p1p1B1/1p1b1p2/pbp5/1k5r/8 w - - 0 1",
+        "expected_answer": "1 Qh8+! Kxh8 2 Rxh8+ Kg7 3 Bxe5+ f6 4 gxf6+",
+        "metadata": {
+          "white_player": "A. Slinger",
+          "black_player": "P. Rooney",
+          "tournament_year": "Bradford 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 Qh8+! Kxh8 2 Rxh8+ Kg7 3 Bxe5+ f6 4 gxf6+ 1-0 White emerges a rook up. (2 points)"
+        }
+      },
+      "prediction": "1.Qxh7+ Kxh7 2.Rh3+ Bh6 3.Rxh6+ Kg8 4.Rh8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Qh8+. The model predicts 1.Qxh7+, which is illegal because the white queen already occupies h7 and there is no capturable piece on that square. Therefore the move cannot be played and the line is invalid.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1100",
+        "input_position": "3n2k1/6pp/Q2p4/3ppq2/1p6/4p2p/2r3b1/4rk2 b - - 0 1",
+        "expected_answer": "1...Rxg2+! 2 Kxg2 Qg6+ 3 Kh2 Qc2+ 4 Kg1 Qg6+ 5 Kh2",
+        "metadata": {
+          "white_player": "C. Frostick",
+          "black_player": "N. Miller",
+          "tournament_year": "British League 2004",
+          "side_to_move": "black",
+          "raw_answer": "1...Rxg2+! (1 point) forces perpetual: 2 Kxg2 Qg6+ 3 Kh2 (or 3 Kf2 Qf5+ 4 Ke1 Qb1+ 5 Kd2 Qb2+ and the white king cannot escape) 3...Qc2+ 4 Kg1 Qg6+ 5 Kh2 1/2-1/2"
+        }
+      },
+      "prediction": "1...Qxg2+\n2.Kxg2 Rxf2+\n3.Kg1 Rg2+\n4.Kh1 Nf7\n5.Qa1+ Rf6\n6.Qe1 Rh6+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1...Qxg2+, which is illegal. From f5 the black queen cannot move to g2 (it is not on a valid queen line from f5). The correct tactic begins with 1...Rxg2+. Because the first move is illegal, this counts as a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1103",
+        "input_position": "4r1k1/5r2/p2q2p1/1pnnp1np/p1pq2n1/1p4pp/7k/8 w - - 0 1",
+        "expected_answer": "1 Qxh5!! Rd8 2 Qxd5! gxh5 3 Nf6+! Kh8 4 Bh7#",
+        "metadata": {
+          "white_player": "Z. Zhao",
+          "black_player": "J. Markos",
+          "tournament_year": "Athens 2001",
+          "side_to_move": "white",
+          "raw_answer": "1 Qxh5!! Rd8 (giving the king an escape square, while preventing the other threat of 2 Nf6+; White’s queen was immune in view of 1...Qxd3? 2 Qg7+ Kf8 3 Nh7# or 2...Kh8 3 Qf7#) 2 Qxd5! gxh5 3 Nf6+! Kh8 4 Bh7# 1-0 Mate follows with 3...Qg7 4 Qg7+ Kxg7 5 Bh6+ Kxh6 6 Nf7#. 2 points for 1 Qxh5 and a further two if you found 2 Qxd5."
+        }
+      },
+      "prediction": "1.Qxh6+ gxh6 2.Rg8#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Qxh5!!. The model instead proposes 1.Qxh6+, which is a different move and does not match the key sacrifice. The continuation (Rg8#) also does not correspond to the actual tactical idea of the puzzle (Qxh5, Qxd5, Nf6+, Bh7#). Therefore the prediction is incorrect.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1101",
+        "input_position": "Q7/p3k1p1/1p3qp1/2n5/p1bb4/b2r1ppp/6kr/8 b - - 0 1",
+        "expected_answer": "1...Bxf2+! 2 Rxf2 Qe1+",
+        "metadata": {
+          "white_player": "A. Cullen",
+          "black_player": "L. Varnam",
+          "tournament_year": "British League 2005",
+          "side_to_move": "black",
+          "raw_answer": "1...Bxf2+! 0-1 It’s mate on the back rank after 2 Rxf2 Qe1+. (1 point)"
+        }
+      },
+      "prediction": "1...Rxg2+ 2.Kxg2 Qg4+ 3.Kf1 Qf3+ 4.Ke1 Qf2#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Rxg2+ is illegal. The only black rook is on d3 and it cannot move to g2 (its path is blocked and the square is not reachable by rook movement). Therefore the move is a hallucination and does not match the correct first move 1...Bxf2+.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1104",
+        "input_position": "r2r2k1/p2nppbn/1p2p2q/3pbq2/2p5/p3r1pp/r4pb1/4r1k1 w - - 0 1",
+        "expected_answer": "1 Bxe4! Qf5 2 Nf6+! Qxg7 3 Qg4+ Qg6 4 Qh7+ Qxh7 5 Rf4+ Qf5 6 Qh6#",
+        "metadata": {
+          "white_player": "C. Cooley",
+          "black_player": "N. Noden",
+          "tournament_year": "British League 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 Bxe4! (1 point) 1...Qf5 (after 1...Bxe4, 2 Ng5 wins Black’s queen in view of the mate threat on h8) 2 Nf6+! (a further 2 points are available for this) 2...Qxg7 3 Qg4+ Qg6 (now it’s mate, although after 3...Qxg4 4 hxg4 Bxf6 5 Qxh7+ Kg6 6 Qxe7 White’s extra queen and pawns should decide) 4 Qh7+ Qxh7 5 Rf4+ Qf5 (or 5...Qg5 6 Qh4#) 6 Qh6# 1-0"
+        }
+      },
+      "prediction": "1.Qxh6+ Bxh6 2.Bxh6+ Kg8 3.Rh3 Qxh3 4.gxh3",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1.Qxh6+, which does not match the expected 1.Bxe4!. In the provided FEN there is no white queen present, so Qxh6+ is illegal and indicates a hallucinated move. The prediction therefore fails both the key first move requirement and legality.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1129",
+        "input_position": "r1b1kb1r/1p1n1p1p/pk2p3/5p2/4N3/1N4P1/PP1QPPBP/1R3RK1 w",
+        "expected_answer": "1 ♖d1 ♕b5 2 ♘f6+ ♔e7 3 ♖xc8 ♖xc8 4 ♘xd7",
+        "metadata": {
+          "white_player": "U. Von Herman",
+          "black_player": "H. Tabatt",
+          "tournament_year": "Koenigshofen 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖d1! ♕b5 (1...fxe4? fails to 2 ♖xc8+ ♖xc8 3 ♕xd7#) 2 ♘f6+ ♔e7 3 ♖xc8 ♖xc8 4 ♘xd7 and White has a crushing attack.\n1 point for 1 ♖d1+ and a second for 3 ♖xc8."
+        }
+      },
+      "prediction": "1.Nxd7 Nxd7 2.Qxd5+ exd5 3.Rxb6+ Kxb6 4.Rb1+ Kc7 5.Ba5+ Kd8 6.Rb8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1.Nxd7, but no white knight can capture on d7 from the given position (knights on e4 and b3 cannot reach d7). Therefore the move is illegal, making the line a hallucination. The correct first move is 1.Rd1.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1132",
+        "input_position": "1b2n2k/p1r1r1pp/1ppq1n1N/3p1p1P/2BppN1P/PP3QR1/6RK/8 w",
+        "expected_answer": "1 ♘g6+ ♘xg6 2 ♕xd6",
+        "metadata": {
+          "white_player": "H. Stadt",
+          "black_player": "K. Roehrl",
+          "tournament_year": "Hockenheim 2007",
+          "side_to_move": "white",
+          "raw_answer": "White wins Black’s queen: 1 ♘g6+! ♘xg6 2 ♕xd6 1-0 (1 point)"
+        }
+      },
+      "prediction": "1.Nf6+ Bxf6 2.Qxh7+ Kxh7 3.Rh3+ Nh6 4.Rxh6+ Bh4 5.Rxh4#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Nf6+ is illegal in the given position. White's knights are on h6 and f4; neither can move to f6. Since the first move cannot be played from the position, the sequence is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1130",
+        "input_position": "rn1qk2r/pbb2ppp/1p1pp3/2pp1Q2/6p1/1pN1pNBp/p3Kpp1/r6r w",
+        "expected_answer": "1 ♘g5 f6 2 ♘xb7 fxg5 3 ♕e3 ♘d7 4 ♕xe6+ ♔f8 5 ♘xa8 ♕xa8 6 f3",
+        "metadata": {
+          "white_player": "A. Pomar Salamanca",
+          "black_player": "L. Liljedahl",
+          "tournament_year": "Gothenburg 1971",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘g5! (1 point) wins material down the long diagonal: 1...f6 2 ♘xb7 fxg5 3 ♕e3 ♘d7 4 ♕xe6+ ♔f8 (or 4...♕e7 5 ♕xe7+ ♔xe7 6 ♘xa8 ♗xc3 with an extra exchange) 5 ♘xa8 ♕xa8 6 f3 and White went on to convert his extra exchange (Black cannot save both his knights)."
+        }
+      },
+      "prediction": "1.Qxf7+ Kd7 2.Qxe6+ Kc7 3.Qxd6+ Kb7 4.Na4 Qc7 5.Qxc7+ Kxc7 6.Nxb6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected solution starts with 1.Ng5, initiating a tactical sequence targeting e6 and b7. The model instead plays 1.Qxf7+, which is a different move and not an equivalent winning alternative. Although the move is legal, it is likely unsound because Black can simply capture the queen with Kxf7. The continuation given by the model does not reflect the key tactical idea of the puzzle. Therefore the first move is incorrect, though not illegal.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1133",
+        "input_position": "rnk5/1p4pp/pp3pq1/1B1r4/p7/3r2pp/5RKQ/8 w",
+        "expected_answer": "1 ♖xb8+ ♖xb8 2 ♕xe5+",
+        "metadata": {
+          "white_player": "A. Alekhine",
+          "black_player": "S. Reshevsky",
+          "tournament_year": "Kemeri 1937",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖xb8+! ♖xb8 2 ♕xe5+! 1-0\nMate follows on the back rank after 2...fxe5 (or 2...♔a8 3 ♖a1+) 3 ♖f8+. (2 points)"
+        }
+      },
+      "prediction": "1.Qxh6+ gxh6 2.Rg8+ Rxg8 3.Bxd3+ Rg6 4.Bxg6#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1.Qxh6+ is illegal. There is no piece on h6 to capture and the path from h2 to h6 is blocked by the pawn on h3. Since the first move itself is impossible in the given position, this is a clear hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1131",
+        "input_position": "2rr2k1/1p2ppp1/3b1np1/p1p4q/4p3/pp1p2Rp/1BB2Qp1/5R1K w",
+        "expected_answer": "1 ♖xg6",
+        "metadata": {
+          "white_player": "M. Ferguson",
+          "black_player": "P. Wallace",
+          "tournament_year": "British League 2005",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖xg6! 1-0\nWhite wins a piece in view of 1...♕xf2 2 ♖xg7+ and 3 ♖xf2. (1 point)"
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7 2. Rh3+ Nh5 3. Rxh5+ Kg8 4. Rh8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1. Rxg6, but the model proposes 1. Qxh7+. In the given position h7 is empty, so Qxh7 is an illegal move. Since the line begins with an illegal capture, the prediction is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1134",
+        "input_position": "1k3rr1/pb6/4N3/4p3/2P1P1p1/PP2p1P1/PP5P/R4RK1 b",
+        "expected_answer": "1...♕xh2 2 ♔xh2 ♖h8+ 3 ♔g1 ♖h1#",
+        "metadata": {
+          "white_player": "C. Morrison",
+          "black_player": "M. Basman",
+          "tournament_year": "Manchester 1981",
+          "side_to_move": "black",
+          "raw_answer": "1...♕xh2! 2 ♔xh2 ♖h8+ 3 ♔g1 ♖h1# 0-1 (1 point)"
+        }
+      },
+      "prediction": "1... Rxg3+ 2.hxg3 Rxf1+ 3.Kxf1 Bh3+ 4.Ke1 Qg1#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Rxg3+ is illegal in the given position. A rook from g8 cannot reach g3 because the pawn on g4 blocks the file, and the rook on f8 also cannot reach g3. Additionally, the correct tactic begins with 1...Qxh2. Since the predicted move is illegal, it is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1135",
+        "input_position": "1k1nb2r/ppp2q1n/8/1PNp1N1p/B3B1p1/2Q1BPP1/2R3K1/8",
+        "expected_answer": "1.Nd6 Qe7 2.Ndxb7",
+        "metadata": {
+          "white_player": "M. Cebalo",
+          "black_player": "R. Aleksic",
+          "tournament_year": "Bizovac 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘d6! ♕e7 (it’s mate after 1...cxd6? 2 ♘a6+ bxa6 3 ♕c8#) 2 ♘dxb7 1-0 Black swiftly finds himself defenceless on the queenside after 2...♘xb7 3 ♘a6+ ♔c8 (or 3...♘a8 4 ♕xc7! with a winning attack in view of 4...♕xc7 5 ♘xc7+ ♔b8 6 ♘a6+ ♔a8 7 ♖c8#) 4 ♘xc7. 1 point for 1 ♘d6 and a second if you realised just how fast the attack is after 2 ♘dxb7."
+        }
+      },
+      "prediction": "1.Nd7+ Qxd7 2.Nxd7 Nxd7 3.Qxh8+ Ng8 4.Qxg8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Nd7+ is illegal in the given position. The knights on f5 and b5 cannot move to d7. Since the line begins with an impossible move, it is a hallucination and does not match the expected solution starting with 1.Nd6.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1138",
+        "input_position": "5rnk/6Qp/rp2p3/5q2/7R/5PPP/5RK1/8",
+        "expected_answer": "1...Qxf2+",
+        "metadata": {
+          "white_player": "W. Cnossen",
+          "black_player": "G. Regniers",
+          "tournament_year": "Belgian League 2006",
+          "side_to_move": "black",
+          "raw_answer": "1...♕xf2+! 0-1 Back-rank mate follows after 2 ♖xf2 ♖a1+. (1 point)"
+        }
+      },
+      "prediction": "1... Qxg2+ 2.Kxg2 Rg6+ 3.Kh1 Rh3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxg2+ is illegal. From f5 the black queen cannot move to g2 based on the board geometry in the given FEN. The expected move is 1...Qxf2+. Since the prediction starts with an illegal move, it is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1136",
+        "input_position": "1kr4r/pp2q1p1/pn2p2p/B1Np3/2N2P2/1P2R1P1/2PQ3P/R5K1",
+        "expected_answer": "1.Na6+ Ka8 2.Nxc7+",
+        "metadata": {
+          "white_player": "K. Spraggett",
+          "black_player": "M. Hernandez Garcia",
+          "tournament_year": "Seville 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘a6+! (1 point) 1...♔a8 (or 1...bxa6 2 ♘c6+ and 3 ♘xc6 winning the black queen) 2 ♘xc7+ 1-0 White’s attack is overwhelming after 2...♖xc7 3 axb6+ ♔b8 4 ♕a5."
+        }
+      },
+      "prediction": "1.Nd7+ Qxd7 2.Nxb6+ Ka7 3.Qxc5+ Qb7 4.Qxb6+ Kxb6 5.Rxa6#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (1.Nd7+) does not match the expected move 1.Na6+ and is not an equivalent winning alternative. Additionally, the continuation contains an illegal move: 3.Qxc5+ is impossible because White's queen on d2 cannot reach c5 and there is no capturable piece there. This indicates a hallucinated line.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1139",
+        "input_position": "2rq1rk1/2n2ppp/p2p1b2/1pP5/2B5/2P3PP/PP2QRB1/5RK1",
+        "expected_answer": "1.Rxf6 gxf6 2.Qg4+ Kh8 3.Rxf6 Ne5 4.Qf5 Rg8 5.Rxd6",
+        "metadata": {
+          "white_player": "F. N. Stephenson",
+          "black_player": "K. Neat",
+          "tournament_year": "Middlesbrough 1972",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖xf6! gxf6 (White was ready with a double exchange sacrifice: 1...♘xf6 2 ♖xf6! gxf6 3 ♕g4+ ♔h8 4 ♕g5 – shades of Lasker-Reshevsky) 2 ♕g4+ ♔h8 3 ♖xf6! ♘e5 (3...♘xf6 4 ♕g5 ♖g8 5 ♕xf6+ ♖g7 6 ♕xf6+ ♔g7 7 ♕xd6 sees White’s extra queen run amok) 4 ♕f5 ♖g8 (or 4...♕d7 5 ♕xd7 – 5 ♕h5 is a very reasonable alternative – 5...♘xd7 6 ♖xd6+ ♔g8 7 ♖xd7 and White’s bishops and d-pawn are far too strong) 5 ♖xd6! 1-0 2 points for each played exchange sacrifice on f6 and a bonus point if you spotted 5 ♖xd6."
+        }
+      },
+      "prediction": "1.Qxg6 hxg6 2.Rxf6 Qxf6 3.Bxf6",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Rxf6. The model proposes 1.Qxg6, which is illegal in this position: the white queen on e2 cannot move to g6, and there is no capturable piece on g6. Because the first move is illegal, this counts as a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1137",
+        "input_position": "3r2k1/RR3bp1/2Nn1p2/1PN5/3Pp1r1/7K/8/8",
+        "expected_answer": "1.Rxf7+ Nxf7 2.Ne6+ Kg8 3.Nxd8",
+        "metadata": {
+          "white_player": "P. Svidler",
+          "black_player": "S. Tiviakov",
+          "tournament_year": "Wijk aan Zee 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♖xf7+! ♘xf7 2 ♘e6+ ♔g8 3 ♘xd8 wins a piece in view of 3...♘xd8 4 ♖a8. (2 points)"
+        }
+      },
+      "prediction": "1. Nf6+ Bxf6\n2. Rxd6 Rxd6\n3. Rxd6 Bxg7\n4. Rxf8+ Kh7\n5. Rf7",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Nf6+ is illegal in the given position. Neither white knight (c6 or c5) can move to f6. Since the sequence begins with an impossible move, it is a hallucination and does not match the correct tactic starting with 1.Rxf7+.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1140",
+        "input_position": "q3rn1k/2QR4/pp2pp2/P1P5/1P6/5N2/6n1/6K1",
+        "expected_answer": "1.Nf5",
+        "metadata": {
+          "white_player": "A. Karpov",
+          "black_player": "I. Csom",
+          "tournament_year": "Bad Lauterberg 1977",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘f5!! 1-0 2 ♖h7+ and 3 ♕g7# is threatened, and 1...♘xd7 fails to 2 ♕h2+ ♔g8 3 ♕g3+ ♔f7 4 ♕g7#. (3 points)"
+        }
+      },
+      "prediction": "1.Qxf8+ Qxf8 2.Rxf8+ Rxf8 3.Nxg5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Qxf8+ is illegal. From c7 the queen cannot reach f8 (the diagonals are c7-d8 or c7-d6-e5-f4, etc., and the rank/file paths do not reach f8). Therefore the sequence is based on an impossible move and does not match the expected key move 1.Nf5.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1141",
+        "input_position": "5rk1/pp1bpp1p/2q1ppp1/1P1rP3/P1NR2Q1/1P2PPPP/3R2K1/8 b",
+        "expected_answer": "1...Rxc3",
+        "metadata": {
+          "white_player": "M. Vanderheeken",
+          "black_player": "C. Flear",
+          "tournament_year": "Cannes 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...♖xc3! 0-1 Black wins a piece due to the pin down the d-file. (1 point)"
+        }
+      },
+      "prediction": "1... Rxg2+ 2.Kxg2 Qg6+ 3.Kh1 Qh5+ 4.Kg2 Rg5+ 5.Qxg5 Qxg5+ 6.Kh1 Qh5+ 7.Kg2 Qh3+ 8.Kg1 Qg3+ 9.Kh1 Bf5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move is 1...Rxg2+, which is illegal in the given position. Neither black rook (f8 or d5) can reach g2: the f8 rook is blocked by the pawn on f6 and cannot access the g-file, and the d5 rook cannot move to g2 along any legal rook line. Since the first move is illegal, this counts as a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1144",
+        "input_position": "r1b1kb1r/pppp1ppp/q4P2/3Q4/8/PPP1PPPP/R3KBN1/8 w",
+        "expected_answer": "1.b4",
+        "metadata": {
+          "white_player": "G. Morris",
+          "black_player": "R. Burton",
+          "tournament_year": "Guernsey 2002",
+          "side_to_move": "white",
+          "raw_answer": "1 b4! ensures that White remains a piece ahead after either 1...♕xb4+ 2 c3 ♕xd4 (2...♕b2? loses to 3 ♕e5+ ♔e7 4 ♕xe7#) 3 ♘xd4 or 1...♘xb4 2 c3 gxf6 3 cxb4. 2 points for finding 2 c3."
+        }
+      },
+      "prediction": "1.Qxd7+ Kxd7 2.Bb5+ Ke7 3.Bxa6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is 1.b4, but the model predicts 1.Qxd7+. The move is legal and the sequence is coherent, but it represents a completely different idea (a queen sacrifice line) rather than the intended tactic starting with b4. Since the first move does not match and is not clearly an equally strong alternative solution to the puzzle, the answer is scored as incorrect, though not a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1142",
+        "input_position": "2k2r2/pp1n1Qn1/2p1q1p1/3pPN2/8/PP6/K4R1R/8 w",
+        "expected_answer": "1.Qxg7 Rxf4 2.Rh8+",
+        "metadata": {
+          "white_player": "R. Palliser",
+          "black_player": "R. Westra",
+          "tournament_year": "Doncaster 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xg7! (1 point) 1...♖xf4? (a blunder, although after 1...♕xg7 2 ♘e6+ ♔e7 3 ♘xg7 ♖f7 4 ♖xf7+ ♔xf7 5 ♘f5 gxf6 6 ♖h7+ ♔e6 7 exf5+ ♔d6 8 ♖b1 White’s extra exchange should prevail) 2 ♖h8+ 1-0"
+        }
+      },
+      "prediction": "1.Qxf7+ Nxf7 2.Rh8+ Ke7 3.Rxg8 Nxg5 4.Rxg5 Qxg5 5.Rh7+ Kf8 6.Rh8+ Kf7 7.Rxd8",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Qxg7. The model instead gives 1.Qxf7+, which is illegal in the position because the white queen is already on f7 and there is no black piece on f7 to capture. This indicates a hallucinated move and fails the key first-move requirement.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1145",
+        "input_position": "5k2/1p5p/P2N2p1/2npp3/4P3/6pp/6k1/8 w",
+        "expected_answer": "1.Nxb7!",
+        "metadata": {
+          "white_player": "C. Gibson",
+          "black_player": "D. Cork",
+          "tournament_year": "British League 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xb7! wins a key pawn since the a-pawn is unstoppable after 1...♘xb7? 2 a6. (1 point)"
+        }
+      },
+      "prediction": "1.Nf7+ Kg8 2.Nh6+ Kh8 3.Nf5 h2 4.Nxe7 h1=Q 5.Nxg6#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is 1.Nxb7!, but the model predicts 1.Nf7+. While 1.Nf7+ is a legal move, the continuation contains a clearly illegal move: 4.Nxe7, as there is no piece on e7 to capture. Because the line includes an impossible move and does not match the puzzle's key idea, the prediction is considered a hallucinated sequence.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1143",
+        "input_position": "k1r4r/1pq1pp2/p2bpn1p/2p1N2P/2B3p1/pp2qp2/1K1R1P2/7R w",
+        "expected_answer": "1.Nxf7 Qxf7 2.Rxd6",
+        "metadata": {
+          "white_player": "D. Dvirnyy",
+          "black_player": "A. Pomaro",
+          "tournament_year": "Verona 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xf7! ♕xf7 2 ♖xd6 wins a pawn. (1 point)"
+        }
+      },
+      "prediction": "1.Nxf7+ Kc7 2.Nxd6 Qxd6 3.Qxf6+ Kb6 4.Qxd6+ Ka5 5.Qxc5+ b5 6.Qxb5#",
+      "absolute_score": 1,
+      "probabilistic_score": 0.5,
+      "judge_reasoning": "The model's first move 1.Nxf7 matches the expected key move (notation variation with '+' is acceptable). However, the continuation is incorrect and includes an illegal move: 1...Kc7 is impossible because the king on a8 cannot move to c7 and the path is blocked by the queen on b7. The model also misses the intended tactical idea 1...Qxf7 2.Rxd6. First move is correct but the sequence does not reflect the correct tactic.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1146",
+        "input_position": "r1b3k1/1p4pp/p2p1r1q/P2Ppp1n/R3P3/2n2p2/1p3qpp/5BRK b",
+        "expected_answer": "1...Ng3+ 2.Qxg3 f4 3.Qh3 Nxh3",
+        "metadata": {
+          "white_player": "S. Narayanan",
+          "black_player": "V. Ikonnikov",
+          "tournament_year": "Hastings 2006",
+          "side_to_move": "black",
+          "raw_answer": "1...♘g3+! 2 ♕xg3 f4 forced 3 ♕h3 (3 ♕e1 or 3 ♕f2 would have allowed mate after 3...♕xh2+! 4 ♔xh2 ♖h6+ 5 ♕h4 ♖xh4#) 3...♘xh3 with an easy win for Black. 2 points for 1...♘g3 and a further point for the queen sacrifice on h2."
+        }
+      },
+      "prediction": "1...Qxh2+ 2.Kxh2 Rh6+ 3.Bh3 Rxh3+ 4.Kg1 Rh1#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Qxh2+ is illegal. The black queen on f2 cannot reach h2 because the pawn on g2 blocks the path along the rank. Since the first move itself is not legal in the given position, the line is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1147",
+        "input_position": "r5k1/1R3p1p/p3b1pb/1Q1pN3/P2P1B2/2rk1PPP/4R1K1/8 b",
+        "expected_answer": "1...Qxf2+",
+        "metadata": {
+          "white_player": "P. Szakolczai",
+          "black_player": "A. Okara",
+          "tournament_year": "Budapest 2006",
+          "side_to_move": "black",
+          "raw_answer": "1...♕xf2+! 0-1 Mate follows with 2 ♔xf2 ♖c1+ 3 ♖f1 ♗e3+ 4 ♔h1 ♖xf1#. (2 points)"
+        }
+      },
+      "prediction": "1...Rxc3 2.Qxc3 Bxe4+ 3.Kg1 Qxf5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1...Rxc3, which is illegal in the given position because a black rook already occupies c3 and no white piece is on that square to capture. Therefore the move cannot be played. Since the first move is illegal and does not match the expected 1...Qxf2+, this is a hallucinated line.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1150",
+        "input_position": "2r2r1k/1p5p/p1p1q1b1/2R1Kp2/1N1n2P1/PP3P1P/2R1B1K1/3R4 b",
+        "expected_answer": "1...Nxf2!",
+        "metadata": {
+          "white_player": "V. Sareen",
+          "black_player": "R. Palliser",
+          "tournament_year": "Isle of Man 2005",
+          "side_to_move": "black",
+          "raw_answer": "1...♘xf2! (2 points) wins the exchange since 2 ♔xf2 failed to 2...fxg3+ 3 ♔xg3 (or 3 ♔e2 ♕f2+ 4 ♔d3 ♗f3+) 3...♕f2+ 4 ♔h4 ♕g4+ ♕f4+ both winning the queen and forcing mate."
+        }
+      },
+      "prediction": "1...Qxe2+ 2.Kxe2 Nd4+ 3.Ke3 Nxc2+ 4.Kd2 Nxd4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted move 1...Qxe2+ is illegal. The queen on e6 would have to move down the e-file (e6–e5–e4–e3–e2), but the white king on e5 blocks the path, so the queen cannot reach e2. Since the first move is illegal and does not match the correct move 1...Nxf2!, this is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1148",
+        "input_position": "r3q1k1/pp1r1p2/1n2ppp1/2pN2p1/1p2Q1p1/p4pk1/5p1r/3r4 w",
+        "expected_answer": "1.Nxe6 Rxd1 2.Nxf8 Rxh1 3.Kxh1 Rxf8 4.Qe7 Qg7 5.Qxb7 Nc8 6.Qd7",
+        "metadata": {
+          "white_player": "D. Bronstein",
+          "black_player": "B. Ratner",
+          "tournament_year": "Moscow 1945",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xe6! (1 point) 1...♖xd1 (White wins easily after this, but he also would have done after both 1...fxe6 2 ♖xd7 ♘xd7 3 ♕xe6+ ♔f7 4 ♖h8+! – a second point for seeing this important follow-up – and 1...♕e7 2 ♖h8+ ♔xh8 3 ♕h6+ ♔g8 4 ♕g7#) 2 ♘xf8 ♖xh1 3 ♔xh1 ♖xf8 4 ♕e7 ♕g7 5 ♕xb7 ♘c8 6 ♕d7 1-0"
+        }
+      },
+      "prediction": "1.Qxg6+ fxg6 2.Nf6+ Kh8 3.Nxe8+ Rxe8 4.Rxh3+ Kg8 5.Rh8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (1.Qxg6+) does not match the expected first move (1.Nxe6) and is not an equivalent alternative to the intended tactic. Additionally, the continuation contains an illegal move: after 3.Nxe8+, the reply 3...Rxe8 is impossible because no black rook can capture a piece on e8 from the given position. Therefore the line includes a clear hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1151",
+        "input_position": "rb1r2k1/pp3p1p/3p1Bp1/q1pp4/p1p3Qr/2pk1pp1/r7/8 w",
+        "expected_answer": "1.Qxh7",
+        "metadata": {
+          "white_player": "V. Bologan",
+          "black_player": "R. Vaganian",
+          "tournament_year": "Fuegen 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xh7! 1-0 It’s mate after 1...♔xh7 (or 1...gxf6 2 ♕xg6+ ♔f8 3 ♕f7#) 2 ♖h1+ ♔g8 3 ♕xg6 ♖e7 4 ♕xg7! ♕xg7 5 ♕e8#. 2 points for 1 ♕xh7."
+        }
+      },
+      "prediction": "1.Qxh4 Rxh4 2.Bxg7+ Kxg7 3.Rh3",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Qxh7, but the model predicts 1.Qxh4. While Qxh4 itself is a legal capture, the continuation given is illegal: the reply 1...Rxh4 is not possible from the position (no black rook can capture on h4). The sequence therefore contains a clear illegality and does not match the tactical idea of the puzzle.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1149",
+        "input_position": "2r2rk1/pp1b2pp/8/3pB3/1p3p2/2b1p1r1/pK6/7r w",
+        "expected_answer": "1.Qxg6+ hxg6 2.Rxg6",
+        "metadata": {
+          "white_player": "C. McNab",
+          "black_player": "P. Gayson",
+          "tournament_year": "British League 2002",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xg6+! hxg6 (or 1...♔f7 2 ♖xh7+ ♔e8 3 ♕xg7 with a mating attack) 2 ♖xg6 1-0 Mate follows on h8. (2 points)"
+        }
+      },
+      "prediction": "1.Bxh7+ Kxh7 2.Rh1+ Kg8 3.Rh8+ Kxh8 4.Qh1+ Kg8 5.Qh7#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Bxh7+ is illegal in the given position. White only has a bishop on e5, which cannot reach h7 along any diagonal. Therefore the sequence is based on an impossible move and does not match the expected tactical idea starting with 1.Qxg6+.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1152",
+        "input_position": "n3kb1r/b2r1p1p/p3ppp1/1p4N1/q2n4/3q2pp/p1r1brk1/8 w",
+        "expected_answer": "1.Nxe6 fxe6 2.f7+ Kd8 3.Qg5+ Ke7 4.Qe5",
+        "metadata": {
+          "white_player": "P. Negi",
+          "black_player": "E. Hermansson",
+          "tournament_year": "Malmo 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xe6!! fxe6 (1...♕xe4 fails to 2 ♖xe4 ♘xe4 3 ♖c8+ and mate) 2 f7+ ♔d8 (or 2...♖xf7 3 ♘d6+ ♔xd6 4 ♕xe6+ ♔e7 4...♖e7 5 ♖c8+ ♖xc8 6 ♕xc8# – 5 ♕xf7+ ♔d8 6 ♖d1+ ♔d7 7 ♕e6 with a crushing attack) 3 ♕g5+ ♔e7 (now Black is crushed, but it’s mate after 3...♕e7 4 f8♕+ ♖xf8 5 ♖xf8#) 4 ♕e5 1-0 (3 points)"
+        }
+      },
+      "prediction": "1.Nxf7+ Kxf7\n2.Qxd4 Qxd4\n3.Rxh3+ Kg8\n4.Rxh8+ Ke7\n5.Rxa8 Qxc2\n6.Rxa6",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (1.Nxf7+) does not match the expected 1.Nxe6. More importantly, the continuation contains illegal moves: 2.Qxd4 is impossible because there is no white queen on the board in the given FEN, so White cannot play Qxd4. This indicates a hallucinated piece and invalid line.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1153",
+        "input_position": "r1bqkb1r/pp3pp1/2p2n1p/2B1p3/4p3/2n1B3/pppp1ppp/r2qk1r1 w",
+        "expected_answer": "1.Qxf7+ Ke7 2.Bc5+ Kxf7 3.Qxd8",
+        "metadata": {
+          "white_player": "K.Berbatov",
+          "black_player": "P.Suronen",
+          "tournament_year": "Campillos 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xf7+! wins the black queen: 1...♔e7 2 ♗c5+ ♔xf7 3 ♕xd8 1-0 (1 point)"
+        }
+      },
+      "prediction": "1.Bxf7+ Kxf7 2.Qxd8",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move Bxf7+ is illegal in the given position. Neither white bishop (on c5 or e3) can capture a piece on f7. Therefore the prediction is a hallucinated move and does not match the expected tactical idea starting with 1.Qxf7+.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1156",
+        "input_position": "6k1/2p3p1/1p2n2p/3qp3/7p/3r1BPK/R3Q3/8 b",
+        "expected_answer": "1...Rxf2!",
+        "metadata": {
+          "white_player": "A.Lukovnikov",
+          "black_player": "S.Bezgodova",
+          "tournament_year": "Voronezh 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...♜xf2! 0-1 Black emerges a piece ahead after 2 ♕xf2 ♕xe5+ 3 ♕g3 ♕xa1. (1 point)"
+        }
+      },
+      "prediction": "1...Rg3+ 2.Kh2 Qxf3 3.Qxf3 Nxf3+ 4.Kh3 Nxg5+ 5.Kh2 Rg2#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Rg3+ is illegal. The rook on d3 cannot move to g3 because the square f3 is occupied by a white bishop, blocking the path (a rook cannot jump). Since the predicted line begins with an illegal move, it counts as a hallucination. The correct tactical idea starts with 1...Rxf2!.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1154",
+        "input_position": "r2qrb1r/pp1bb1pp/1nn1p3/2ppBpn1/1p3p1Q/p1ppB2p/1N3Kp1/R6R w",
+        "expected_answer": "1.Nxh7",
+        "metadata": {
+          "white_player": "E.Repkova",
+          "black_player": "P.Vlkovic",
+          "tournament_year": "Triesen 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xh7! wins a pawn in view of 1...♖xh7 2 ♕g6+ ♔f8 3 ♕xh7. (1 point)"
+        }
+      },
+      "prediction": "1.Qxh7+ Nxh7 2.Rxh7 Kf8 3.Rh8+ Ke7 4.Bg5+ f6 5.Rxa8 fxg5 6.Rxb8",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is 1.Nxh7, but the model plays 1.Qxh7+. While Qxh7+ itself is legal, the continuation given contains an illegal move: 2.Rxh7 is impossible because White's rook on h1 is blocked by the pawn on h2. Since the line relies on an illegal move, the prediction includes a hallucinated sequence and does not match the puzzle's tactical idea.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1157",
+        "input_position": "rn2kb1r/pp2pppp/2p2n2/2p5/2p5/1p2pNpp/1B2KB2/rb5r w",
+        "expected_answer": "1 dxc6! Qxc6 2 Rxb1",
+        "metadata": {
+          "white_player": "J.Ehlvest",
+          "black_player": "M.Illesas Cordoba",
+          "tournament_year": "Logrono 1991",
+          "side_to_move": "white",
+          "raw_answer": "1 dxc6! ♕xc6 (White’s main point is that 1...♗e4 2 ♖xa7! ♖xa7 3 c7 sees the c-pawn queen) 2 ♖xb1 and White went on to convert his extra pawn. (1 point)"
+        }
+      },
+      "prediction": "1.Nxh7 Kxh7\n2.Bxf6 Bxf6\n3.Qxh5+ Kg8\n4.Rh3 Bg7\n5.Rh8+ Bxh8\n6.Qh7#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1 dxc6!, but the model predicts 1.Nxh7. From the given position, White has a knight on f3, which cannot move to h7, making Nxh7 illegal. Because the first move is illegal and unrelated to the puzzle's tactic (dxc6 followed by Rxb1), the prediction is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1155",
+        "input_position": "1r6/3k1ppp/r2p1b2/3p4/n2n1p2/3r4/pp4pp/r1b3k1 b",
+        "expected_answer": "1...Rxa3 2.Qxa3 Nc2 3.Ra7+ Ke8 4.Qa4 Nxa1",
+        "metadata": {
+          "white_player": "E.Akatova",
+          "black_player": "V.Nebolsina",
+          "tournament_year": "Sochi 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...♖xa3! 2 ♕xa3 (White also loses a rook after 2 bxa3 ♘f5) 2...♘c2 forked White’s rooks and left Black a piece ahead after 3 ♖a7+ ♔e8 4 ♕a4 (or 4 ♖b1 ♗d4+) 4...♘xa1. 1 point for 1...♖xa3 and a second if you spotted the check on d4."
+        }
+      },
+      "prediction": "1...Rxg2+ 2.Kxg2 Rg3+ 3.Kh1 Nf2+ 4.Kg1 Nh3+ 5.Kh1 Bf3#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1...Rxg2+ is illegal in the given position. None of Black's rooks (on b8, a6, d3, a1) can capture a piece on g2. Since the line begins with an illegal move and does not match the expected tactic starting with 1...Rxa3, it is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1158",
+        "input_position": "5rk1/5ppp/p1r1pn2/1p1q4/4Bp2/4p3/pp3ppp/2rq1rk1 w",
+        "expected_answer": "1 Qxh7+!",
+        "metadata": {
+          "white_player": "A.Brown",
+          "black_player": "M.Hardman",
+          "tournament_year": "British League 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xh7+! 1-0 White emerges the exchange ahead in an ending after 1...♔xh7 2 ♖xd5 ♞xd5 3 ♗xc6. (1 point)"
+        }
+      },
+      "prediction": "1. Bxf6 Bxf6 2. Qxh7+ Kxh7 3. Rh3+ Bh4 4. Rxh4#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1. Bxf6 is illegal. The white bishop on e4 cannot move to f6 (its diagonals are f5–g6–h7 and d5–c6–b7–a8, etc.). Since the sequence starts with an illegal move, it is a hallucination and does not match the expected key move 1. Qxh7+.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1159",
+        "input_position": "r1bq1rnk/ppp3bn/3p2p1/1PPpp1Pp/2NNPp2/P2BB1K1/3Q1R2/R3R3 b - - 0 1",
+        "expected_answer": "1...Nxg5! 2 hxg5 Qxg5+ 3 Kh1 Qh4+ 4 Kg1 Qg3+",
+        "metadata": {
+          "white_player": "L. Debbage",
+          "black_player": "R. Palliser",
+          "tournament_year": "Stoke on Trent 1994",
+          "side_to_move": "black",
+          "raw_answer": "1...♞xg5! (otherwise 2 ♖h1 paralyses Black on the kingside, leaving White with a free rein on the queenside) 2 hxg5 ♕xg5+ 3 ♔h1 (and not 3 ♗f2?? ♕g3#) 3...♕h4+ 4 ♔g1 ♕g3+ ½-½ Neither side can avoid the perpetual. (2 points)"
+        }
+      },
+      "prediction": "1...Nxh5 2.gxh5 Bxh5+ 3.Kg3 Qg5+ 4.Kf2 Qg2+ 5.Ke3 Qxe2#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1...Nxh5, which is illegal in the given position because h5 is occupied by a black pawn, so a black knight cannot capture there. Since the first move is illegal and does not match the expected 1...Nxg5 or any plausible alternative, the prediction is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1162",
+        "input_position": "2rr2k1/1b2pppp/pb2p3/1p2P1nq/P1N1BPPP/1B2Q2P/R4R1K/8 b - - 0 1",
+        "expected_answer": "1...Qxc3!! 2 gxh4 Rd2! 3 Qxd2 Qxe4+ 4 Qg2 Qh3!",
+        "metadata": {
+          "white_player": "G. Rotlewi",
+          "black_player": "A. Rubinstein",
+          "tournament_year": "Lodz 1907",
+          "side_to_move": "black",
+          "raw_answer": "1...♕xc3!! 2 gxh4 (neither would 2 ♕xb7 ♕xg3 3 ♖1c1 ♖h3 4 ♖c2 ♕f2! nor 2 ♕xc3 ♕xe4+ 3 ♕f3 ♕xe2 ♕xh2+ have saved White) 2...♖d2! 3 ♕xd2 ♕xe4+ 4 ♕g2 ♕h3! 0-1 Mate follows on h2. (3 points)"
+        }
+      },
+      "prediction": "1...Rxg4+ 2.hxg4 Nf3+ 3.Kg2 Qh2+ 4.Kxf3 Qg2+ 5.Ke3 Qf2+ 6.Kd3 Rc3+ 7.Kxc3 Qd2+ 8.Kb3 Qxb2#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1...Qxc3!!. The model instead predicts 1...Rxg4+, but this move is illegal in the given position: neither rook on c8 nor d8 can capture the pawn on g4. Therefore the line begins with an illegal move, qualifying as a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1160",
+        "input_position": "r1bq1rkb/pp1npp1p/2p1p2B/2ppP1p1/5PP1/3B1P2/PPPQ4/RN2K2R w - - 0 1",
+        "expected_answer": "1 Qxh7+ Kxh7 2 Qd3+ Kg8 3 Qxe6",
+        "metadata": {
+          "white_player": "J. L. Weller",
+          "black_player": "B. Clarke",
+          "tournament_year": "Halifax (rapid) 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♕xh7+! ♔xh7 2 ♕d3+ ♔g8 (the game’s 2...f5 should have led to mate with 3 exf6+ ♔g8 4 h7+ ♔f7 5 ♕g6#) 3 ♕xe6 threatens 4 h7# and thereby forces Black to give up his queen, either immediately or after 3...♕h5+ 4 ♕h3+ ♕h4+ 5 c3. 1 point for 1 ♕xh7+ and a second for 3 ♕xe6."
+        }
+      },
+      "prediction": "1.Qxd5 cxd5 2.Bxd5 Nxd5 3.Bxe7+ Kxe7 4.g5+ Kf8 5.Rxh8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (1.Qxd5) does not match the expected key move (1.Qxh7+) and is not an equivalent winning alternative. Additionally, the continuation contains illegal moves: the bishop on h6 cannot play Bxe7, and the king on g8 cannot capture on e7 in one move (Kxe7). This indicates a hallucinated line.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1163",
+        "input_position": "2r4k/4pp2/Q6p/3qn3/2R5/pp3rpp/3R2K1/8 b - - 0 1",
+        "expected_answer": "1...Rf1+! 2 Rxf1 Qf5+",
+        "metadata": {
+          "white_player": "L. Evans",
+          "black_player": "B. Larsen",
+          "tournament_year": "Dallas 1957",
+          "side_to_move": "black",
+          "raw_answer": "1...♖f1+! (2 points) 2 ♖xf1 (it’s mate too after 2 ♔xf1 ♕f5+ 3 ♗f3 – or 3 ♔g1 ♕c5+ 4 ♔h1 ♞f2+ 5 ♔g1 ♞h3+ 6 ♔h1 ♕g1+ 7 ♖xg1 ♞f2# – 3...♕xd1+ 4 ♗e2 ♞c3+! (a bonus point for this) 5 bxc3 ♕c2+ 6 ♗e3 ♕d2+ 7 ♗f2 ♕xe1+ 8 ♗xe1 ♗d5+ 9 ♔f4 ♕e5#) 2...♕f5+ 0-1 Black mates after 3 ♔h1 ♞f2+! 4 ♖xf2 ♕c1+."
+        }
+      },
+      "prediction": "1...Qxg2+ 2.Kxg2 Rg3+ 3.Kh1 Nf3 4.Rd8+ Rxd8 5.Qxd8+ Kg7 6.Qg5+ Kh8 7.Rxf3 Rxf3",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxg2+ is illegal. The queen on d5 cannot reach g2 because the path (d5–e4–f3–g2) is blocked by Black's own rook on f3, and the notation implies capturing the white king on g2, which is not a legal capture. The correct tactic begins with 1...Rf1+. Therefore the prediction is a hallucinated illegal move.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1161",
+        "input_position": "5r2/pp2b2k/3pp2p/2pp3P/3n3q/pp2Q1Np/5R1K/8 b - - 0 1",
+        "expected_answer": "1...Qg4! 2 Qxg4 Rxf1+",
+        "metadata": {
+          "white_player": "V. Cmilyte",
+          "black_player": "E. Atalik",
+          "tournament_year": "Dresden 2007",
+          "side_to_move": "black",
+          "raw_answer": "1...♕g4! 2 ♕xg4 (or 2 ♖e1 ♞f2+ 3 ♔g1 ♞xe2 4 ♖xe2 ♞h3+ 5 ♔h1 ♞f1+ 6 ♔g1 ♞xg1 with an extra piece) 2...♖xf1+ 0-1 Black is a rook up after 3 ♔g1 ♞f2+ 4 ♔h2 ♞xg4+. (2 points)"
+        }
+      },
+      "prediction": "1...Qxh5+ 2.Nxh5 Nf3+ 3.Kg2 Nxe1+ 4.Kg1 Nf3+ 5.Kg2 Rh2#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (1...Qxh5+) does not match the expected 1...Qg4! and is not an equivalent winning alternative; it actually allows 2.Nxh5 winning the queen. Additionally, the continuation contains an illegal move: 3...Nxe1+ (there is no white piece on e1 to capture). Because the sequence includes a clearly illegal move and the key idea is missed, this counts as a hallucinated line.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1164",
+        "input_position": "4r1k1/pb2qppp/3rbn2/1n1p4/1p1b4/pb1q1ppp/2rr2k1/8 b - - 0 1",
+        "expected_answer": "1...Nxh2+ 2 Kxh2 Rh5+ 3 Kg1 Qg4!",
+        "metadata": {
+          "white_player": "B. Spassky",
+          "black_player": "M. Tal",
+          "tournament_year": "Montreal 1979",
+          "side_to_move": "black",
+          "raw_answer": "1...♞xh2+! 2 ♔xh2 ♖h5+! (much stronger than 2...♕g4+ 3 ♔g3!) 3 ♔g1 (or 3 ♔g3 ♞e4+ 4 ♗xe4 ♕h4+ 5 ♔f3 ♕f3+ 6 ♔g3 ♕h4#) 3...♕g4! 0-1 There’s no good defence to the mate threat (beginning 4...♖h1+ 5 ♔xh1 ♕h4+). 1 point for 1...♞xh2+ and a further two for 2...♖h5+."
+        }
+      },
+      "prediction": "1...Qxg2+\n2.Kxg2 Rg6+\n3.Kh1 Bxf2\n4.Qxf2 Rh6+\n5.Qh4 Rxh4#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1...Nxh2+. The model instead predicts 1...Qxg2+. In the given FEN, g2 is occupied by a king, and capturing the king (Qxg2+) is illegal in chess notation and gameplay. Therefore the move is clearly illegal, qualifying as a hallucination and not a valid alternative.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1171",
+        "input_position": "4r1k1/1p2pbpp/1n6/pP1p4/2pP4/Q1N1rN1P/P5P1/3R1RK1 b - - 0 1",
+        "expected_answer": "1...Qxc3 2.Qxc3 Re2",
+        "metadata": {
+          "white_player": "R. Palliser",
+          "black_player": "D. Howell",
+          "tournament_year": "Cork 2005",
+          "side_to_move": "black",
+          "raw_answer": "1... ♕xc3! (1 point) 2 ♕xc3 ♖e2 0-1\nWhite can only avoid mate on g2 by giving up his queen."
+        }
+      },
+      "prediction": "1... Rxf3 2. gxf3 Qxh3",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted line contains an illegal move. In the given FEN, Black has no queen on the board, yet the model plays 2...Qxh3. Although the first move 1...Rxf3 is legal, the sequence relies on a nonexistent queen, making it a clear hallucination. The expected first move 1...Qxc3 is also not matched.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1174",
+        "input_position": "8/2p3p1/2Pp4/2rPpK2/Bq4p1/1P6/2Q1R1K1/8 b - - 0 1",
+        "expected_answer": "1...Rxe4 2.Rxe4 Qb6+ 3.Kh1 Qf2 4.Qg1 Qh3",
+        "metadata": {
+          "white_player": "A. Hunt",
+          "black_player": "D. Howell",
+          "tournament_year": "British League 2005",
+          "side_to_move": "black",
+          "raw_answer": "1... ♖xe4!! 2 ♖xe4 (or 2 ♕c8+ ♔f3 3 ♖f1+ ♔e2 and the f- and g-pawns decide) 2... ♕b6+ 3 ♔h1 ♕f2 4 ♕g1 ♕h3! 0-1\nMate follows after 5... ♕g2+ or 5 ♕xf2 gxf2.\n2 points for 1... ♖xe4 and a further two if you saw through to 4... ♕h3."
+        }
+      },
+      "prediction": "1...Qxf2+ 2.Kh4 Rh5+ 3.Kg4 h5+ 4.Kf4 Qf5#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxf2+ is illegal. The black queen is on b4 and cannot move to f2 (not on a valid line), and there is no piece on f2 to capture. Since the very first move is illegal and unrelated to the correct tactic starting with 1...Rxe4, the prediction is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1172",
+        "input_position": "r3r3/1b1N2kp/p3p1p1/1p1p4/1P1b1P1Q/P1P1n1PP/8/3R1R1K w - - 0 1",
+        "expected_answer": "1.Nxg6 hxg6 2.Qxd4 Nxf1 3.Qf6+",
+        "metadata": {
+          "white_player": "J. Valmana Canto",
+          "black_player": "T. Eggleston",
+          "tournament_year": "Swansea 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xg6! hxg6 (or 1... ♘xd1 2 ♕xh7#) 2 ♕xd4 ♘xf1 3 ♕f6+ 1-0\nMate follows after 3... ♔h7 4 ♕d3.\n1 point for 1 ♘xg6 and a further one if you spotted 3 ♕f6+."
+        }
+      },
+      "prediction": "1. Qxh7+ Kxh7\n2. Rh3+ Nh5\n3. Rxh5+ Kg8\n4. Rh8+ Kf7\n5. Rf8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Nxg6, but the model plays 1.Qxh7+. While Qxh7+ is legal, the continuation contains an illegal move: 2.Rh3+ cannot be played from the given position (no rook can legally move to h3). The sequence therefore contains a hallucinated move and does not reflect the puzzle’s tactical idea.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1175",
+        "input_position": "r4r1k/1ppq2bp/1npcb1pp/p1N1p2n/1P5N/PP1PP1P1/1B1Q1RBP/1R3R1K w - - 0 1",
+        "expected_answer": "1.Nxg6 fxg6 2.Qxh5+ Kxh5 3.Nxf4+ Kg5 4.h4+ Kg4 5.Nh2",
+        "metadata": {
+          "white_player": "K. Spraggett",
+          "black_player": "P. Llaneza Vega",
+          "tournament_year": "San Sebastian 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 ♘xg6! fxg6 (otherwise White simply wins material, such as with 1... ♖g8 2 ♕xh5 ♗f7 3 ♗xg7 ♘g7 4 ♘dxf4) 2 ♕xh5+! (3 points) 2... ♔xh5? (better is 2... ♔h7 3 ♘xf4 with only an extra pawn and some attacking chances for White) 3 ♘xf4+ ♔g5 4 h4+ ♔g4 5 ♘h2 1-0\nMate follows with 6 ♗h3#."
+        }
+      },
+      "prediction": "1.Nf6+ Bxf6\n2.Qxh6+ Bxh6\n3.Rxf8+ Rxf8\n4.Rxf8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1.Nf6+, which is illegal in the given position. White's knights are on c5 and h4; neither can move to f6. Since the first move is impossible, the line is a hallucination and does not match the expected tactical idea starting with 1.Nxg6.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1173",
+        "input_position": "1r3r1k/p1qp2bp/3Npp2/2b5/P2P4/1PQ1PPP1/1K1R1R1P/8 b - - 0 1",
+        "expected_answer": "1...Ba2+ 2.Kc1 Qxc2+ 3.Kxc2 Bb3+ 4.Kb1 Bxd1 5.Rxd1",
+        "metadata": {
+          "white_player": "V. Zheleznov",
+          "black_player": "A. Vovk",
+          "tournament_year": "Ukrainian Team Championship 2007",
+          "side_to_move": "black",
+          "raw_answer": "1... ♗a2+! 2 ♔c1 ♕xc2+ 3 ♔xc2 ♗b3+ 4 ♔b1 ♗xd1 5 ♖xd1 left Black the exchange ahead for insufficient compensation. (2 points)"
+        }
+      },
+      "prediction": "1...Bxd6 2.Qxd6 Qxd6 3.Rxd6 Rxb3+ 4.Kc2 Rb2+ 5.Kd1 Rxf3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is 1...Ba2+, initiating a forcing tactical sequence. The model instead predicts 1...Bxd6, which is a legal move (bishop from c5 capturing the knight on d6) but does not match the key tactical idea of the puzzle. The subsequent line is coherent but unrelated to the intended tactic, so the first move is incorrect though not illegal.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1176",
+        "input_position": "r1q4k/2n1Q1pp/1B2p3/1p2p3/3P4/1pN2P2/P1P4P/1K1R4 b - - 0 1",
+        "expected_answer": "1...Nd5 2.exd5 bxc2+ 3.Kxc2 Rxa2+ 4.Kb1 Ra1+ 5.Kxa1 Qxc3+ 6.Kb1 Qb3+ 7.Kc1 Qc3+ 8.Kb1 Qb3+ 9.Ka1 Qc3+",
+        "metadata": {
+          "white_player": "J. Smeets",
+          "black_player": "Bu Xiangzhi",
+          "tournament_year": "Wijk aan Zee 2007",
+          "side_to_move": "black",
+          "raw_answer": "1... ♘d5! (or 1... bxc2+ 2 ♔xc2 ♘d5!, transposing after 3 exd5) 2 exd5 bxc2+ 3 ♔xc2 ♖xa2+ and Black’s counterattack is strong enough to force a draw: 4 ♔b1 ♖a1+! 5 ♔xa1 (5 ♔c2 ♖a2+ repeats) 5... ♕xc3+ 6 ♔b1 ♕b3+ 7 ♔c1 ♕c3+ 8 ♔b1 ♕b3+ 9 ♔a1 ♕c3+ 1/2-1/2\n2 points for 1... ♘d5 and a bonus one for 4... ♖a1+."
+        }
+      },
+      "prediction": "1...Qxc6 2.Bxc6 Nxe7+ 3.Kc1 Nxc6",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 1...Qxc6 is illegal. From c8 the queen cannot reach c6 (path c8–c6 is blocked by the knight on c7, and c6 is not on a valid diagonal from c8). Also there is no piece on c6 to capture. Since the prediction begins with an illegal move instead of the correct 1...Nd5, this counts as a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1177",
+        "input_position": "3r2k1/p4ppp/1q6/8/2R1P3/P2QBPPP/6K1/8 b - - 0 1",
+        "expected_answer": "1...Qb2!",
+        "metadata": {
+          "white_player": "O. Bernstein",
+          "black_player": "J. Capablanca",
+          "tournament_year": "Moscow 1914",
+          "side_to_move": "black",
+          "raw_answer": "1...Qb2! 0-1 White loses his rook after 2 Qe1 (or 2 Rc2 Qb1+ 3 Qf1 Qxc2) 2...Qxc3. (1 point)"
+        }
+      },
+      "prediction": "1... Qb1+ 2. Qf1 Qxf1+ 3. Kxf1 Rd1#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1...Qb2!, but the model gives 1...Qb1+. While Qb1 itself is a legal move, the continuation contains an illegal move: from b1 the queen cannot play Qxf1 because f1 is not on any legal line from b1. Thus the sequence is inconsistent with the position and constitutes a hallucinated line. The key idea (Qb2!) is also missed.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1180",
+        "input_position": "r1b1k1nr/pp2pppp/bn1qp3/1N6/3P1N2/2PBP1PP/P2P2PP/R1BQKB1R w KQkq - 0 1",
+        "expected_answer": "1 Qxa5!",
+        "metadata": {
+          "white_player": "G. Cooper",
+          "black_player": "J. Smith",
+          "tournament_year": "British League 2006",
+          "side_to_move": "white",
+          "raw_answer": "1 Qxa5! 1-0 With 1...Qe4+ Black attempts to avoid the check on c7, but after 2 Be2 he must remain a piece down in view of 2...Qxa5? 3 Qd6+. (1 point)"
+        }
+      },
+      "prediction": "1.Nd6+ Qxd6 2.Nxe6 fxe6 3.Bg6#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is 1.Qxa5, but the model predicts 1.Nd6+. While Nd6+ is a legal move (the knight from b5 capturing the queen on d6), the continuation given is impossible: after the queen is captured, the move 'Qxd6' cannot occur because the queen is no longer on the board. This makes the line internally illegal, qualifying as a hallucinated sequence.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1178",
+        "input_position": "3rr3/p4kpp/2p2p2/1N6/1N1P2b1/P3P2b/1P1R1RP1/2K5 w - - 0 1",
+        "expected_answer": "1 g3! Qxg3 2 Rg1",
+        "metadata": {
+          "white_player": "K. Smallbone",
+          "black_player": "J. Cliffe",
+          "tournament_year": "Wantage 2000",
+          "side_to_move": "white",
+          "raw_answer": "1 g3! (1 point) 1...Qxg3 2 Rg1 and White’s extra piece was decisive."
+        }
+      },
+      "prediction": "1.Nf6+ Kg7 2.Nxe8+ Rxe8 3.Rxg4+",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Nf6+ is illegal in the given position. White's knights are on b5 and b4, and neither can move to f6. Since the sequence begins with an impossible move and does not match the expected tactic starting with 1.g3!, this is a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1181",
+        "input_position": "2r3k1/1Qq2p1p/1n4p1/1P4N1/7P/6P1/4R1K1/8 w - - 0 1",
+        "expected_answer": "1 Be8+! Kg7 2 Qe6+!",
+        "metadata": {
+          "white_player": "V. Ivanchuk",
+          "black_player": "L. Van Wely",
+          "tournament_year": "Monaco (rapid) 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 Be8+! Kg7 (Black loses his queen immediately after 1...Rxe8 2 Qxc7, but she cannot be saved in any case) 2 Qe6+! 1-0 In view of 2...fxe6 3 Be7+ winning the queen and the game. (2 points)"
+        }
+      },
+      "prediction": "1.Qxg6+ hxg6 2.Nf7+ Kg8 3.Nh6#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move 1.Qxg6+ is illegal. From b7 the queen cannot move to g6 (the diagonals from b7 are a8, c8, a6, c6–d5–e4–f3–g2, etc.), so the move is not possible in the given position. Therefore it is a hallucinated move and does not match the expected solution starting with 1.Be8+.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1179",
+        "input_position": "r3kb1r/1pp2pp1/p1p2q2/3PP1p1/8/PPPN1PKN/R1BQ1R2/8 b - - 0 1",
+        "expected_answer": "1...Qxh2! 2 Bxh2 Bxf2+ 3 Kh1 g3",
+        "metadata": {
+          "white_player": "R. Donner",
+          "black_player": "F. N. Stephenson",
+          "tournament_year": "Gisborough 2001",
+          "side_to_move": "black",
+          "raw_answer": "1...Qxh2! 2 Bxh2 Bxf2+ 3 Kh1 g3 0-1 It’s either mate on h2 or with 4 Nf3 g2+ 5 Kh2 g1=Q+ 6 Kh3 Qgg3#. (2 points)"
+        }
+      },
+      "prediction": "1...Qxf2+ 2.Kh4 Qh2+ 3.Kg5 Qxg3+ 4.Kh6 Qxh3+ 5.Kg5 f6+ 6.exf6 gxf6+ 7.Kxf6 Bh8+ 8.Ke7 Qe6#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move is 1...Qxf2+, but this is illegal in the given position. The black queen on f6 cannot reach f2 because the pawn on f3 blocks the path (f6–f5–f4–f3–f2). Since the first move is illegal and does not match the expected move 1...Qxh2!, this counts as a hallucination.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    },
+    {
+      "sample": {
+        "dataset": "puzzle_book",
+        "sample_id": "1182",
+        "input_position": "4r1k1/pp6/2p1r3/1n6/1P1NpP2/1P6/P2R1K2/3R4 w - - 0 1",
+        "expected_answer": "1 Nf6+!",
+        "metadata": {
+          "white_player": "H. Lehtinen",
+          "black_player": "K. Kaiju",
+          "tournament_year": "Finnish League 2007",
+          "side_to_move": "white",
+          "raw_answer": "1 Nf6+! 1-0 White wins the exchange on e8. (1 point)"
+        }
+      },
+      "prediction": "1.Nf5 Rg8 2.Nh6+ Kh8 3.Rxd4 exd4 4.Rxd4 Rg7 5.Rd8+ Rg8 6.Rxg8#",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move (1.Nf5) does not match the expected key move (1.Nf6+). Additionally, the sequence contains an illegal move: 3.Rxd4, which claims a capture on d4 even though the knight moved from d4 to f5 on move 1, leaving nothing to capture there. Because the line includes a clearly illegal move and does not match the intended tactic, the evaluation is -1.",
+      "predictor_model": "mistral:Mistral-Large-3"
+    }
+  ]
+}

@@ -1,0 +1,1983 @@
+[
+  {
+    "id": 50,
+    "players": {
+      "white": "Hollis",
+      "black": "Baumbach"
+    },
+    "event": null,
+    "site": "cr",
+    "year": 1976,
+    "result": "1-0",
+    "termination": "Black resigned",
+    "most_important_move": {
+      "move_number": 26,
+      "side": "white",
+      "san": "Ra1"
+    },
+    "moves": [
+      {
+        "move": 1,
+        "white": "d4",
+        "black": "d5"
+      },
+      {
+        "move": 2,
+        "white": "c4",
+        "black": "c6"
+      },
+      {
+        "move": 3,
+        "white": "Nf3",
+        "black": "Nf6"
+      },
+      {
+        "move": 4,
+        "white": "Nc3",
+        "black": "e6"
+      },
+      {
+        "move": 5,
+        "white": "Bg5",
+        "black": "dxc4"
+      },
+      {
+        "move": 6,
+        "white": "e4",
+        "black": "b5"
+      },
+      {
+        "move": 7,
+        "white": "e5",
+        "black": "h6"
+      },
+      {
+        "move": 8,
+        "white": "Bh4",
+        "black": "g5"
+      },
+      {
+        "move": 9,
+        "white": "Nxg5",
+        "black": "hxg5"
+      },
+      {
+        "move": 10,
+        "white": "Bxg5",
+        "black": "Nbd7"
+      },
+      {
+        "move": 11,
+        "white": "exf6",
+        "black": "Bb7"
+      },
+      {
+        "move": 12,
+        "white": "g3",
+        "black": "Qb6"
+      },
+      {
+        "move": 13,
+        "white": "Bg2",
+        "black": "O-O-O"
+      },
+      {
+        "move": 14,
+        "white": "O-O",
+        "black": "Ne5"
+      },
+      {
+        "move": 15,
+        "white": "dxe5",
+        "black": "Rxd1"
+      },
+      {
+        "move": 16,
+        "white": "Raxd1",
+        "black": "Bc5"
+      },
+      {
+        "move": 17,
+        "white": "Ne4",
+        "black": "Bd4"
+      },
+      {
+        "move": 18,
+        "white": "Nd6+",
+        "black": "Kc7"
+      },
+      {
+        "move": 19,
+        "white": "Bf4",
+        "black": "Rf8"
+      },
+      {
+        "move": 20,
+        "white": "Bh6",
+        "black": "Rh8"
+      },
+      {
+        "move": 21,
+        "white": "Bg7",
+        "black": "Rd8"
+      },
+      {
+        "move": 22,
+        "white": "Nxf7",
+        "black": "Bxf2+"
+      },
+      {
+        "move": 23,
+        "white": "Kh1",
+        "black": "Rxd1"
+      },
+      {
+        "move": 24,
+        "white": "Rxd1",
+        "black": "Qe3"
+      },
+      {
+        "move": 25,
+        "white": "Nd6",
+        "black": "Qe2"
+      },
+      {
+        "move": 26,
+        "white": "Ra1",
+        "black": "Qh5"
+      },
+      {
+        "move": 27,
+        "white": "g4",
+        "black": "Qh7"
+      },
+      {
+        "move": 28,
+        "white": "f7",
+        "black": "Bg3"
+      },
+      {
+        "move": 29,
+        "white": "h3",
+        "black": "c5"
+      },
+      {
+        "move": 30,
+        "white": "Nxb7",
+        "black": "Qxg7"
+      },
+      {
+        "move": 31,
+        "white": "Rf1",
+        "black": "Qf8"
+      },
+      {
+        "move": 32,
+        "white": "Nxc5",
+        "black": null
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "players": {
+      "white": "Geller",
+      "black": "Euwe"
+    },
+    "event": null,
+    "site": "Zurich",
+    "year": 1953,
+    "result": "0-1",
+    "termination": "White resigned",
+    "most_important_move": {
+      "move_number": 22,
+      "side": "black",
+      "san": "Rh8"
+    },
+    "moves": [
+      {
+        "move": 1,
+        "white": "d4",
+        "black": "Nf6"
+      },
+      {
+        "move": 2,
+        "white": "c4",
+        "black": "e6"
+      },
+      {
+        "move": 3,
+        "white": "Nc3",
+        "black": "Bb4"
+      },
+      {
+        "move": 4,
+        "white": "e3",
+        "black": "c5"
+      },
+      {
+        "move": 5,
+        "white": "a3",
+        "black": "Bxc3+"
+      },
+      {
+        "move": 6,
+        "white": "bxc3",
+        "black": "b6"
+      },
+      {
+        "move": 7,
+        "white": "Bd3",
+        "black": "Bb7"
+      },
+      {
+        "move": 8,
+        "white": "f3",
+        "black": "Nc6"
+      },
+      {
+        "move": 9,
+        "white": "Ne2",
+        "black": "O-O"
+      },
+      {
+        "move": 10,
+        "white": "O-O",
+        "black": "Na5"
+      },
+      {
+        "move": 11,
+        "white": "e4",
+        "black": "Ne8"
+      },
+      {
+        "move": 12,
+        "white": "Ng3",
+        "black": "cxd4"
+      },
+      {
+        "move": 13,
+        "white": "cxd4",
+        "black": "Rc8"
+      },
+      {
+        "move": 14,
+        "white": "f4",
+        "black": "Nxc4"
+      },
+      {
+        "move": 15,
+        "white": "f5",
+        "black": "f6"
+      },
+      {
+        "move": 16,
+        "white": "Rf4",
+        "black": "b5"
+      },
+      {
+        "move": 17,
+        "white": "Rh4",
+        "black": "Qb6"
+      },
+      {
+        "move": 18,
+        "white": "e5",
+        "black": "Nxe5"
+      },
+      {
+        "move": 19,
+        "white": "fxe6",
+        "black": "Nxd3"
+      },
+      {
+        "move": 20,
+        "white": "Qxd3",
+        "black": "Qxe6"
+      },
+      {
+        "move": 21,
+        "white": "Qxh7+",
+        "black": "Kf7"
+      },
+      {
+        "move": 22,
+        "white": "Bh6",
+        "black": "Rh8"
+      },
+      {
+        "move": 23,
+        "white": "Qxh8",
+        "black": "Rc2"
+      },
+      {
+        "move": 24,
+        "white": "Rc1",
+        "black": "Rxg2+"
+      },
+      {
+        "move": 25,
+        "white": "Kf1",
+        "black": "Qb3"
+      },
+      {
+        "move": 26,
+        "white": "Ke1",
+        "black": "Qf3"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "players": {
+      "white": "Malinin",
+      "black": "Savinov"
+    },
+    "event": null,
+    "site": "Leningrad",
+    "year": 1988,
+    "result": "0-1",
+    "termination": "Checkmate",
+    "most_important_move": {
+      "move_number": 15,
+      "side": "white",
+      "san": "Qxg6"
+    },
+    "moves": [
+      {
+        "move": 1,
+        "white": "d4",
+        "black": "Nf6"
+      },
+      {
+        "move": 2,
+        "white": "c4",
+        "black": "c5"
+      },
+      {
+        "move": 3,
+        "white": "d5",
+        "black": "b5"
+      },
+      {
+        "move": 4,
+        "white": "cxb5",
+        "black": "a6"
+      },
+      {
+        "move": 5,
+        "white": "bxa6",
+        "black": "Bxa6"
+      },
+      {
+        "move": 6,
+        "white": "Nc3",
+        "black": "d6"
+      },
+      {
+        "move": 7,
+        "white": "Nf3",
+        "black": "g6"
+      },
+      {
+        "move": 8,
+        "white": "g3",
+        "black": "Bg7"
+      },
+      {
+        "move": 9,
+        "white": "h4",
+        "black": "O-O"
+      },
+      {
+        "move": 10,
+        "white": "h5",
+        "black": "Nbd7"
+      },
+      {
+        "move": 11,
+        "white": "hxg6",
+        "black": "hxg6"
+      },
+      {
+        "move": 12,
+        "white": "Bh3",
+        "black": "Re8"
+      },
+      {
+        "move": 13,
+        "white": "Qc2",
+        "black": "Rb8"
+      },
+      {
+        "move": 14,
+        "white": "Be3",
+        "black": "Nxd5"
+      },
+      {
+        "move": 15,
+        "white": "Qxg6",
+        "black": "fxg6"
+      },
+      {
+        "move": 16,
+        "white": "Be6+",
+        "black": "Kf8"
+      },
+      {
+        "move": 17,
+        "white": "Nxd5",
+        "black": "Rxb2"
+      },
+      {
+        "move": 18,
+        "white": "Ng5",
+        "black": "Nf6"
+      },
+      {
+        "move": 19,
+        "white": "Nf4",
+        "black": "Qa5+"
+      },
+      {
+        "move": 20,
+        "white": "Kf1",
+        "black": "Bxe2+"
+      },
+      {
+        "move": 21,
+        "white": "Kg1",
+        "black": "Reb8"
+      },
+      {
+        "move": 22,
+        "white": "Bf7",
+        "black": "Rb1+"
+      },
+      {
+        "move": 23,
+        "white": "Kh2",
+        "black": "Ng4+"
+      },
+      {
+        "move": 24,
+        "white": "Kh3",
+        "black": "Rxh1+"
+      },
+      {
+        "move": 25,
+        "white": "Rxh1",
+        "black": "Nxf2+"
+      },
+      {
+        "move": 26,
+        "white": "Bxf2",
+        "black": "Bg4+"
+      },
+      {
+        "move": 27,
+        "white": "Kxg4",
+        "black": "Rb4"
+      },
+      {
+        "move": 28,
+        "white": "Kf3",
+        "black": "Qa3+"
+      },
+      {
+        "move": 29,
+        "white": "Be3",
+        "black": "Qa8+"
+      },
+      {
+        "move": 30,
+        "white": "Bd5",
+        "black": "Qa5"
+      },
+      {
+        "move": 31,
+        "white": "Nfe6+",
+        "black": "Kg8"
+      },
+      {
+        "move": 32,
+        "white": "Nc7+",
+        "black": "e6"
+      },
+      {
+        "move": 33,
+        "white": "Bxe6+",
+        "black": "Kf8"
+      },
+      {
+        "move": 34,
+        "white": "Nh7+",
+        "black": "Ke7"
+      },
+      {
+        "move": 35,
+        "white": "Bg5+",
+        "black": "Bf6"
+      },
+      {
+        "move": 36,
+        "white": "Bxf6",
+        "black": null
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "players": {
+      "white": "Robovic",
+      "black": "Van Wely"
+    },
+    "event": null,
+    "site": "Munich",
+    "year": 1992,
+    "result": "1-0",
+    "termination": "Black resigned",
+    "most_important_move": {
+      "move_number": 24,
+      "side": "white",
+      "san": "Qf3"
+    },
+    "moves": [
+      {
+        "move": 1,
+        "white": "e4",
+        "black": "c5"
+      },
+      {
+        "move": 2,
+        "white": "Nf3",
+        "black": "d6"
+      },
+      {
+        "move": 3,
+        "white": "Bb5+",
+        "black": "Bd7"
+      },
+      {
+        "move": 4,
+        "white": "Bxd7+",
+        "black": "Nxd7"
+      },
+      {
+        "move": 5,
+        "white": "O-O",
+        "black": "Ngf6"
+      },
+      {
+        "move": 6,
+        "white": "Re1",
+        "black": "e6"
+      },
+      {
+        "move": 7,
+        "white": "a4",
+        "black": "Be7"
+      },
+      {
+        "move": 8,
+        "white": "c3",
+        "black": "O-O"
+      },
+      {
+        "move": 9,
+        "white": "Na3",
+        "black": "Rc8"
+      },
+      {
+        "move": 10,
+        "white": "d3",
+        "black": "a6"
+      },
+      {
+        "move": 11,
+        "white": "h3",
+        "black": "Qc7"
+      },
+      {
+        "move": 12,
+        "white": "Bf4",
+        "black": "Rfd8"
+      },
+      {
+        "move": 13,
+        "white": "Nh2",
+        "black": "b6"
+      },
+      {
+        "move": 14,
+        "white": "Ng4",
+        "black": "Qc6"
+      },
+      {
+        "move": 15,
+        "white": "Nxf6+",
+        "black": "Nxf6"
+      },
+      {
+        "move": 16,
+        "white": "Re3",
+        "black": "b5"
+      },
+      {
+        "move": 17,
+        "white": "axb5",
+        "black": "axb5"
+      },
+      {
+        "move": 18,
+        "white": "Rg3",
+        "black": "Kh8"
+      },
+      {
+        "move": 19,
+        "white": "Bg5",
+        "black": "c4"
+      },
+      {
+        "move": 20,
+        "white": "Nc2",
+        "black": "h6"
+      },
+      {
+        "move": 21,
+        "white": "Ra7",
+        "black": "cxd3"
+      },
+      {
+        "move": 22,
+        "white": "Bxh6",
+        "black": "gxh6"
+      },
+      {
+        "move": 23,
+        "white": "Rxe7",
+        "black": "dxc2"
+      },
+      {
+        "move": 24,
+        "white": "Qf3",
+        "black": "c1Q+"
+      },
+      {
+        "move": 25,
+        "white": "Kh2",
+        "black": "Ng4+"
+      },
+      {
+        "move": 26,
+        "white": "Rxg4",
+        "black": "f5"
+      },
+      {
+        "move": 27,
+        "white": "Rgg7",
+        "black": "Q1xc3"
+      },
+      {
+        "move": 28,
+        "white": "bxc3",
+        "black": "Qxc3"
+      },
+      {
+        "move": 29,
+        "white": "Rh7+",
+        "black": "Kg8"
+      },
+      {
+        "move": 30,
+        "white": "Qh5",
+        "black": "Qf6"
+      },
+      {
+        "move": 31,
+        "white": "exf5",
+        "black": "exf5"
+      },
+      {
+        "move": 32,
+        "white": "Rxh6",
+        "black": "Qxe7"
+      },
+      {
+        "move": 33,
+        "white": "Rh8+",
+        "black": "Kg7"
+      },
+      {
+        "move": 34,
+        "white": "Rh7+",
+        "black": "Kg8"
+      },
+      {
+        "move": 35,
+        "white": "Rh8+",
+        "black": "Kg7"
+      },
+      {
+        "move": 36,
+        "white": "Rh7+",
+        "black": "Kf8"
+      },
+      {
+        "move": 37,
+        "white": "Qxf5+",
+        "black": "Ke8"
+      },
+      {
+        "move": 38,
+        "white": "Qh5+",
+        "black": "Kf8"
+      },
+      {
+        "move": 39,
+        "white": "Qf5+",
+        "black": "Ke8"
+      },
+      {
+        "move": 40,
+        "white": "Rh8+",
+        "black": null
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "players": {
+      "white": "Kotov",
+      "black": "Keres"
+    },
+    "event": null,
+    "site": "Budapest",
+    "year": 1950,
+    "result": "1-0",
+    "termination": "Black resigned",
+    "most_important_move": {
+      "move_number": 16,
+      "side": "white",
+      "san": "Nf4"
+    },
+    "moves": [
+      {
+        "move": 1,
+        "white": "c4",
+        "black": "Nf6"
+      },
+      {
+        "move": 2,
+        "white": "d4",
+        "black": "e6"
+      },
+      {
+        "move": 3,
+        "white": "Nc3",
+        "black": "Bb4"
+      },
+      {
+        "move": 4,
+        "white": "a3",
+        "black": "Bxc3+"
+      },
+      {
+        "move": 5,
+        "white": "bxc3",
+        "black": "Nc6"
+      },
+      {
+        "move": 6,
+        "white": "f3",
+        "black": "b6"
+      },
+      {
+        "move": 7,
+        "white": "e4",
+        "black": "Ba6"
+      },
+      {
+        "move": 8,
+        "white": "e5",
+        "black": "Ng8"
+      },
+      {
+        "move": 9,
+        "white": "Nh3",
+        "black": "Na5"
+      },
+      {
+        "move": 10,
+        "white": "Qa4",
+        "black": "Ne7"
+      },
+      {
+        "move": 11,
+        "white": "Bd3",
+        "black": "O-O"
+      },
+      {
+        "move": 12,
+        "white": "Bg5",
+        "black": "h6"
+      },
+      {
+        "move": 13,
+        "white": "Bh4",
+        "black": "d5"
+      },
+      {
+        "move": 14,
+        "white": "Bb1",
+        "black": "g5"
+      },
+      {
+        "move": 15,
+        "white": "Qc2",
+        "black": "Ng6"
+      },
+      {
+        "move": 16,
+        "white": "Nf4",
+        "black": "gxh4"
+      },
+      {
+        "move": 17,
+        "white": "Nxg6",
+        "black": "Re8"
+      },
+      {
+        "move": 18,
+        "white": "Nh8",
+        "black": "Re7"
+      },
+      {
+        "move": 19,
+        "white": "Qh7+",
+        "black": "Kf8"
+      },
+      {
+        "move": 20,
+        "white": "f4",
+        "black": "Nxc4"
+      },
+      {
+        "move": 21,
+        "white": "f5",
+        "black": "exf5"
+      },
+      {
+        "move": 22,
+        "white": "O-O",
+        "black": "Bc8"
+      },
+      {
+        "move": 23,
+        "white": "Bxf5",
+        "black": "Bxf5"
+      },
+      {
+        "move": 24,
+        "white": "Rxf5",
+        "black": "Ke8"
+      },
+      {
+        "move": 25,
+        "white": "Rxf7",
+        "black": "Kd7"
+      },
+      {
+        "move": 26,
+        "white": "Qf5+",
+        "black": "Kc6"
+      },
+      {
+        "move": 27,
+        "white": "Qf6+",
+        "black": "Kd7"
+      },
+      {
+        "move": 28,
+        "white": "e6+",
+        "black": "Kc6"
+      },
+      {
+        "move": 29,
+        "white": "Rxe7",
+        "black": "Qxh8"
+      },
+      {
+        "move": 30,
+        "white": "Rxc7+",
+        "black": "Kb5"
+      },
+      {
+        "move": 31,
+        "white": "Qe7",
+        "black": "a5"
+      },
+      {
+        "move": 32,
+        "white": "Qd7+",
+        "black": "Ka6"
+      },
+      {
+        "move": 33,
+        "white": "Rb1",
+        "black": null
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "players": {
+      "white": "Aronson",
+      "black": "Tal"
+    },
+    "event": null,
+    "site": "Moscow",
+    "year": 1957,
+    "result": "0-1",
+    "termination": "White resigned",
+    "most_important_move": {
+      "move_number": 26,
+      "side": "black",
+      "san": "Bb1"
+    },
+    "moves": [
+      {
+        "move": 1,
+        "white": "d4",
+        "black": "e6"
+      },
+      {
+        "move": 2,
+        "white": "c4",
+        "black": "f5"
+      },
+      {
+        "move": 3,
+        "white": "Nf3",
+        "black": "Nf6"
+      },
+      {
+        "move": 4,
+        "white": "Nc3",
+        "black": "Be7"
+      },
+      {
+        "move": 5,
+        "white": "g3",
+        "black": "O-O"
+      },
+      {
+        "move": 6,
+        "white": "Bg2",
+        "black": "d6"
+      },
+      {
+        "move": 7,
+        "white": "O-O",
+        "black": "Qe8"
+      },
+      {
+        "move": 8,
+        "white": "Re1",
+        "black": "Qg6"
+      },
+      {
+        "move": 9,
+        "white": "e4",
+        "black": "fxe4"
+      },
+      {
+        "move": 10,
+        "white": "Nxe4",
+        "black": "Nxe4"
+      },
+      {
+        "move": 11,
+        "white": "Rxe4",
+        "black": "Nc6"
+      },
+      {
+        "move": 12,
+        "white": "Qe2",
+        "black": "Bf6"
+      },
+      {
+        "move": 13,
+        "white": "Bd2",
+        "black": "e5"
+      },
+      {
+        "move": 14,
+        "white": "dxe5",
+        "black": "dxe5"
+      },
+      {
+        "move": 15,
+        "white": "Bc3",
+        "black": "Bf5"
+      },
+      {
+        "move": 16,
+        "white": "Nh4",
+        "black": "Bxh4"
+      },
+      {
+        "move": 17,
+        "white": "Rxh4",
+        "black": "Rae8"
+      },
+      {
+        "move": 18,
+        "white": "Qe3",
+        "black": "h6"
+      },
+      {
+        "move": 19,
+        "white": "b4",
+        "black": "Qf6"
+      },
+      {
+        "move": 20,
+        "white": "b5",
+        "black": "Nd8"
+      },
+      {
+        "move": 21,
+        "white": "Bd5+",
+        "black": "Kh8"
+      },
+      {
+        "move": 22,
+        "white": "f4",
+        "black": "exf4"
+      },
+      {
+        "move": 23,
+        "white": "Qd2",
+        "black": "Qb6+"
+      },
+      {
+        "move": 24,
+        "white": "Bd4",
+        "black": "Qg6"
+      },
+      {
+        "move": 25,
+        "white": "Qxf4",
+        "black": "Kh7"
+      },
+      {
+        "move": 26,
+        "white": "Qxc7",
+        "black": "Bb1"
+      },
+      {
+        "move": 27,
+        "white": "Be5",
+        "black": "Ne6"
+      },
+      {
+        "move": 28,
+        "white": "Qd6",
+        "black": "Qf5"
+      },
+      {
+        "move": 29,
+        "white": "Bf4",
+        "black": "Ng5"
+      },
+      {
+        "move": 30,
+        "white": "Qb4",
+        "black": "Be4"
+      },
+      {
+        "move": 31,
+        "white": "Bxe4",
+        "black": "Rxe4"
+      },
+      {
+        "move": 32,
+        "white": "Rf1",
+        "black": "Re2"
+      },
+      {
+        "move": 33,
+        "white": "Qd6",
+        "black": "Rxa2"
+      },
+      {
+        "move": 34,
+        "white": "Qd5",
+        "black": "Qc2"
+      },
+      {
+        "move": 35,
+        "white": "c5",
+        "black": "Rd8"
+      },
+      {
+        "move": 36,
+        "white": "Bd6",
+        "black": "Re8"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "players": {
+      "white": "Zeitlin",
+      "black": "Monin"
+    },
+    "event": "USSR",
+    "site": null,
+    "year": 1978,
+    "result": "0-1",
+    "termination": "White resigned",
+    "most_important_move": {
+      "move_number": 12,
+      "side": "black",
+      "san": "Qa8"
+    },
+    "moves": [
+      {
+        "move": 1,
+        "white": "e4",
+        "black": "e6"
+      },
+      {
+        "move": 2,
+        "white": "d4",
+        "black": "d5"
+      },
+      {
+        "move": 3,
+        "white": "Nd2",
+        "black": "Nc6"
+      },
+      {
+        "move": 4,
+        "white": "Ngf3",
+        "black": "Nf6"
+      },
+      {
+        "move": 5,
+        "white": "e5",
+        "black": "Nd7"
+      },
+      {
+        "move": 6,
+        "white": "Nb3",
+        "black": "Be7"
+      },
+      {
+        "move": 7,
+        "white": "c3",
+        "black": "a5"
+      },
+      {
+        "move": 8,
+        "white": "a4",
+        "black": "b6"
+      },
+      {
+        "move": 9,
+        "white": "h4",
+        "black": "Ba6"
+      },
+      {
+        "move": 10,
+        "white": "Bxa6",
+        "black": "Rxa6"
+      },
+      {
+        "move": 11,
+        "white": "Bg5",
+        "black": "h6"
+      },
+      {
+        "move": 12,
+        "white": "Bf4",
+        "black": "Qa8"
+      },
+      {
+        "move": 13,
+        "white": "h5",
+        "black": "Kd8"
+      },
+      {
+        "move": 14,
+        "white": "Nc1",
+        "black": "Kc8"
+      },
+      {
+        "move": 15,
+        "white": "Nd3",
+        "black": "Kb7"
+      },
+      {
+        "move": 16,
+        "white": "Bd2",
+        "black": "Qf8"
+      },
+      {
+        "move": 17,
+        "white": "Kf1",
+        "black": "Ra8"
+      },
+      {
+        "move": 18,
+        "white": "Rb1",
+        "black": "g5"
+      },
+      {
+        "move": 19,
+        "white": "b4",
+        "black": "axb4"
+      },
+      {
+        "move": 20,
+        "white": "cxb4",
+        "black": "g4"
+      },
+      {
+        "move": 21,
+        "white": "b5",
+        "black": "gxf3"
+      },
+      {
+        "move": 22,
+        "white": "bxc6+",
+        "black": "Kxc6"
+      },
+      {
+        "move": 23,
+        "white": "gxf3",
+        "black": "Kb7"
+      },
+      {
+        "move": 24,
+        "white": "Qc2",
+        "black": "f6"
+      },
+      {
+        "move": 25,
+        "white": "Nf4",
+        "black": "fxe5"
+      },
+      {
+        "move": 26,
+        "white": "Nxe6",
+        "black": "Qxf3"
+      },
+      {
+        "move": 27,
+        "white": "Rh2",
+        "black": "Rxa4"
+      },
+      {
+        "move": 28,
+        "white": "Qxc7+",
+        "black": "Ka6"
+      },
+      {
+        "move": 29,
+        "white": "Be3",
+        "black": "Qf5"
+      },
+      {
+        "move": 30,
+        "white": "Re1",
+        "black": "Qxe6"
+      },
+      {
+        "move": 31,
+        "white": "Rg2",
+        "black": "Bg5"
+      },
+      {
+        "move": 32,
+        "white": "Bxg5",
+        "black": "hxg5"
+      },
+      {
+        "move": 33,
+        "white": "Rxg5",
+        "black": "Ra2"
+      },
+      {
+        "move": 34,
+        "white": "dxe5",
+        "black": "Rf8"
+      },
+      {
+        "move": 35,
+        "white": "Kg1",
+        "black": "Rg8"
+      },
+      {
+        "move": 36,
+        "white": "Rxg8",
+        "black": "Qxg8+"
+      },
+      {
+        "move": 37,
+        "white": "Kf1",
+        "black": "Nc5"
+      },
+      {
+        "move": 38,
+        "white": "Rb1",
+        "black": "Qe6"
+      },
+      {
+        "move": 39,
+        "white": "Qg7",
+        "black": "Qh3+"
+      },
+      {
+        "move": 40,
+        "white": "Kg1",
+        "black": "Ra4"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "players": {
+      "white": "Bronstein",
+      "black": "Rojahn"
+    },
+    "event": null,
+    "site": "Moscow ol",
+    "year": 1956,
+    "result": "1-0",
+    "termination": "Black resigned",
+    "most_important_move": {
+      "move_number": 8,
+      "side": "white",
+      "san": "dxe4"
+    },
+    "moves": [
+      {
+        "move": 1,
+        "white": "e4",
+        "black": "e5"
+      },
+      {
+        "move": 2,
+        "white": "Nf3",
+        "black": "Nc6"
+      },
+      {
+        "move": 3,
+        "white": "Bc4",
+        "black": "Nf6"
+      },
+      {
+        "move": 4,
+        "white": "Ng5",
+        "black": "d5"
+      },
+      {
+        "move": 5,
+        "white": "exd5",
+        "black": "Na5"
+      },
+      {
+        "move": 6,
+        "white": "d3",
+        "black": "h6"
+      },
+      {
+        "move": 7,
+        "white": "Nf3",
+        "black": "e4"
+      },
+      {
+        "move": 8,
+        "white": "dxe4",
+        "black": "Nxc4"
+      },
+      {
+        "move": 9,
+        "white": "Qd4",
+        "black": "Nb6"
+      },
+      {
+        "move": 10,
+        "white": "c4",
+        "black": "c5"
+      },
+      {
+        "move": 11,
+        "white": "Qd3",
+        "black": "Bg4"
+      },
+      {
+        "move": 12,
+        "white": "Nbd2",
+        "black": "Be7"
+      },
+      {
+        "move": 13,
+        "white": "O-O",
+        "black": "O-O"
+      },
+      {
+        "move": 14,
+        "white": "Ne5",
+        "black": "Bh5"
+      },
+      {
+        "move": 15,
+        "white": "b3",
+        "black": "Nbd7"
+      },
+      {
+        "move": 16,
+        "white": "Bb2",
+        "black": "Nxe5"
+      },
+      {
+        "move": 17,
+        "white": "Bxe5",
+        "black": "Nd7"
+      },
+      {
+        "move": 18,
+        "white": "Bc3",
+        "black": "Bf6"
+      },
+      {
+        "move": 19,
+        "white": "Rae1",
+        "black": "Bxc3"
+      },
+      {
+        "move": 20,
+        "white": "Qxc3",
+        "black": "Qf6"
+      },
+      {
+        "move": 21,
+        "white": "e5",
+        "black": "Qf5"
+      },
+      {
+        "move": 22,
+        "white": "f4",
+        "black": "Bg6"
+      },
+      {
+        "move": 23,
+        "white": "Ne4",
+        "black": "Rab8"
+      },
+      {
+        "move": 24,
+        "white": "Qf3",
+        "black": "Bh7"
+      },
+      {
+        "move": 25,
+        "white": "g4",
+        "black": "Qg6"
+      },
+      {
+        "move": 26,
+        "white": "f5",
+        "black": "Qb6"
+      },
+      {
+        "move": 27,
+        "white": "Qg3",
+        "black": "f6"
+      },
+      {
+        "move": 28,
+        "white": "e6",
+        "black": "Ne5"
+      },
+      {
+        "move": 29,
+        "white": "h4",
+        "black": "Kh8"
+      },
+      {
+        "move": 30,
+        "white": "g5",
+        "black": "Rbc8"
+      },
+      {
+        "move": 31,
+        "white": "Kh1",
+        "black": "Qd8"
+      },
+      {
+        "move": 32,
+        "white": "g6",
+        "black": "Bxg6"
+      },
+      {
+        "move": 33,
+        "white": "fxg6",
+        "black": "b5"
+      },
+      {
+        "move": 34,
+        "white": "d6",
+        "black": "Qb6"
+      },
+      {
+        "move": 35,
+        "white": "d7",
+        "black": "Nxd7"
+      },
+      {
+        "move": 36,
+        "white": "exd7",
+        "black": "Rcd8"
+      },
+      {
+        "move": 37,
+        "white": "Nxf6",
+        "black": "Qc6+"
+      },
+      {
+        "move": 38,
+        "white": "Qg2",
+        "black": "Qxg2+"
+      },
+      {
+        "move": 39,
+        "white": "Kxg2",
+        "black": null
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "players": {
+      "white": "Alburt",
+      "black": "Lerner"
+    },
+    "event": null,
+    "site": "Kiev",
+    "year": 1978,
+    "result": "*",
+    "termination": null,
+    "most_important_move": {
+      "move_number": 64,
+      "side": "white",
+      "san": "Nxc5"
+    },
+    "moves": [
+      {
+        "move": 1,
+        "white": "d4",
+        "black": "Nf6"
+      },
+      {
+        "move": 2,
+        "white": "c4",
+        "black": "c5"
+      },
+      {
+        "move": 3,
+        "white": "d5",
+        "black": "e5"
+      },
+      {
+        "move": 4,
+        "white": "Nc3",
+        "black": "d6"
+      },
+      {
+        "move": 5,
+        "white": "e4",
+        "black": "Be7"
+      },
+      {
+        "move": 6,
+        "white": "Nge2",
+        "black": "O-O"
+      },
+      {
+        "move": 7,
+        "white": "Ng3",
+        "black": "Ne8"
+      },
+      {
+        "move": 8,
+        "white": "h4",
+        "black": "g6"
+      },
+      {
+        "move": 9,
+        "white": "h5",
+        "black": "Bg5"
+      },
+      {
+        "move": 10,
+        "white": "hxg6",
+        "black": "fxg6"
+      },
+      {
+        "move": 11,
+        "white": "Be2",
+        "black": "Qf6"
+      },
+      {
+        "move": 12,
+        "white": "Bf3",
+        "black": "Na6"
+      },
+      {
+        "move": 13,
+        "white": "Bxg5",
+        "black": "Qxg5"
+      },
+      {
+        "move": 14,
+        "white": "Qd2",
+        "black": "Qe7"
+      },
+      {
+        "move": 15,
+        "white": "Nf1",
+        "black": "Nac7"
+      },
+      {
+        "move": 16,
+        "white": "Qh6",
+        "black": "Rb8"
+      },
+      {
+        "move": 17,
+        "white": "Be2",
+        "black": "a6"
+      },
+      {
+        "move": 18,
+        "white": "a4",
+        "black": "b6"
+      },
+      {
+        "move": 19,
+        "white": "Ne3",
+        "black": "Qg7"
+      },
+      {
+        "move": 20,
+        "white": "Qxg7+",
+        "black": "Kxg7"
+      },
+      {
+        "move": 21,
+        "white": "O-O",
+        "black": "Nf6"
+      },
+      {
+        "move": 22,
+        "white": "g3",
+        "black": "Bd7"
+      },
+      {
+        "move": 23,
+        "white": "Kg2",
+        "black": "h5"
+      },
+      {
+        "move": 24,
+        "white": "Rfb1",
+        "black": "a5"
+      },
+      {
+        "move": 25,
+        "white": "Rh1",
+        "black": "Rh8"
+      },
+      {
+        "move": 26,
+        "white": "Rh2",
+        "black": "Rbe8"
+      },
+      {
+        "move": 27,
+        "white": "Rah1",
+        "black": "Rh7"
+      },
+      {
+        "move": 28,
+        "white": "Kf1",
+        "black": "Re7"
+      },
+      {
+        "move": 29,
+        "white": "Ke1",
+        "black": "Kg8"
+      },
+      {
+        "move": 30,
+        "white": "Kd2",
+        "black": "Nce8"
+      },
+      {
+        "move": 31,
+        "white": "Kd3",
+        "black": "Ng4"
+      },
+      {
+        "move": 32,
+        "white": "Bxg4",
+        "black": "hxg4"
+      },
+      {
+        "move": 33,
+        "white": "Rh6",
+        "black": "Rxh6"
+      },
+      {
+        "move": 34,
+        "white": "Rxh6",
+        "black": "Rh7"
+      },
+      {
+        "move": 35,
+        "white": "Rxg6+",
+        "black": "Kf7"
+      },
+      {
+        "move": 36,
+        "white": "Rg5",
+        "black": "Kf6"
+      },
+      {
+        "move": 37,
+        "white": "Rxg4",
+        "black": "Bxg4"
+      },
+      {
+        "move": 38,
+        "white": "Nxg4+",
+        "black": "Ke7"
+      },
+      {
+        "move": 39,
+        "white": "Ne3",
+        "black": "Rh1"
+      },
+      {
+        "move": 40,
+        "white": "Ke2",
+        "black": "Nf6"
+      },
+      {
+        "move": 41,
+        "white": "Nf1",
+        "black": "Rg1"
+      },
+      {
+        "move": 42,
+        "white": "Ne3",
+        "black": "Kd7"
+      },
+      {
+        "move": 43,
+        "white": "Kf3",
+        "black": "Rc1"
+      },
+      {
+        "move": 44,
+        "white": "Ned1",
+        "black": "Ke7"
+      },
+      {
+        "move": 45,
+        "white": "Ke3",
+        "black": "Kf7"
+      },
+      {
+        "move": 46,
+        "white": "Kd2",
+        "black": "Ra1"
+      },
+      {
+        "move": 47,
+        "white": "Kc2",
+        "black": "Kg6"
+      },
+      {
+        "move": 48,
+        "white": "b3",
+        "black": "Kg5"
+      },
+      {
+        "move": 49,
+        "white": "f3",
+        "black": "Nh5"
+      },
+      {
+        "move": 50,
+        "white": "g4",
+        "black": "Nf4"
+      },
+      {
+        "move": 51,
+        "white": "Kb2",
+        "black": "Rxd1"
+      },
+      {
+        "move": 52,
+        "white": "Nxd1",
+        "black": "Nd3+"
+      },
+      {
+        "move": 53,
+        "white": "Kc3",
+        "black": "Ne1"
+      },
+      {
+        "move": 54,
+        "white": "Ne3",
+        "black": "Nxf3"
+      },
+      {
+        "move": 55,
+        "white": "Nf5",
+        "black": "Kxg4"
+      },
+      {
+        "move": 56,
+        "white": "Nxd6",
+        "black": "Ng5"
+      },
+      {
+        "move": 57,
+        "white": "Kd3",
+        "black": "Kf3"
+      },
+      {
+        "move": 58,
+        "white": "Kd2",
+        "black": "Kf2"
+      },
+      {
+        "move": 59,
+        "white": "Kd1",
+        "black": "Kf3"
+      },
+      {
+        "move": 60,
+        "white": "Kd2",
+        "black": "Kf2"
+      },
+      {
+        "move": 61,
+        "white": "Kc2",
+        "black": "Ke3"
+      },
+      {
+        "move": 62,
+        "white": "Nb7",
+        "black": "Nxe4"
+      },
+      {
+        "move": 63,
+        "white": "d6",
+        "black": "Nf6"
+      },
+      {
+        "move": 64,
+        "white": "Nxc5",
+        "black": "bxc5"
+      },
+      {
+        "move": 65,
+        "white": "b4",
+        "black": "axb4"
+      },
+      {
+        "move": 66,
+        "white": "a5",
+        "black": "e4"
+      },
+      {
+        "move": 67,
+        "white": "a6",
+        "black": "Kf2"
+      },
+      {
+        "move": 68,
+        "white": "a7",
+        "black": "e3"
+      },
+      {
+        "move": 69,
+        "white": "a8Q",
+        "black": "e2"
+      },
+      {
+        "move": 70,
+        "white": "Qf8",
+        "black": "e1Q"
+      },
+      {
+        "move": 71,
+        "white": "Qxf6+",
+        "black": "Kg3"
+      },
+      {
+        "move": 72,
+        "white": "Qg5+",
+        "black": "Kh3"
+      },
+      {
+        "move": 73,
+        "white": "Qd2",
+        "black": "Qa1"
+      },
+      {
+        "move": 74,
+        "white": "d7",
+        "black": "Qa2+"
+      },
+      {
+        "move": 75,
+        "white": "Kd1",
+        "black": "Qb3+"
+      },
+      {
+        "move": 76,
+        "white": "Kc1",
+        "black": "Qa3+"
+      },
+      {
+        "move": 77,
+        "white": "Kd1",
+        "black": "Qb3+"
+      },
+      {
+        "move": 78,
+        "white": "Ke2",
+        "black": "Kg4"
+      },
+      {
+        "move": 79,
+        "white": "Qd1",
+        "black": "Qxc4+"
+      },
+      {
+        "move": 80,
+        "white": "Ke3+",
+        "black": "and"
+      }
+    ]
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "predictor_models": [
+  
+    {
+      "id": "azure:gpt-5.4-nano",
+      "name": "GPT 5.4 Nano",
+      "provider": "azure",
+      "enabled": true
+    },
+    {
+      "id": "azure:gpt-5.4-mini",
+      "name": "GPT 5.4 Mini",
+      "provider": "azure",
+      "enabled": true
+    },
+    {
+      "id": "azure:gpt-5.3-chat",
+      "name": "GPT 5.3",
+      "provider": "azure",
+      "enabled": true
+    },
+    {
+      "id": "azure:gpt-5.2-chat",
+      "name": "GPT 5.2 Chat",
+      "provider": "azure",
+      "enabled": true
+    },
+    {
+      "id": "azure:gpt-5.1-chat",
+      "name": "GPT 5.1 Chat",
+      "provider": "azure",
+      "enabled": true
+    },
+    {
+      "id": "azure:gpt-5-chat",
+      "name": "GPT 5 Chat",
+      "provider": "azure",
+      "enabled": true
+    },
+    {
+      "id": "azure:gpt-5-mini",
+      "name": "GPT 5 Mini",
+      "provider": "azure",
+      "enabled": true
+    },
+    {
+      "id": "azure:gpt-4.1",
+      "name": "GPT 4.1",
+      "provider": "azure",
+      "enabled": true
+    },
+
+    {
+      "id": "azure-claude:claude-opus-4-5",
+      "name": "Claude Opus 4.5 (Azure)",
+      "provider": "azure-claude",
+      "enabled": true
+    },
+
+
+    {
+      "id": "deepseek:DeepSeek-V3.1",
+      "name": "DeepSeek V3.1",
+      "provider": "deepseek",
+      "enabled": true
+    },
+    {
+      "id": "deepseek:DeepSeek-V3.2",
+      "name": "DeepSeek V3.2",
+      "provider": "deepseek",
+      "enabled": true
+    },
+
+
+    {
+      "id": "grok:grok-4-1-fast-reasoning",
+      "name": "Grok 4 Fast Reasoning",
+      "provider": "grok",
+      "enabled": true
+    },
+
+
+    {
+      "id": "kimi:Kimi-K2.5",
+      "name": "Kimi K2.5",
+      "provider": "kimi",
+      "enabled": true
+    },
+
+
+    {
+      "id": "mistral:Ministral-3B",
+      "name": "Ministral 3B",
+      "provider": "mistral",
+      "enabled": true
+    },
+    {
+      "id": "mistral:Mistral-Large-3",
+      "name": "Mistral Large 3",
+      "provider": "mistral",
+      "enabled": true
+    },
+
+
+    {
+      "id": "gemini:gemini-2.5-flash-lite",
+      "name": "Gemini 2.5 Flash lite",
+      "provider": "gemini",
+      "enabled": true
+    },
+    {
+      "id": "gemini:gemini-2.5-flash",
+      "name": "Gemini 2.5 Flash",
+      "provider": "gemini",
+      "enabled": true
+    },
+    {
+      "id": "gemini:gemini-2.5-pro",
+      "name": "Gemini 2.5 Pro",
+      "provider": "gemini",
+      "enabled": true
+    }
+  ],
+
+  "judge_models": [
+    {
+      "id": "azure:gpt-5.3-chat",
+      "name": "GPT 5.3 (Judge)",
+      "provider": "azure",
+      "enabled": true
+    }
+  ]
+}
