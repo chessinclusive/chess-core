@@ -1,0 +1,986 @@
+{
+  "metadata": {
+    "source_pdf": "/Users/rooster-snake/Documents/kaurai/chess-core/data/puzzle_book/The Complete Chess Workout - Train your brain with 1200 puzzles!.pdf",
+    "page_range": "308-320",
+    "total_pages": 13,
+    "total_answers": 122
+  },
+  "answers": [
+    {
+      "game_number": "1079",
+      "players": "Petrosian-Minassian",
+      "raw_answer": "1 Qxc7!! Qf7 (Not the best defence. The main point of White’s combination can be seen after 1...Qxc7 2 Qe7+ Rf7 3 Qe6+ when Black is undone on the dark squares: 3...Rd8 – or 3...Bb8 4 Bxb6 Qd1+ 5 Kh2 Qe5 6 Qe7+ Qa7 7 Rd4+! forcing mate – 4 Qxb6+! Bxb6 5 Qxe7 Qxe7 6 Ba3+ Bd6 7 Be6+ Bc7 7 b6+ Bd8 8 Qe7+ Bc8 9 Qc7#. Very similar is 1...Qxc7 2 Qe7+ Rc8 3 Qxc7+, while 1...Qa6 fails to 2 Qd2. However, perhaps Black might have tried 1...Qg8!?, not that this would have saved him in the event of 2 Qe7+! – 2 Qe6! d5 with the idea of ...g6 isn’t so clear – 2...Qe7 – or 2...Qc8 3 Qd5 and wins after both 3...Qxd5 4 Qxb6 and 3...Qxe7 4 Qxe7+ Bb8 5 Qxb6 – a crushing attack; for starters both 4 Qxe7+ and 4 Qxb7 are threatened.) 2 Qe6! (there was nothing wrong with 2 Bxa8 Qxa8 3 Qe6, but the young Armenian prefers to play for the attack) 2...Qc8 3 Qc3 Qd5? 4 Qxb6 Bb4! 5 Qxc4+ Qxc4 6 Rc1 and the attack was decisive",
+      "curated_answer": "1.Qxc7!! Qf7 2.Qe6! Qc8 3.Qc3 Qd5? 4.Qxb6 Bb4! 5.Qxc4+ Qxc4 6.Rc1",
+      "source_page": 308,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1080",
+      "players": "Marshall-Hopwood",
+      "raw_answer": "Rather than the game’s 1...Bg7, 1...Qxg4 2 fxg4 h3! gives Black a winning attack: 3 g3 (3 gxh3 Nf4 also leaves White defenceless; for example, 4 Bf3 Qxh3 5 Re3 Rxf3! 6 Rxf3 Qg5+ 7 Kg2 Qxg4+ 8 Kg3 Qxh3+! 9 Kg3 Qxe4+ 10 Kg4 Qxd2 with an extra piece in the endgame) 3...Qxe2!! is the main point when it’s a picturesque mate after 4 Qxg5 (or 4 Qxe2 Qc1+ 5 Kh2 Nf1, winning White’s queen) 4...Rf1+ 5 Kh2 Rf2+ 6 Kxh3 (or 6 Kh1 Qxg3+ 7 Kg1 Qg2#) 6...Qg1+ 7 Kh4 Rh2#.",
+      "curated_answer": "1...Qxg4 2.fxg4 h3 3.g3 Qxe2!! 4.Qxg5 Rf1+ 5.Kh2 Rf2+ 6.Kxh3 Qg1+ 7.Kh4 Rh2#",
+      "source_page": 308,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1081",
+      "players": "Rodriguez-Polgar",
+      "raw_answer": "The desperado 1...Qxc3! 2 Nxe2 (or 2 bxc3 Nxd1 3 Rxd1 bxc6) 2...Qxc6 left Black a clear piece ahead. (1 point)",
+      "curated_answer": "1...Qxc3! 2.Nxe2 Qxc6",
+      "source_page": 308,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1082",
+      "players": "Bronstein-Ilivitzki",
+      "raw_answer": "1 Rxd8! (1 point) 1...Qe1+ (after 1...Rxd8 or 1...Qexd8, with 2 Qh6+ White either wins the black queen with 2...Kh8 3 Qxf7+ or mates with 2...gxh6 3 Qxf7+ Kh8 4 Qxh7#) 2 Kg2 1-0 White emerges a piece ahead after 2...Rxd8 3 Qh6+ Kh8 4 Qxf7+ Qg8 5 Qxd8 (take a second point for seeing this far).",
+      "curated_answer": "1.Rxd8! Qe1+ 2.Kg2",
+      "source_page": 308,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1083",
+      "players": "Adams-Palliser",
+      "raw_answer": "1...Bxa3! 2 bxa3 Qxc3 wins a pawn. (1 point)",
+      "curated_answer": "1...Bxa3! 2.bxa3 Qxc3",
+      "source_page": 308,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1084",
+      "players": "Baburin-Palliser",
+      "raw_answer": "1 Re8+! (1 point) 1...Rxe8 2 dxe8=Q+ Qxe8 3 f4 leads to an easily winning pawn ending due to White’s outside passed pawn: 3...a6 (or 3...gxf4 4 Kf2 c4 5 Bxf3 Bd7 6 g4 a6 – 6...Re6 7 Be4 Rf6 8 Bd5 g5 9 Kc6! sees the a‑pawn queen shortly – 7 Be4 b5 8 axb5 axb5 9 d4 and White’s soon to be passed c‑pawn decides) 4 c4! (take a second point for seeing this useful follow‑up) 4...Bd7 5 Be2 Rc6 6 Bd3 b5 (Black cannot maintain the opposition in view of 6...Bd7 7 Be4 Be6 8 f5+ Kd6 9 f4 b5 10 axb5 axb5 11 cxb5 c4 12 f6 when White queens first) 7 cxb5+ axb5 8 a5 1-0",
+      "curated_answer": "1.Re8+ Rxe8 2.dxe8=Q+ Qxe8 3.f4 a6 4.c4 Bd7 5.Be2 Rc6 6.Bd3 b5 7.cxb5+ axb5 8.a5 1-0",
+      "source_page": 308,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1085",
+      "players": "Palliser-Hotham",
+      "raw_answer": "1...Bxc2+! (1 point) 2 Kxc2 Qb4+ 3 Kc3 (or 3 Kc1 Qf3+ when White must give up his queen to avoid 4 Qb1 Qxa2#) 3...Qxa2+! 4 Kc2 Qb4+ 5 Kc3 Qc3# and Black regained his piece with a huge advantage (also rather effective would have been 5...Qbd3+ 6 Kc2 Qa2).",
+      "curated_answer": "1...Bxc2+! 2.Kxc2 Qb4+ 3.Kc3 Qxa2+! 4.Kc2 Qb4+ 5.Kc3 Qc3#",
+      "source_page": 308,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1086",
+      "players": "Gower-Hopwood",
+      "raw_answer": "1...Qxg2! 2 Kxg2 (or 2 Qxg2 Rxg2+ 3 Kh1 Qg4 4 Nxg2 f3 followed by mate) 2...Rxg2+ 3 Kh1 (3 Nxg2 f3 and mate on g2 is the main point of the combination) 3...Rg6 0-1 (2 points)",
+      "curated_answer": "1...Qxg2! 2 Kxg2 Rxg2+ 3 Kh1 Rg6 0-1",
+      "source_page": 309,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1087",
+      "players": "McNab-Sherwin",
+      "raw_answer": "1 Qg7+! 1-0 White forces mate with 1...Kxg7 2 e7+. (1 point)",
+      "curated_answer": "1 Qg7+",
+      "source_page": 309,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1088",
+      "players": "Ziatdinov-Kotronias",
+      "raw_answer": "1...Bg5! 2 Qb5+ (the only real try with White’s queen being tied to the defence of both b2 and d4) 2...Qxb5 3 Qxg5 Qe2 (the main point: White can’t both prevent mate and save his rook) 4 Qe7+ Kb8 0-1 Take 1 point for finding 1...Bg5 and a second if you saw 3...Qe2.",
+      "curated_answer": "1...Bg5! 2 Qb5+ Qxb5 3 Qxg5 Qe2 4 Qe7+ Kb8 0-1",
+      "source_page": 309,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1089",
+      "players": "Berzina-Ciuksyte",
+      "raw_answer": "1 Bxh7+! Kxh7 1-0 Mate follows with 2 g8=Q+! Rxg8 3 Rxf7+ Kh8 4 Qh4#. (2 points)",
+      "curated_answer": "1 Bxh7+ Kxh7 2 g8=Q+ Rxg8 3 Rxf7+ Kh8 4 Qh4#",
+      "source_page": 309,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1090",
+      "players": "Schulz-Kulovana",
+      "raw_answer": "1...Qxg2! 2 Rxg2 Ng5+ 3 Kh2 Nxd2 won a pawn. (1 point)",
+      "curated_answer": "1...Qxg2! 2 Rxg2 Ng5+ 3 Kh2 Nxd2",
+      "source_page": 309,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1091",
+      "players": "Zakharievich-Ovod",
+      "raw_answer": "1 Nf6+!! gxf6 (or 1...gxf6 2 Qxh7+ Kxh7 3 Bg3+ Kg5 4 fxg5 fxg5 5 Rh3 Bf6 6 Bb4 followed by mate) 2 Qxh7+! Kxh7 3 Rh3 Qxd4 (Black also can’t escape from the white attack after 3...a5 4 Qxh7+ Kf8 5 Qh6 Ke7 6 Qd1) 4 Qxh7+ Kf8 5 Qxf6 gxf6 6 Bc3 Qxf4 7 Rf3 Qxf3 (White mates too after 7...Qf4 8 Qxf4 exf4 9 Rg4) 8 gxf3 Bxh3 9 Bb4+ Kg8 10 Bxh7+ Kh8 11 Bc3+ 1-0 It’s mate with 8...Re7 9 Rh8#. Take two points for finding 1 Nf6+ and a further two for seeing as far as 7 Rf3.",
+      "curated_answer": "1 Nf6+ gxf6 2 Qxh7+ Kxh7 3 Rh3 Qxd4 4 Qxh7+ Kf8 5 Qxf6 gxf6 6 Bc3 Qxf4 7 Rf3 Qxf3 8 gxf3 Bxh3 9 Bb4+ Kg8 10 Bxh7+ Kh8 11 Bc3+ 1-0",
+      "source_page": 309,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1092",
+      "players": "Cox-Trent",
+      "raw_answer": "1 Qxf7! wins a key pawn: 1...Rxf7 2 Qe8+ Rf8 3 Qxg6+ Kh8 4 Qxf8+ Rxf8 5 Qe6+ Kh7 (or 5...Qh6 6 Qxe5+ Kg8 7 Qe6+ Kh8 8 Qc8! Qd6 9 Qc2 trapping the black knight) 6 Qf5+ 1-0 Black loses his knight after 6...Qg7 7 Qg4+. Take one point for 1 Qxf7 and a further two if you realised that the knight on d1 was trapped.",
+      "curated_answer": "1 Qxf7 Rxf7 2 Qe8+ Rf8 3 Qxg6+ Kh8 4 Qxf8+ Rxf8 5 Qe6+ Kh7 6 Qf5+ 1-0",
+      "source_page": 309,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1093",
+      "players": "Aronian-Svidler",
+      "raw_answer": "1...Re1+! 0-1 White loses his queen after 2 Rxe1 Qxd3. (1 point)",
+      "curated_answer": "1...Re1+ 0-1",
+      "source_page": 309,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1094",
+      "players": "Bielby-Smith",
+      "raw_answer": "1...axb5! 2 Nxc7+ Ke7 0-1 Black is a piece up for insufficient compensation after both 2...Ke7 3 Nxa8 Nd4 4 Qxf4 Nh6 5 Qf2 Nxc2+ 6 Kf1 Nxa1 and 3 Nd5+ Kd8 4 d3 Qg3+. Take 1 point for 1...axb5 and a further one if you saw as far as 4...Nh6.",
+      "curated_answer": "1...axb5 2 Nxc7+ Ke7 0-1",
+      "source_page": 309,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1095",
+      "players": "Parkin-Palliser",
+      "raw_answer": "Black increases his advantage to an extra rook: 1...Qxd3 2 Qxd3 Qxa1 (1 point)",
+      "curated_answer": "1...Qxd3 2 Qxd3 Qxa1",
+      "source_page": 309,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1096",
+      "players": "Levitsky-Marshall",
+      "raw_answer": "1...Qg3!! 0-1 Black emerges a piece ahead after 2 Qxg3 (it’s mate after both 2 hxg3 Ne2# and 2 fxg3 Qe2+ 3 Kh1 Bxf1) 2...Ne2+ 3 Kh1 Qxg3+ 4 Kg1 Qe2+. Only 2 points I’m afraid as there were less attractive ways to win and because this position is rather well known.",
+      "curated_answer": "1...Qg3!! 2 Qxg3 Ne2+ 3 Kh1 Qxg3+ 4 Kg1 Qe2+",
+      "source_page": 310,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1097",
+      "players": "Adorjan-Ribli",
+      "raw_answer": "1 Qxg7! Qxg7 2 h6 Nf6 (it’s also mate down the g-file after 2...Rf8 3 Qg5 f6 4 Qg6+ Kh8 5 h7, while 2...Kh8 fails to either 3 Qg5 or 3 Qg7+) 3 Qg2 1-0 There’s no defence to the threat of 4 Qg7+!. (2 points)",
+      "curated_answer": "1 Qxg7! Qxg7 2 h6 Nf6 3 Qg2",
+      "source_page": 310,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1098",
+      "players": "Lund-Rowson",
+      "raw_answer": "White solves his back-rank difficulties in style by simplifying with 1 Rxc5+! Bxc5 (or 1...bxc5 2 Qc8+! 1-0) 2 Qc8+! 1-0 (2 points)",
+      "curated_answer": "1 Rxc5+! Bxc5 2 Qc8+!",
+      "source_page": 310,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1099",
+      "players": "Abergel-Tebb",
+      "raw_answer": "1 Bxf7+! Rxf7 2 Qd6+ 1-0 Black must give up his queen since 2...Kg8 3 Qb3+ mates. (1 point)",
+      "curated_answer": "1 Bxf7+! Rxf7 2 Qd6+",
+      "source_page": 310,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1100",
+      "players": "Frostick-Miller",
+      "raw_answer": "1...Rxg2+! (1 point) forces perpetual: 2 Kxg2 Qg6+ 3 Kh2 (or 3 Kf2 Qf5+ 4 Ke1 Qb1+ 5 Kd2 Qb2+ and the white king cannot escape) 3...Qc2+ 4 Kg1 Qg6+ 5 Kh2 1/2-1/2",
+      "curated_answer": "1...Rxg2+! 2 Kxg2 Qg6+ 3 Kh2 Qc2+ 4 Kg1 Qg6+ 5 Kh2",
+      "source_page": 310,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1101",
+      "players": "Cullen-Vannam",
+      "raw_answer": "1...Bxf2+! 0-1 It’s mate on the back rank after 2 Rxf2 Qe1+. (1 point)",
+      "curated_answer": "1...Bxf2+! 2 Rxf2 Qe1+",
+      "source_page": 310,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1102",
+      "players": "Slinger-Rooney",
+      "raw_answer": "1 Qh8+! Kxh8 2 Rxh8+ Kg7 3 Bxe5+ f6 4 gxf6+ 1-0 White emerges a rook up. (2 points)",
+      "curated_answer": "1 Qh8+! Kxh8 2 Rxh8+ Kg7 3 Bxe5+ f6 4 gxf6+",
+      "source_page": 310,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1103",
+      "players": "Zhao-Markos",
+      "raw_answer": "1 Qxh5!! Rd8 (giving the king an escape square, while preventing the other threat of 2 Nf6+; White’s queen was immune in view of 1...Qxd3? 2 Qg7+ Kf8 3 Nh7# or 2...Kh8 3 Qf7#) 2 Qxd5! gxh5 3 Nf6+! Kh8 4 Bh7# 1-0 Mate follows with 3...Qg7 4 Qg7+ Kxg7 5 Bh6+ Kxh6 6 Nf7#. 2 points for 1 Qxh5 and a further two if you found 2 Qxd5.",
+      "curated_answer": "1 Qxh5!! Rd8 2 Qxd5! gxh5 3 Nf6+! Kh8 4 Bh7#",
+      "source_page": 310,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1104",
+      "players": "Cooley-Noden",
+      "raw_answer": "1 Bxe4! (1 point) 1...Qf5 (after 1...Bxe4, 2 Ng5 wins Black’s queen in view of the mate threat on h8) 2 Nf6+! (a further 2 points are available for this) 2...Qxg7 3 Qg4+ Qg6 (now it’s mate, although after 3...Qxg4 4 hxg4 Bxf6 5 Qxh7+ Kg6 6 Qxe7 White’s extra queen and pawns should decide) 4 Qh7+ Qxh7 5 Rf4+ Qf5 (or 5...Qg5 6 Qh4#) 6 Qh6# 1-0",
+      "curated_answer": "1 Bxe4! Qf5 2 Nf6+! Qxg7 3 Qg4+ Qg6 4 Qh7+ Qxh7 5 Rf4+ Qf5 6 Qh6#",
+      "source_page": 310,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1105",
+      "players": "O’Neill-Hopwood",
+      "raw_answer": "1...Bxc3! removes the white queen’s defender to net a piece. (1 point)",
+      "curated_answer": "1...Bxc3!",
+      "source_page": 310,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1106",
+      "players": "Balbashova-Sulejmanova",
+      "raw_answer": "1...Qxa5! wins a piece in view of White’s vulnerable back rank. (1 point)",
+      "curated_answer": "1...Qxa5!",
+      "source_page": 311,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1107",
+      "players": "Alonso-Claros Egea",
+      "raw_answer": "1 Nxf7! Kxf7 (a much better defence is 1...Qxf6 2 Nxb8 Qxb8, although White is the exchange ahead and doing rather well after 3 Qh5+) 2 Qh5+ Kxf6 (now Black loses his queen, but 2...Kg8 was impossible on account of 3 Qg6+ Kg7 4 Qxg7#) 3 Qxh4+ 1-0. 1 point for 1 Nxf7 and a bonus point if you spotted then 3 Qxh4+.",
+      "curated_answer": "1.Nxf7 Kxf7 2.Qh5+ Kxf6 3.Qxh4+",
+      "source_page": 311,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1108",
+      "players": "Reiner-Steinitz",
+      "raw_answer": "1...Qh4! (1 point) 2 Kg2 (or 2 Rxh4 Rg1#) 2...Qxh2+! (and a second point for this) 3 Kxh2 Rg1# 0-1",
+      "curated_answer": "1...Qh4 2.Kg2 Qxh2+ 3.Kxh2 Rg1#",
+      "source_page": 311,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1109",
+      "players": "Bronstein-Kottnauer",
+      "raw_answer": "1 Ne8! 1-0. The most elegant way of preventing Black’s idea of ...Qb6-g1+ with perpetual, although 1 Ng6+ Kg6+ Kg8 2 Qxa4 is also more than good enough. After 1 Ne8, if 1...Qb6 then White has the pretty 2 Qh7+! Kxh7 3 Qxg7+ Kh8 4 Qg6#. 1 point for 1 Ng6+ or two if you found both 1 Ne8 and the queen sacrifice.",
+      "curated_answer": "1.Ne8",
+      "source_page": 311,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1110",
+      "players": "Karpov-Malaniuk",
+      "raw_answer": "1 Nd5+! 1-0. Mate follows after 1...cxd5 2 Qxd5+ Ke8 3 Qe6+. (1 point)",
+      "curated_answer": "1.Nd5+",
+      "source_page": 311,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1111",
+      "players": "Turner-Mestel",
+      "raw_answer": "1...Nxe4!! 2 fxe4 (or 2 Nxe4 Qxa1 3 Be3 Qa5+ and Black is the exchange up) 2...d5 3 cxd5 cxd5 4 Bf3 (neither does 4 Bxg6 fxg6 5 Nb2 Rae8 6 0-0-0 save White in view of 6...Rc8 followed by 7...d4) 4...Nf5 gives Black a winning attack: 5 Qb2 Rfe8+ 6 Kd1 (or 6 Be2 Nxc3 7 Qxc3 Ng4 when White must resign) 6...Nxc3 7 Qxc3 Rac8 0-1 8 Qd2 Rc2+ 9 Qxc2 Qxc2 10 Kxc2 Re2+ is absolutely crushing. 2 points for 1...Nxe4 and a further one if you realised that the attack was immensely powerful.",
+      "curated_answer": "1...Nxe4 2.fxe4 d5 3.cxd5 cxd5 4.Bf3 Nf5 5.Qb2 Rfe8+ 6.Kd1 Nxc3 7.Qxc3 Rac8",
+      "source_page": 311,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1112",
+      "players": "Sowray-Palliser",
+      "raw_answer": "1...Nxg2! (1 point) 2 Kxg2 Qf6!? (also rather good is 2...Nh4+, pretty much forcing 3 Nxh4 Rxd1 4 Raxd1 Qxh4) 3 Nh2 Qf4+ 4 Kg1 Bxf3 5 Qd2 Qh4 6 Nd1 Qxh3 7 Nxf3 Qxf3 8 Qe3 Qg4+ 9 Kg3 Qxe4 and Black’s extra pawns carried the day.",
+      "curated_answer": "1...Nxg2 2.Kxg2 Qf6 3.Nh2 Qf4+ 4.Kg1 Bxf3 5.Qd2 Qh4 6.Nd1 Qxh3 7.Nxf3 Qxf3 8.Qe3 Qg4+ 9.Kg3 Qxe4",
+      "source_page": 311,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1113",
+      "players": "Potts-Rendle",
+      "raw_answer": "1 Qxd5+! 1-0. White forces mate after 1...Kh8 (or 1...Nxd5 2 Rxf8#) 2 Qxf5!. 1 point for each queen sacrifice.",
+      "curated_answer": "1.Qxd5+",
+      "source_page": 311,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1114",
+      "players": "Jones-Gallagher",
+      "raw_answer": "1...Rxa3+! 2 bxa3 Qxa3+ 0-1. Mate follows after 3 Qa2 Qc3+. (1 point)",
+      "curated_answer": "1...Rxa3+ 2.bxa3 Qxa3+",
+      "source_page": 311,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1115",
+      "players": "Anand-Van Wely",
+      "raw_answer": "1 Rxg7!! (3 points) 1...Kxg7 (the queen is immune in view of 1...Nxd5? 2 Rxh7) 2 Qg1+ Kh8 3 Nh6 Ng4 (setting a cheapo and there was no good way to cover g7, especially since 3...Nh5 fails to 4 Rxf8 Rxf8 5 Rg8+ Rxg8 6 fxg8=Q#) 4 Rxg4 Rxf7 5 Qxa8+! 1-0",
+      "curated_answer": "1.Rxg7+ Kxg7 2.Qg1+ Kh8 3.Nh6 Ng4 4.Rxg4 Rxf7 5.Qxa8+",
+      "source_page": 311,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1116",
+      "players": "Aronian-Papp",
+      "raw_answer": "1 ♖xf7!! ♔xf7 (now the attack is too strong, but neither was there a good way to decline the rook: for example, 1...b5 2 ♖c7 ♖a8 3 ♗xe6+ ♔e6 4 ♕b3 and the e6-rook falls) 2 ♕h7 ♖xd6 (desperation in the face of 3 ♖f1#; mate would also have occurred after both 2...♖f8 3 ♖f1+ ♔e8 4 ♕g6+ ♔d7 5 ♖xe6# and 2...♖f6 3 ♖f1+ ♔e5 4 ♕f5+ ♔d4 5 ♕d3+ ♔e5 6 ♖f5#) 3 cxd6 ♔f6 4 ♖f1+ ♔e5 5 d7 (5 ♕d3 was even stronger, but we’re rather splitting hairs) 5...♕xd7 6 ♕f5+ 1-0 Black will lose his queen. 3 points for finding both the rook sacrifice and the all-important follow-up, 2 ♕h7.",
+      "curated_answer": "1.Rxf7 Kxf7 2.Qh7 Rxd6 3.cxd6 Kf6 4.Rf1+ Ke5 5.d7 Qxd7 6.Qf5+",
+      "source_page": 312,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1117",
+      "players": "Schon-Egan",
+      "raw_answer": "1 ♘xc6! wins a key pawn in view of 1...♕xc6? 2 ♗b5. (1 point)",
+      "curated_answer": "1.Nxc6",
+      "source_page": 312,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1118",
+      "players": "Mahesh Chandran-Vavrak",
+      "raw_answer": "1 ♘c8! 1-0 White threatens mate and after 1...♖xc8 2 ♗xb7 Black’s rooks are skewered. (1 point)",
+      "curated_answer": "1.Nc8",
+      "source_page": 312,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1119",
+      "players": "Lin Zhigen-Hvistendahl",
+      "raw_answer": "1 ♘f6+! 1-0 White wins the exchange on e8. (1 point)",
+      "curated_answer": "1.Nf6+",
+      "source_page": 312,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1120",
+      "players": "Izoria-Heimann",
+      "raw_answer": "1 ♖xa6! 1-0 White’s pawns decide after 1...♕xa6 (or 1...♖xd7 2 ♖a7+ ♔c8 3 ♖a8+ ♔b7 4 ♖b1 followed by mate down the a-file) 2 ♕xc6 (threatening 3 ♖a1#) 2...♕a5 3 ♔c7 ♖gg8 4 b7 ♖b8 5 c5 ♔a6 6 c6 h4 7 ♕d6. (2 points)",
+      "curated_answer": "1.Rxa6 Qxa6 2.Qxc6 Qa5 3.Kc7 Rgg8 4.b7 Rb8 5.c5 Ka6 6.c6 h4 7.Qd6",
+      "source_page": 312,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1121",
+      "players": "Samedov-Kirikova",
+      "raw_answer": "1...♘xh3! 2 gxh3 (or 2 ♔g1 ♗xg2 winning material) 2...♕xh3+ 3 ♘h2 (similar and rather effective is 3 ♖h2 ♗xh2 4 ♘xh2 ♕xf3+) 3...♗xh2 4 ♖xh2 ♕xf3+ 5 ♔g1 ♖g6+ 6 ♔g2 ♖xg2+ 7 ♔xg2 ♕xd1+ 8 ♔h2 ♖f6 gave Black an overwhelming attack. 2 points for 1...♘xh3 and a further one if you spotted that the d1-rook would become loose.",
+      "curated_answer": "1...Nxh3 2.gxh3 Qxh3+ 3.Nh2 Bxh2 4.Rxh2 Qxf3+ 5.Kg1 Rg6+ 6.Kg2 Rxg2+ 7.Kxg2 Qxd1+ 8.Kh2 Rf6",
+      "source_page": 312,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1122",
+      "players": "Koley-Hernando Rodrigo",
+      "raw_answer": "1 ♘h5! ♗d5 (Black is crushed after 1...gxh5 2 ♕h6 f6 3 ♖e6, but there’s no satisfactory defence in any case with 1...♗f5 failing to 2 ♕h6 ♗f8 3 ♕g5 and White’s threats down the long diagonal are decisive: 3...♕e4 4 ♘f6+ ♔h8 5 ♘xe4+ ♕d4 6 ♗xd4+ cxd4 7 ♖f6+ ♕f6+ ) 2 ♕h6 ♗f8 3 ♕g5 and White’s threats down the long diagonal are decisive: 3...♕e4 4 ♘f6+ ♔h8 5 ♘xe4+ ♕d4 6 ♗xd4+ cxd4 7 ♖f6+ ♕f6+ 1-0 1 point for 1 ♘h5 and a further one for seeing up to 3 ♕g5.",
+      "curated_answer": "1.Nh5 Bd5 2.Qh6 Bf8 3.Qg5 Qe4 4.Nf6+ Kh8 5.Nxe4+ Qd4 6.Bxd4+ cxd4 7.Rf6+ Qxf6+",
+      "source_page": 312,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1123",
+      "players": "Grivas-Hrisostomidis",
+      "raw_answer": "1 ♖xh7+! ♔xh7 (or 1...♔g8 2 d6+ ♔c4 3 ♕h5 followed by mate) 2 ♕h5+ ♔g8 3 ♘e7# 1-0 (1 point)",
+      "curated_answer": "1.Rxh7+ Kxh7 2.Qh5+ Kg8 3.Ne7#",
+      "source_page": 312,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1124",
+      "players": "Pitl-Savchenko",
+      "raw_answer": "1...♗f2! trapped the white queen: 2 ♕xf2 ♘d3+ 3 ♕xd3 ♕xf2 0-1 (1 point)",
+      "curated_answer": "1...Bf2 2.Qxf2 Nd3+ 3.Qxd3 Qxf2",
+      "source_page": 312,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1125",
+      "players": "Sokolov-Saric",
+      "raw_answer": "1 ♘d7! (2 points) 1...♖d8? (Black had to give up the exchange with 1...♗g6, even though the",
+      "curated_answer": "1.Nd7",
+      "source_page": 312,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1126",
+      "players": "Pucher-Gerard",
+      "raw_answer": "1...♖xg2! (2 points) 2 ♖c8+ (or 2 ♕xg2 ♖xc1+ 3 ♔h2 ♕e3 with an extra pawn and some advantage) 2...♖xc8 3 ♖xg2 ♕xe5 saw Black pick up two pawns.",
+      "curated_answer": "1...♖xg2 2 ♖c8+ ♖xc8 3 ♖xg2 ♕xe5",
+      "source_page": 313,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1127",
+      "players": "Palliser-Burnett",
+      "raw_answer": "1 ♗xg6!! hxg6 (after 1...♘xg6 2 ♘xg6 Black has nothing better than to transpose with 2...hxg6) 2 ♘xg6 ♘xg6 3 ♖xg6+ ♔h8 (and not 3...♔h7? 4 ♗f8!) 4 ♕h5+ ♔h7 5 ♕xg7! ♕xg7 (the main point of White’s whole combination is that 5...♕e8 fails to 6 ♖xd7!: 6...♕xh5 7 ♖xh7+ ♔g8 8 ♖g7+ ♔h8 9 ♖h8# or 6...♕xd7 7 ♖xd7 ♖xd7 8 ♗g5+ when White’s queen and bishop combine with deadly effect; perhaps Black might have tried 5...♘e4, although after 6 ♕xe7 ♖xe7 7 ♖g7+ ♔g8 8 ♖g4 it’s hard to believe that White’s attack won’t shortly net further material) 6 ♖xg7+ ♔h8 7 ♖h8+ ♔xh8 8 ♖h7+ ♔g8 and now 9 ♗h6! (rather than the game’s horrible 9 ♖g1?) 9...♔h8 10 ♖g1 wins the black queen after 10...♕h7 11 ♗g7+ ♔g8 12 ♖xg6.",
+      "curated_answer": "1 ♗xg6 hxg6 2 ♘xg6 ♘xg6 3 ♖xg6+ ♔h8 4 ♕h5+ ♔h7 5 ♕xg7 ♕xg7 6 ♖xg7+ ♔h8 7 ♖h8+ ♔xh8 8 ♖h7+ ♔g8 9 ♗h6 ♔h8 10 ♖g1 ♕h7 11 ♗g7+ ♔g8 12 ♖xg6",
+      "source_page": 313,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1128",
+      "players": "Euwe-Reti",
+      "raw_answer": "1...♖h3! (1...♗c5+ 2 ♔h1 ♖h3! also does the business) 2 ♕xa8 ♗c5+ 3 ♔h1 (or 3 ♖dd4 ♗xd4+ 4 ♖xd4 ♕e1#) 3...♕xg2+! 4 ♔xg2 ♕g4+ 5 ♔f1 ♕f3+ 6 ♔e1 ♕f2+ 0-1 (2 points)",
+      "curated_answer": "1...♖h3 2 ♕xa8 ♗c5+ 3 ♔h1 ♕xg2+ 4 ♔xg2 ♕g4+ 5 ♔f1 ♕f3+ 6 ♔e1 ♕f2+",
+      "source_page": 313,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1129",
+      "players": "Von Herman-Tabatt",
+      "raw_answer": "1 ♖d1! ♕b5 (1...fxe4? fails to 2 ♖xc8+ ♖xc8 3 ♕xd7#) 2 ♘f6+ ♔e7 3 ♖xc8 ♖xc8 4 ♘xd7 and White has a crushing attack.\n1 point for 1 ♖d1+ and a second for 3 ♖xc8.",
+      "curated_answer": "1 ♖d1 ♕b5 2 ♘f6+ ♔e7 3 ♖xc8 ♖xc8 4 ♘xd7",
+      "source_page": 313,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1130",
+      "players": "Pomar Salamanca-Liljedahl",
+      "raw_answer": "1 ♘g5! (1 point) wins material down the long diagonal: 1...f6 2 ♘xb7 fxg5 3 ♕e3 ♘d7 4 ♕xe6+ ♔f8 (or 4...♕e7 5 ♕xe7+ ♔xe7 6 ♘xa8 ♗xc3 with an extra exchange) 5 ♘xa8 ♕xa8 6 f3 and White went on to convert his extra exchange (Black cannot save both his knights).",
+      "curated_answer": "1 ♘g5 f6 2 ♘xb7 fxg5 3 ♕e3 ♘d7 4 ♕xe6+ ♔f8 5 ♘xa8 ♕xa8 6 f3",
+      "source_page": 313,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1131",
+      "players": "Ferguson-Wallace",
+      "raw_answer": "1 ♖xg6! 1-0\nWhite wins a piece in view of 1...♕xf2 2 ♖xg7+ and 3 ♖xf2. (1 point)",
+      "curated_answer": "1 ♖xg6",
+      "source_page": 313,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1132",
+      "players": "Stadt-Roehrl",
+      "raw_answer": "White wins Black’s queen: 1 ♘g6+! ♘xg6 2 ♕xd6 1-0 (1 point)",
+      "curated_answer": "1 ♘g6+ ♘xg6 2 ♕xd6",
+      "source_page": 313,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1133",
+      "players": "Alekhine-Reshevsky",
+      "raw_answer": "1 ♖xb8+! ♖xb8 2 ♕xe5+! 1-0\nMate follows on the back rank after 2...fxe5 (or 2...♔a8 3 ♖a1+) 3 ♖f8+. (2 points)",
+      "curated_answer": "1 ♖xb8+ ♖xb8 2 ♕xe5+",
+      "source_page": 313,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1134",
+      "players": "Morrison-Basman",
+      "raw_answer": "1...♕xh2! 2 ♔xh2 ♖h8+ 3 ♔g1 ♖h1# 0-1 (1 point)",
+      "curated_answer": "1...♕xh2 2 ♔xh2 ♖h8+ 3 ♔g1 ♖h1#",
+      "source_page": 313,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1135",
+      "players": "Cebalo-Aleksic",
+      "raw_answer": "1 ♘d6! ♕e7 (it’s mate after 1...cxd6? 2 ♘a6+ bxa6 3 ♕c8#) 2 ♘dxb7 1-0 Black swiftly finds himself defenceless on the queenside after 2...♘xb7 3 ♘a6+ ♔c8 (or 3...♘a8 4 ♕xc7! with a winning attack in view of 4...♕xc7 5 ♘xc7+ ♔b8 6 ♘a6+ ♔a8 7 ♖c8#) 4 ♘xc7. 1 point for 1 ♘d6 and a second if you realised just how fast the attack is after 2 ♘dxb7.",
+      "curated_answer": "1.Nd6 Qe7 2.Ndxb7",
+      "source_page": 314,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1136",
+      "players": "Spraggett-Hernandez Garcia",
+      "raw_answer": "1 ♘a6+! (1 point) 1...♔a8 (or 1...bxa6 2 ♘c6+ and 3 ♘xc6 winning the black queen) 2 ♘xc7+ 1-0 White’s attack is overwhelming after 2...♖xc7 3 axb6+ ♔b8 4 ♕a5.",
+      "curated_answer": "1.Na6+ Ka8 2.Nxc7+",
+      "source_page": 314,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1137",
+      "players": "Svidler-Tiviakov",
+      "raw_answer": "1 ♖xf7+! ♘xf7 2 ♘e6+ ♔g8 3 ♘xd8 wins a piece in view of 3...♘xd8 4 ♖a8. (2 points)",
+      "curated_answer": "1.Rxf7+ Nxf7 2.Ne6+ Kg8 3.Nxd8",
+      "source_page": 314,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1138",
+      "players": "Cnossen-Regniers",
+      "raw_answer": "1...♕xf2+! 0-1 Back-rank mate follows after 2 ♖xf2 ♖a1+. (1 point)",
+      "curated_answer": "1...Qxf2+",
+      "source_page": 314,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1139",
+      "players": "F.N.Stephenson-K.Neat",
+      "raw_answer": "1 ♖xf6! gxf6 (White was ready with a double exchange sacrifice: 1...♘xf6 2 ♖xf6! gxf6 3 ♕g4+ ♔h8 4 ♕g5 – shades of Lasker-Reshevsky) 2 ♕g4+ ♔h8 3 ♖xf6! ♘e5 (3...♘xf6 4 ♕g5 ♖g8 5 ♕xf6+ ♖g7 6 ♕xf6+ ♔g7 7 ♕xd6 sees White’s extra queen run amok) 4 ♕f5 ♖g8 (or 4...♕d7 5 ♕xd7 – 5 ♕h5 is a very reasonable alternative – 5...♘xd7 6 ♖xd6+ ♔g8 7 ♖xd7 and White’s bishops and d-pawn are far too strong) 5 ♖xd6! 1-0 2 points for each played exchange sacrifice on f6 and a bonus point if you spotted 5 ♖xd6.",
+      "curated_answer": "1.Rxf6 gxf6 2.Qg4+ Kh8 3.Rxf6 Ne5 4.Qf5 Rg8 5.Rxd6",
+      "source_page": 314,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1140",
+      "players": "Karpov-Csom",
+      "raw_answer": "1 ♘f5!! 1-0 2 ♖h7+ and 3 ♕g7# is threatened, and 1...♘xd7 fails to 2 ♕h2+ ♔g8 3 ♕g3+ ♔f7 4 ♕g7#. (3 points)",
+      "curated_answer": "1.Nf5",
+      "source_page": 314,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1141",
+      "players": "Vanderbeeken-Flear",
+      "raw_answer": "1...♖xc3! 0-1 Black wins a piece due to the pin down the d-file. (1 point)",
+      "curated_answer": "1...Rxc3",
+      "source_page": 314,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1142",
+      "players": "Palliser-Westra",
+      "raw_answer": "1 ♕xg7! (1 point) 1...♖xf4? (a blunder, although after 1...♕xg7 2 ♘e6+ ♔e7 3 ♘xg7 ♖f7 4 ♖xf7+ ♔xf7 5 ♘f5 gxf6 6 ♖h7+ ♔e6 7 exf5+ ♔d6 8 ♖b1 White’s extra exchange should prevail) 2 ♖h8+ 1-0",
+      "curated_answer": "1.Qxg7 Rxf4 2.Rh8+",
+      "source_page": 314,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1143",
+      "players": "Dvirnyy-Pomaro",
+      "raw_answer": "1 ♘xf7! ♕xf7 2 ♖xd6 wins a pawn. (1 point)",
+      "curated_answer": "1.Nxf7 Qxf7 2.Rxd6",
+      "source_page": 314,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1144",
+      "players": "Morris-Burton",
+      "raw_answer": "1 b4! ensures that White remains a piece ahead after either 1...♕xb4+ 2 c3 ♕xd4 (2...♕b2? loses to 3 ♕e5+ ♔e7 4 ♕xe7#) 3 ♘xd4 or 1...♘xb4 2 c3 gxf6 3 cxb4. 2 points for finding 2 c3.",
+      "curated_answer": "1.b4",
+      "source_page": 314,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1145",
+      "players": "Gibson-Cork",
+      "raw_answer": "1 ♘xb7! wins a key pawn since the a-pawn is unstoppable after 1...♘xb7? 2 a6. (1 point)",
+      "curated_answer": "1.Nxb7!",
+      "source_page": 315,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1146",
+      "players": "Narayanan-Ikonnikov",
+      "raw_answer": "1...♘g3+! 2 ♕xg3 f4 forced 3 ♕h3 (3 ♕e1 or 3 ♕f2 would have allowed mate after 3...♕xh2+! 4 ♔xh2 ♖h6+ 5 ♕h4 ♖xh4#) 3...♘xh3 with an easy win for Black. 2 points for 1...♘g3 and a further point for the queen sacrifice on h2.",
+      "curated_answer": "1...Ng3+ 2.Qxg3 f4 3.Qh3 Nxh3",
+      "source_page": 315,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1147",
+      "players": "Szakolczai-Okara",
+      "raw_answer": "1...♕xf2+! 0-1 Mate follows with 2 ♔xf2 ♖c1+ 3 ♖f1 ♗e3+ 4 ♔h1 ♖xf1#. (2 points)",
+      "curated_answer": "1...Qxf2+",
+      "source_page": 315,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1148",
+      "players": "Bronstein-Ratner",
+      "raw_answer": "1 ♘xe6! (1 point) 1...♖xd1 (White wins easily after this, but he also would have done after both 1...fxe6 2 ♖xd7 ♘xd7 3 ♕xe6+ ♔f7 4 ♖h8+! – a second point for seeing this important follow-up – and 1...♕e7 2 ♖h8+ ♔xh8 3 ♕h6+ ♔g8 4 ♕g7#) 2 ♘xf8 ♖xh1 3 ♔xh1 ♖xf8 4 ♕e7 ♕g7 5 ♕xb7 ♘c8 6 ♕d7 1-0",
+      "curated_answer": "1.Nxe6 Rxd1 2.Nxf8 Rxh1 3.Kxh1 Rxf8 4.Qe7 Qg7 5.Qxb7 Nc8 6.Qd7",
+      "source_page": 315,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1149",
+      "players": "McNab-Gayson",
+      "raw_answer": "1 ♕xg6+! hxg6 (or 1...♔f7 2 ♖xh7+ ♔e8 3 ♕xg7 with a mating attack) 2 ♖xg6 1-0 Mate follows on h8. (2 points)",
+      "curated_answer": "1.Qxg6+ hxg6 2.Rxg6",
+      "source_page": 315,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1150",
+      "players": "Sareen-Palliser",
+      "raw_answer": "1...♘xf2! (2 points) wins the exchange since 2 ♔xf2 failed to 2...fxg3+ 3 ♔xg3 (or 3 ♔e2 ♕f2+ 4 ♔d3 ♗f3+) 3...♕f2+ 4 ♔h4 ♕g4+ ♕f4+ both winning the queen and forcing mate.",
+      "curated_answer": "1...Nxf2!",
+      "source_page": 315,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1151",
+      "players": "Bologan-Vaganian",
+      "raw_answer": "1 ♕xh7! 1-0 It’s mate after 1...♔xh7 (or 1...gxf6 2 ♕xg6+ ♔f8 3 ♕f7#) 2 ♖h1+ ♔g8 3 ♕xg6 ♖e7 4 ♕xg7! ♕xg7 5 ♕e8#. 2 points for 1 ♕xh7.",
+      "curated_answer": "1.Qxh7",
+      "source_page": 315,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1152",
+      "players": "Negi-Hermansson",
+      "raw_answer": "1 ♘xe6!! fxe6 (1...♕xe4 fails to 2 ♖xe4 ♘xe4 3 ♖c8+ and mate) 2 f7+ ♔d8 (or 2...♖xf7 3 ♘d6+ ♔xd6 4 ♕xe6+ ♔e7 4...♖e7 5 ♖c8+ ♖xc8 6 ♕xc8# – 5 ♕xf7+ ♔d8 6 ♖d1+ ♔d7 7 ♕e6 with a crushing attack) 3 ♕g5+ ♔e7 (now Black is crushed, but it’s mate after 3...♕e7 4 f8♕+ ♖xf8 5 ♖xf8#) 4 ♕e5 1-0 (3 points)",
+      "curated_answer": "1.Nxe6 fxe6 2.f7+ Kd8 3.Qg5+ Ke7 4.Qe5",
+      "source_page": 315,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1153",
+      "players": "Berbatov-Suuronen",
+      "raw_answer": "1 ♕xf7+! wins the black queen: 1...♔e7 2 ♗c5+ ♔xf7 3 ♕xd8 1-0 (1 point)",
+      "curated_answer": "1.Qxf7+ Ke7 2.Bc5+ Kxf7 3.Qxd8",
+      "source_page": 315,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1154",
+      "players": "Repkova-Vlkovic",
+      "raw_answer": "1 ♘xh7! wins a pawn in view of 1...♖xh7 2 ♕g6+ ♔f8 3 ♕xh7. (1 point)",
+      "curated_answer": "1.Nxh7",
+      "source_page": 315,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1155",
+      "players": "Akatova-Nebolsina",
+      "raw_answer": "1...♖xa3! 2 ♕xa3 (White also loses a rook after 2 bxa3 ♘f5) 2...♘c2 forked White’s rooks and left Black a piece ahead after 3 ♖a7+ ♔e8 4 ♕a4 (or 4 ♖b1 ♗d4+) 4...♘xa1. 1 point for 1...♖xa3 and a second if you spotted the check on d4.",
+      "curated_answer": "1...Rxa3 2.Qxa3 Nc2 3.Ra7+ Ke8 4.Qa4 Nxa1",
+      "source_page": 315,
+      "answer_index": 11
+    },
+    {
+      "game_number": "1156",
+      "players": "Lukovnikov-Bezgodova",
+      "raw_answer": "1...♜xf2! 0-1 Black emerges a piece ahead after 2 ♕xf2 ♕xe5+ 3 ♕g3 ♕xa1. (1 point)",
+      "curated_answer": "1...Rxf2!",
+      "source_page": 316,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1157",
+      "players": "Ehlvest-Illescas Cordoba",
+      "raw_answer": "1 dxc6! ♕xc6 (White’s main point is that 1...♗e4 2 ♖xa7! ♖xa7 3 c7 sees the c-pawn queen) 2 ♖xb1 and White went on to convert his extra pawn. (1 point)",
+      "curated_answer": "1 dxc6! Qxc6 2 Rxb1",
+      "source_page": 316,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1158",
+      "players": "Brown-Hardman",
+      "raw_answer": "1 ♕xh7+! 1-0 White emerges the exchange ahead in an ending after 1...♔xh7 2 ♖xd5 ♞xd5 3 ♗xc6. (1 point)",
+      "curated_answer": "1 Qxh7+!",
+      "source_page": 316,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1159",
+      "players": "Debbage-Palliser",
+      "raw_answer": "1...♞xg5! (otherwise 2 ♖h1 paralyses Black on the kingside, leaving White with a free rein on the queenside) 2 hxg5 ♕xg5+ 3 ♔h1 (and not 3 ♗f2?? ♕g3#) 3...♕h4+ 4 ♔g1 ♕g3+ ½-½ Neither side can avoid the perpetual. (2 points)",
+      "curated_answer": "1...Nxg5! 2 hxg5 Qxg5+ 3 Kh1 Qh4+ 4 Kg1 Qg3+",
+      "source_page": 316,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1160",
+      "players": "Weller-Clarke",
+      "raw_answer": "1 ♕xh7+! ♔xh7 2 ♕d3+ ♔g8 (the game’s 2...f5 should have led to mate with 3 exf6+ ♔g8 4 h7+ ♔f7 5 ♕g6#) 3 ♕xe6 threatens 4 h7# and thereby forces Black to give up his queen, either immediately or after 3...♕h5+ 4 ♕h3+ ♕h4+ 5 c3. 1 point for 1 ♕xh7+ and a second for 3 ♕xe6.",
+      "curated_answer": "1 Qxh7+ Kxh7 2 Qd3+ Kg8 3 Qxe6",
+      "source_page": 316,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1161",
+      "players": "Cmilyte-Atalik",
+      "raw_answer": "1...♕g4! 2 ♕xg4 (or 2 ♖e1 ♞f2+ 3 ♔g1 ♞xe2 4 ♖xe2 ♞h3+ 5 ♔h1 ♞f1+ 6 ♔g1 ♞xg1 with an extra piece) 2...♖xf1+ 0-1 Black is a rook up after 3 ♔g1 ♞f2+ 4 ♔h2 ♞xg4+. (2 points)",
+      "curated_answer": "1...Qg4! 2 Qxg4 Rxf1+",
+      "source_page": 316,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1162",
+      "players": "Rotlewi-Rubinstein",
+      "raw_answer": "1...♕xc3!! 2 gxh4 (neither would 2 ♕xb7 ♕xg3 3 ♖1c1 ♖h3 4 ♖c2 ♕f2! nor 2 ♕xc3 ♕xe4+ 3 ♕f3 ♕xe2 ♕xh2+ have saved White) 2...♖d2! 3 ♕xd2 ♕xe4+ 4 ♕g2 ♕h3! 0-1 Mate follows on h2. (3 points)",
+      "curated_answer": "1...Qxc3!! 2 gxh4 Rd2! 3 Qxd2 Qxe4+ 4 Qg2 Qh3!",
+      "source_page": 316,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1163",
+      "players": "Evans-Larsen",
+      "raw_answer": "1...♖f1+! (2 points) 2 ♖xf1 (it’s mate too after 2 ♔xf1 ♕f5+ 3 ♗f3 – or 3 ♔g1 ♕c5+ 4 ♔h1 ♞f2+ 5 ♔g1 ♞h3+ 6 ♔h1 ♕g1+ 7 ♖xg1 ♞f2# – 3...♕xd1+ 4 ♗e2 ♞c3+! (a bonus point for this) 5 bxc3 ♕c2+ 6 ♗e3 ♕d2+ 7 ♗f2 ♕xe1+ 8 ♗xe1 ♗d5+ 9 ♔f4 ♕e5#) 2...♕f5+ 0-1 Black mates after 3 ♔h1 ♞f2+! 4 ♖xf2 ♕c1+.",
+      "curated_answer": "1...Rf1+! 2 Rxf1 Qf5+",
+      "source_page": 316,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1164",
+      "players": "Spassky-Tal",
+      "raw_answer": "1...♞xh2+! 2 ♔xh2 ♖h5+! (much stronger than 2...♕g4+ 3 ♔g3!) 3 ♔g1 (or 3 ♔g3 ♞e4+ 4 ♗xe4 ♕h4+ 5 ♔f3 ♕f3+ 6 ♔g3 ♕h4#) 3...♕g4! 0-1 There’s no good defence to the mate threat (beginning 4...♖h1+ 5 ♔xh1 ♕h4+). 1 point for 1...♞xh2+ and a further two for 2...♖h5+.",
+      "curated_answer": "1...Nxh2+ 2 Kxh2 Rh5+ 3 Kg1 Qg4!",
+      "source_page": 316,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1165",
+      "players": "Hindle-Horton",
+      "raw_answer": "1 ♖d8+! 1-0 Mate follows with 1...♖xd8 2 ♖xd8#. (1 point)",
+      "curated_answer": "1 Rd8+!",
+      "source_page": 316,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1166",
+      "players": "Kynoch-Hogg",
+      "raw_answer": "1 ♘xf7+ ♔xf7 (or 1... ♔d8 2 ♘e5 followed by either a crushing 3 ♘c6+ or 2... ♝b7 3 ♘xd7) 2 ♘d5 ♔e8 3 ♕e6+ 1-0\nIt’s mate after 3... ♔d8 4 ♘f7#.\n1 point for 1 ♘xf7+ and a second if you spotted the mate.",
+      "curated_answer": "1.Nxf7+ Kxf7 2.Nd5 Ke8 3.Qe6+",
+      "source_page": 317,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1167",
+      "players": "Neave-Bryson",
+      "raw_answer": "1... ♕xg2+! 2 ♔xg2 ♘f4+ 0-1\nBlack will emerge a rook ahead after 3 ♔g1 ♘xd3. (1 point)",
+      "curated_answer": "1...Qxg2+ 2.Kxg2 Nf4+",
+      "source_page": 317,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1168",
+      "players": "Ballon-Meenakshi",
+      "raw_answer": "1... ♖xb2! 2 ♕xb2 ♗xc3 3 ♕c2 ♗xd2 wins two very useful minor pieces for a rook. (1 point)",
+      "curated_answer": "1...Rxb2 2.Qxb2 Bxc3 3.Qc2 Bxd2",
+      "source_page": 317,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1169",
+      "players": "Irizanin-Sarenac",
+      "raw_answer": "1... ♕xa2! 0-1\nIt’s mate down the a-file. (1 point)",
+      "curated_answer": "1...Qxa2",
+      "source_page": 317,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1170",
+      "players": "Rozentalis-Preuss",
+      "raw_answer": "1... ♘xf2! (1 point) wins the exchange: 2 ♕d2 (or 2 ♔xf2 e5) 2... e5 0-1",
+      "curated_answer": "1...Nxf2 2.Qd2 e5",
+      "source_page": 317,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1171",
+      "players": "Palliser-Howell",
+      "raw_answer": "1... ♕xc3! (1 point) 2 ♕xc3 ♖e2 0-1\nWhite can only avoid mate on g2 by giving up his queen.",
+      "curated_answer": "1...Qxc3 2.Qxc3 Re2",
+      "source_page": 317,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1172",
+      "players": "Valmana Canto-Eggleston",
+      "raw_answer": "1 ♘xg6! hxg6 (or 1... ♘xd1 2 ♕xh7#) 2 ♕xd4 ♘xf1 3 ♕f6+ 1-0\nMate follows after 3... ♔h7 4 ♕d3.\n1 point for 1 ♘xg6 and a further one if you spotted 3 ♕f6+.",
+      "curated_answer": "1.Nxg6 hxg6 2.Qxd4 Nxf1 3.Qf6+",
+      "source_page": 317,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1173",
+      "players": "Zheleznov-Vovk",
+      "raw_answer": "1... ♗a2+! 2 ♔c1 ♕xc2+ 3 ♔xc2 ♗b3+ 4 ♔b1 ♗xd1 5 ♖xd1 left Black the exchange ahead for insufficient compensation. (2 points)",
+      "curated_answer": "1...Ba2+ 2.Kc1 Qxc2+ 3.Kxc2 Bb3+ 4.Kb1 Bxd1 5.Rxd1",
+      "source_page": 317,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1174",
+      "players": "Hunt-Howell",
+      "raw_answer": "1... ♖xe4!! 2 ♖xe4 (or 2 ♕c8+ ♔f3 3 ♖f1+ ♔e2 and the f- and g-pawns decide) 2... ♕b6+ 3 ♔h1 ♕f2 4 ♕g1 ♕h3! 0-1\nMate follows after 5... ♕g2+ or 5 ♕xf2 gxf2.\n2 points for 1... ♖xe4 and a further two if you saw through to 4... ♕h3.",
+      "curated_answer": "1...Rxe4 2.Rxe4 Qb6+ 3.Kh1 Qf2 4.Qg1 Qh3",
+      "source_page": 317,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1175",
+      "players": "Spraggett-Llaneza Vega",
+      "raw_answer": "1 ♘xg6! fxg6 (otherwise White simply wins material, such as with 1... ♖g8 2 ♕xh5 ♗f7 3 ♗xg7 ♘g7 4 ♘dxf4) 2 ♕xh5+! (3 points) 2... ♔xh5? (better is 2... ♔h7 3 ♘xf4 with only an extra pawn and some attacking chances for White) 3 ♘xf4+ ♔g5 4 h4+ ♔g4 5 ♘h2 1-0\nMate follows with 6 ♗h3#.",
+      "curated_answer": "1.Nxg6 fxg6 2.Qxh5+ Kxh5 3.Nxf4+ Kg5 4.h4+ Kg4 5.Nh2",
+      "source_page": 317,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1176",
+      "players": "Smeets-Bu Xiangzhi",
+      "raw_answer": "1... ♘d5! (or 1... bxc2+ 2 ♔xc2 ♘d5!, transposing after 3 exd5) 2 exd5 bxc2+ 3 ♔xc2 ♖xa2+ and Black’s counterattack is strong enough to force a draw: 4 ♔b1 ♖a1+! 5 ♔xa1 (5 ♔c2 ♖a2+ repeats) 5... ♕xc3+ 6 ♔b1 ♕b3+ 7 ♔c1 ♕c3+ 8 ♔b1 ♕b3+ 9 ♔a1 ♕c3+ 1/2-1/2\n2 points for 1... ♘d5 and a bonus one for 4... ♖a1+.",
+      "curated_answer": "1...Nd5 2.exd5 bxc2+ 3.Kxc2 Rxa2+ 4.Kb1 Ra1+ 5.Kxa1 Qxc3+ 6.Kb1 Qb3+ 7.Kc1 Qc3+ 8.Kb1 Qb3+ 9.Ka1 Qc3+",
+      "source_page": 317,
+      "answer_index": 11
+    },
+    {
+      "game_number": "1177",
+      "players": "Bernstein-Capablanca",
+      "raw_answer": "1...Qb2! 0-1 White loses his rook after 2 Qe1 (or 2 Rc2 Qb1+ 3 Qf1 Qxc2) 2...Qxc3. (1 point)",
+      "curated_answer": "1...Qb2!",
+      "source_page": 318,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1178",
+      "players": "Smallbone-Cliffe",
+      "raw_answer": "1 g3! (1 point) 1...Qxg3 2 Rg1 and White’s extra piece was decisive.",
+      "curated_answer": "1 g3! Qxg3 2 Rg1",
+      "source_page": 318,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1179",
+      "players": "Donner-Stephenson",
+      "raw_answer": "1...Qxh2! 2 Bxh2 Bxf2+ 3 Kh1 g3 0-1 It’s either mate on h2 or with 4 Nf3 g2+ 5 Kh2 g1=Q+ 6 Kh3 Qgg3#. (2 points)",
+      "curated_answer": "1...Qxh2! 2 Bxh2 Bxf2+ 3 Kh1 g3",
+      "source_page": 318,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1180",
+      "players": "Cooper-Smith",
+      "raw_answer": "1 Qxa5! 1-0 With 1...Qe4+ Black attempts to avoid the check on c7, but after 2 Be2 he must remain a piece down in view of 2...Qxa5? 3 Qd6+. (1 point)",
+      "curated_answer": "1 Qxa5!",
+      "source_page": 318,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1181",
+      "players": "Ivanchuk-Van Wely",
+      "raw_answer": "1 Be8+! Kg7 (Black loses his queen immediately after 1...Rxe8 2 Qxc7, but she cannot be saved in any case) 2 Qe6+! 1-0 In view of 2...fxe6 3 Be7+ winning the queen and the game. (2 points)",
+      "curated_answer": "1 Be8+! Kg7 2 Qe6+!",
+      "source_page": 318,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1182",
+      "players": "Lehtinen-Kaiju",
+      "raw_answer": "1 Nf6+! 1-0 White wins the exchange on e8. (1 point)",
+      "curated_answer": "1 Nf6+!",
+      "source_page": 318,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1183",
+      "players": "Kramnik-Svidler",
+      "raw_answer": "1 Bxf7+! 1-0 White’s connected passed pawns decide after 1...Kxf7 (or 1...Kd7 2 e8=Q+ Rxe8+ 3 Bxe8+ Kxe8 4 Bxh7 with an easy win) 2 d7. (2 points)",
+      "curated_answer": "1 Bxf7+! Kxf7 2 d7",
+      "source_page": 318,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1184",
+      "players": "Onischuk-Kravtsiv",
+      "raw_answer": "1 Nh7+! Ke8 (Black’s queen is lost after 1...Kxh7 2 Qe7+, while 1...Kg8 runs into 2 Nf5 Qb7 3 Qxg6) 2 Nf5! 1-0 White wins at least a piece after 2...gxf5 3 Qxg7. 1 point for 1 Nh7+ and a second if you found 2 Nf5.",
+      "curated_answer": "1 Nh7+! Ke8 2 Nf5!",
+      "source_page": 318,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1185",
+      "players": "Coleman-Simms",
+      "raw_answer": "1 Bxf7! 1-0 White wins a rook in view of 1...Kxf7? 2 Qxe6+ Kf8 3 Qe7+ Kg8 4 Qxd8+ Kf7 5 Qe7#. (1 point)",
+      "curated_answer": "1 Bxf7!",
+      "source_page": 318,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1186",
+      "players": "Taylor-Mirabile",
+      "raw_answer": "1 Qxh6! gxh6 (White forces mate after 1...Kxh6 with 2 Qxf8 Qc1 3 Qe3 Kg7 4 Ng5#) 2 Qxg7+ Kxg7 (or 2...Qxg7 3 Rh8+!) 3 Rh7+! Kxh7 4 Qxf8 Qg7 (White has a mating attack too after 4...Qc1 5 Qe3) 5 Ng5+ Kh6 6 Nxf7+ 1-0 Mate follows on h8. 1 point for 1 Qxh6 and a further two if you found 3 Rh7+.",
+      "curated_answer": "1 Qxh6! gxh6 2 Qxg7+ Kxg7 3 Rh7+! Kxh7 4 Qxf8 Qg7 5 Ng5+ Kh6 6 Nxf7+",
+      "source_page": 318,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1187",
+      "players": "Listsitsin-Ragozin",
+      "raw_answer": "1 ♗h7+! ♚xh7 (Black’s cause isn’t helped by 1...♔h8 2 ♘g5) 2 ♕g5+! ♚g8 (after 2...hxg5 3 ♕h5+ ♚g8 4 ♕xf7+ ♚h7 5 ♕h5+ ♚g8 6 hxg5 Black must give up his queen to prevent mate with 7 g6 and 8 ♕h7#, while 2...♚g6 is swiftly mated by 3 h5+! ♚xg5 4 ♗c1#) 3 ♘xf7 ♕b8 4 ♘xh6+! gxh6 5 ♕g4+ ♚h8 6 ♕f7 1-0 Mate follows after 6...♕g8 7 ♕h5.",
+      "curated_answer": "1.Bh7+ Kxh7 2.Qg5+ Kg8 3.Nxf7 Qb8 4.Nxh6+ gxh6 5.Qg4+ Kh8 6.Qf7",
+      "source_page": 319,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1188",
+      "players": "Alekhine-Prat",
+      "raw_answer": "1 ♕h5+!! ♘xh5 2 fxe6+ ♚g6 3 ♗c2+ ♚g5 4 ♖f5+ ♚g6 (or 4...♚h4 5 ♖e4+ ♘f4 6 ♖exf4#) 5 ♗f6+ ♚g6 6 ♗g6+ ♚h4 7 ♖e4+ ♞f4 8 ♖xf4+ ♚h5 9 g3 1-0 There’s no defence to 10 ♖h4#.",
+      "curated_answer": "1.Qh5+ Nxh5 2.fxe6+ Kg6 3.Bc2+ Kg5 4.Rf5+ Kg6 5.Bf6+ Kg6 6.Bg6+ Kh4 7.Re4+ Nf4 8.Rxf4+ Kh5 9.g3",
+      "source_page": 319,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1189",
+      "players": "Palliser-Davies",
+      "raw_answer": "1 ♘xd5! (1 point) 1...♕d8 (not the best defence, but in the case of 1...exd5 2 ♗xd7+ and 3 ♕xb7 Black would have been quickly destroyed) 2 ♕c3 and the rook on h8 dropped off.",
+      "curated_answer": "1.Nxd5 Qd8 2.Qc3",
+      "source_page": 319,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1190",
+      "players": "Bonilla Guzman-Michelmann",
+      "raw_answer": "1...fxg1♕+! 0-1 Black is a piece up with a crushing attack after 2 ♔e1 (the main point of this Albin trap is that 2 ♖xg1 ♗g4+ wins White’s queen) 2...♕h4+ 3 ♔d2 ♘c6 4 ♗c3 ♗g4. (1 point)",
+      "curated_answer": "1...fxg1=Q+",
+      "source_page": 319,
+      "answer_index": 4
+    },
+    {
+      "game_number": "1191",
+      "players": "Arluck-Benjamin",
+      "raw_answer": "1...♘xg2+! 2 ♔xg2 ♕xe3 3 fxe3 ♘f5 saw Black’s extra queen shortly prove decisive. (1 point)",
+      "curated_answer": "1...Nxg2+ 2.Kxg2 Qxe3 3.fxe3 Nf5",
+      "source_page": 319,
+      "answer_index": 5
+    },
+    {
+      "game_number": "1192",
+      "players": "Katte-Zweschper",
+      "raw_answer": "1...♘xe3! picks up two pawns after 2 fxe3 (or 2 ♕b3 ♘xf1 winning the exchange) 2...♕xe3+ and 3...♕xd3. (1 point)",
+      "curated_answer": "1...Nxe3 2.fxe3 Qxe3+",
+      "source_page": 319,
+      "answer_index": 6
+    },
+    {
+      "game_number": "1193",
+      "players": "Granados Gomez-Larino Nieto",
+      "raw_answer": "1 ♗xb7! (1 point) wins a pawn since the a-pawn queens after 1...♘xb7? 2 a6.",
+      "curated_answer": "1.Bxb7",
+      "source_page": 319,
+      "answer_index": 7
+    },
+    {
+      "game_number": "1194",
+      "players": "Navara-Ponomariov",
+      "raw_answer": "1 ♔e4! 1-0 (1 point) White just needs to avoid 1 ♔xf4?? because 1...♖xf5+! 2 ♔xf5 would be an embarrassing stalemate.",
+      "curated_answer": "1.Ke4",
+      "source_page": 319,
+      "answer_index": 8
+    },
+    {
+      "game_number": "1195",
+      "players": "Milman-Rukavina",
+      "raw_answer": "1 ♖xf4! 1-0 After 1...exf4 Black loses his queen to 2 ♕d4+ ♔f8 3 ♕h6+! ♔e8 4 ♗c6+. 1 point for 1 ♖xf4 and take a second if you saw as far as 4 ♗c6+.",
+      "curated_answer": "1.Rxf4",
+      "source_page": 319,
+      "answer_index": 9
+    },
+    {
+      "game_number": "1196",
+      "players": "Meier-Saltaev",
+      "raw_answer": "1 ♖c7+! ♔d4 2 ♖c5 1-0 The threat to capture on d5 wins a rook. (1 point)",
+      "curated_answer": "1.Rc7+ Kd4 2.Rc5",
+      "source_page": 319,
+      "answer_index": 10
+    },
+    {
+      "game_number": "1197",
+      "players": "Pashikian-Yegiazarian",
+      "raw_answer": "1...♛g1+! 2 ♔xg1 ♞c6 0-1 White’s queen is lost after 3 ♗xc6 ♛h1+. (2 points)",
+      "curated_answer": "1...Qg1+ 2 Kxg1 Nc6",
+      "source_page": 320,
+      "answer_index": 1
+    },
+    {
+      "game_number": "1198",
+      "players": "Portisch-Berger",
+      "raw_answer": "1 ♕xh7+! ♔xh7 2 ♖h5+ ♔g7 3 ♗e5+ f6 4 ♗g5! 1-0 The key sting in the tail. Black cannot satisfactorily defend g6. 3 points if you saw all the way through to 4 ♗g5.",
+      "curated_answer": "1 Qxh7+ Kxh7 2 Rh5+ Kg7 3 Be5+ f6 4 Bg5",
+      "source_page": 320,
+      "answer_index": 2
+    },
+    {
+      "game_number": "1199",
+      "players": "Sammalvuo-Smeets",
+      "raw_answer": "1 ♗d8!! ♞xd8 (it’s mate after 1...♜d7 2 ♖xg7+ ♜xg7 3 ♕g5+ ♔g6 4 ♖f6+ ♔h8 5 ♖h8#, while White wins further material in the event of 1...♝e8 2 ♖h2) 2 ♖xg7+! ♜xg7 3 ♕g5+ ♔f7 4 ♖h8 1-0 There’s no defence to 5 ♕f6#. 2 points for 1 ♗d8 and take a further two if you found 4 ♖h8.",
+      "curated_answer": "1 Bd8 Nxd8 2 Rxg7+ Rxg7 3 Qg5+ Kf7 4 Rh8",
+      "source_page": 320,
+      "answer_index": 3
+    },
+    {
+      "game_number": "1200",
+      "players": "Palliser-Dineley",
+      "raw_answer": "1 bxc3! ♛b2+ 2 ♗d2! (the star move preventing Black’s queen from escaping via c3) 2...♛xa1 3 ♕g5 g6 4 ♕f6! gxh5 5 ♕h6 ♛xa2+ 6 ♔e2! 1-0 Now it’s mate after 6...♛xe2+ 7 ♔xe2 ♝g3 h4+ 8 ♝h3, but White had to avoid 6 ♔g3? in view of 6...h4+! 7 ♔xh4 (or 7 ♔xh4 ♛e6) 7...♛xg2. Take two points for 1 bxc3 and a further two if you initially found 6 ♔e2.",
+      "curated_answer": "1 bxc3 Qb2+ 2 Bd2 Qxa1 3 Qg5 g6 4 Qf6 gxh5 5 Qh6 Qxa2+ 6 Ke2",
+      "source_page": 320,
+      "answer_index": 4
+    }
+  ]
+}

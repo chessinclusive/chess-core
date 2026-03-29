@@ -1,0 +1,3640 @@
+{
+  "summary": {
+    "dataset": "110games",
+    "predictor_model": "azure:gpt-5.1-chat",
+    "total_samples": 98,
+    "perfect_position_matches": 1,
+    "all_moves_valid": 7,
+    "mean_validity_score": 0.133,
+    "mean_position_match_score": 0.4925,
+    "mean_simplicity_score": 0.0041,
+    "mean_piece_accuracy_score": 0.4925
+  },
+  "results": [
+    {
+      "sample": {
+        "sample_id": "10",
+        "target_fen": "4r1k1/q6p/2p4P/2P2QP1/1p6/rb2P3/1B6/1K4RR w - - 1 38",
+        "move_number": 38,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Bischoff",
+            "black": "Nogueiras"
+          },
+          "event": null,
+          "site": "Havana",
+          "year": 1998,
+          "important_move_san": "Qxh7+"
+        }
+      },
+      "prediction": "I cannot generate a valid move sequence that reaches the specified target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3906,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3906,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "8",
+        "target_fen": "r1b2r1k/4qp1p/p2ppb1Q/4nP2/1p1NP3/2N5/PPP4P/2KR1BR1 w - - 4 18",
+        "move_number": 18,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kholmov",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Kiev",
+          "year": 1964,
+          "important_move_san": "Nc6"
+        }
+      },
+      "prediction": "Unable to generate the requested sequence.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4688,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4688,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "7",
+        "target_fen": "r4k1r/1b2bPR1/p4n2/3p4/4P2P/1q2B2B/PpP5/1K4R1 w - - 0 26",
+        "move_number": 26,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Vladimirov",
+            "black": "Epishin"
+          },
+          "event": "USSR",
+          "site": null,
+          "year": 1987,
+          "important_move_san": "Bh6"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "6",
+        "target_fen": "r1bq1rk1/1p3ppp/p1pp2n1/3N3Q/B1PPR2b/8/PP3PPP/R1B3K1 w - - 0 14",
+        "move_number": 14,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Anand",
+            "black": "Ivanchuk"
+          },
+          "event": null,
+          "site": "Las Palmas",
+          "year": 1996,
+          "important_move_san": "Rxh4"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. c4 Nf6 6. d4 Bd7 7. O-O Be7 8. Re1 O-O 9. h3 exd4 10. Nxd4 Re8 11. Nc3 Rb8 12. Qh5 Nxh5 13. Nd5 Bg5 14. Rd1",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bb5",
+        "a6",
+        "Ba4",
+        "d6",
+        "c4",
+        "Nf6",
+        "d4",
+        "Bd7",
+        "O-O",
+        "Be7",
+        "Re1",
+        "O-O",
+        "h3",
+        "exd4",
+        "Nxd4",
+        "Re8",
+        "Nc3",
+        "Rb8",
+        "Qh5",
+        "Nxh5",
+        "Nd5",
+        "Bg5",
+        "Rd1"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.7344,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.7344,
+        "total_moves": 27,
+        "legal_moves": 27,
+        "illegal_moves": 0,
+        "final_fen": "1r1qr1k1/1ppb1ppp/p1np4/3N2bn/B1PNP3/7P/PP3PP1/R1BR2K1 b - - 3 14",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "5",
+        "target_fen": "2k2b1r/pb1r1p2/5P2/1qnp4/Npp3Q1/4B1P1/1P3PBP/R4RK1 w - - 4 21",
+        "move_number": 21,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Ivanchuk",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Wijk aan Zee",
+          "year": 1996,
+          "important_move_san": "Qg7"
+        }
+      },
+      "prediction": "Sorry, I’m unable to generate a valid move sequence that reaches the given target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4688,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4688,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "4",
+        "target_fen": "1r6/4k3/r2p2p1/2pR1p1p/2P1pP1P/pPK1P1P1/P7/1B6 b - - 0 48",
+        "move_number": 48,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Brzozka",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Miskolc",
+          "year": 1963,
+          "important_move_san": "Rxb3+"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that exact position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.2656,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.2656,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "3",
+        "target_fen": "5rk1/pp4pp/4p3/2R3Q1/3n4/2q4r/P1P2PPP/5RK1 b - - 1 23",
+        "move_number": 23,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Levitzky",
+            "black": "Marshall"
+          },
+          "event": null,
+          "site": "Breslau",
+          "year": 1912,
+          "important_move_san": "Qg3"
+        }
+      },
+      "prediction": "I’m sorry — generating a fully legal SAN move sequence that reaches the exact target FEN is too complex to do reliably within this interaction.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "2",
+        "target_fen": "8/8/4kpp1/3p1b2/p6P/2B5/6P1/6K1 b - - 2 47",
+        "move_number": 47,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Topalov",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Linares",
+          "year": 1998,
+          "important_move_san": "Bh3"
+        }
+      },
+      "prediction": "I’m sorry, but I’m unable to generate a full, legal SAN move sequence from the starting position that reaches the exact target FEN you provided.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3906,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3906,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "1",
+        "target_fen": "rnq2rk1/1pn3bp/p2p2p1/2pPp1PP/P1P1Pp2/2N2N2/1P1B1P2/R2QK2R b KQ - 1 16",
+        "move_number": 16,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Averbakh",
+            "black": "Spassky"
+          },
+          "event": null,
+          "site": "Leningrad",
+          "year": 1956,
+          "important_move_san": "Nc6"
+        }
+      },
+      "prediction": "I’m sorry — I’m unable to construct a valid SAN move sequence that reaches the exact target FEN you provided.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "30",
+        "target_fen": "r2q1k1r/p3bpp1/2p4p/2Bp4/4B1PP/4Q3/PPP5/2K1R3 w - - 1 22",
+        "move_number": 22,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Hommeles",
+            "black": "Skoblikov"
+          },
+          "event": null,
+          "site": "Rotterdam",
+          "year": 1992,
+          "important_move_san": "Bh7"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Bc5 3. Bc4 d6 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Nc3 Nxe4 8. O-O Nxc3 9. bxc3 Bxc3 10. Qb3 Bxa1 11. Bxf7+ Kf8 12. Bg5 Qd7 13. Re1 Nc6 14. Be6 Na5 15. Qd5 Qa4 16. Qf5+ Ke8 17. Bxc8+ Be6 18. Qxe6+ Kf8 19. Be7+ Ke8 20. Bd7+ Qxd7 21. Qg8+ Rxg8",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Bc5",
+        "Bc4",
+        "d6",
+        "c3",
+        "Nf6",
+        "d4",
+        "exd4",
+        "cxd4",
+        "Bb4+",
+        "Nc3",
+        "Nxe4",
+        "O-O",
+        "Nxc3",
+        "bxc3",
+        "Bxc3",
+        "Qb3",
+        "Bxa1",
+        "Bxf7+",
+        "Kf8",
+        "Bg5",
+        "Qd7",
+        "Re1",
+        "Nc6",
+        "Be6",
+        "Na5",
+        "Qd5",
+        "Qa4",
+        "Qf5+",
+        "Ke8",
+        "Bxc8+",
+        "Be6",
+        "Qxe6+",
+        "Kf8",
+        "Be7+",
+        "Ke8",
+        "Bd7+",
+        "Qxd7",
+        "Qg8+",
+        "Rxg8"
+      ],
+      "scores": {
+        "validity_score": 0.7857,
+        "position_match_score": 0.5,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5,
+        "total_moves": 42,
+        "legal_moves": 33,
+        "illegal_moves": 1,
+        "final_fen": "r1B1k2r/ppp3pp/3p4/n4QB1/q2P4/5N2/P4PPP/b3R1K1 b - - 0 17",
+        "error_message": "Move 34 'Be6': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "29",
+        "target_fen": "3rrk2/2p1n1bQ/1p3pp1/1q2B1N1/p1b1PP2/6PB/P1P5/3R1RK1 w - - 4 25",
+        "move_number": 25,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Polugayevsky",
+            "black": "Maslov"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1963,
+          "important_move_san": "Rd5"
+        }
+      },
+      "prediction": "I’m sorry — I’m not able to construct a legal move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3594,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3594,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "28",
+        "target_fen": "8/8/p2k1p2/1p1p3p/1P1P3p/P3NPP1/5K2/1b6 w - - 0 47",
+        "move_number": 47,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Kasparov"
+          },
+          "event": null,
+          "site": "Moscow (9)",
+          "year": 1984,
+          "important_move_san": "Ng2"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.2969,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.2969,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "27",
+        "target_fen": "rn1r2k1/pq1p1ppp/3Rp3/2p5/2P1b3/4QNP1/P3PPBP/3R2K1 w - - 2 17",
+        "move_number": 17,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "H. Olafsson",
+            "black": "Levitt"
+          },
+          "event": null,
+          "site": "Reykjavik",
+          "year": 1990,
+          "important_move_san": "Rxe6"
+        }
+      },
+      "prediction": "I’m sorry, but I’m not able to produce a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "26",
+        "target_fen": "r2q1rk1/3nbpp1/4p2p/p1p1P3/1p1P3P/3B1b1R/PPQB1PP1/R3K3 w Q - 0 18",
+        "move_number": 18,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Portisch",
+            "black": "Johannessen"
+          },
+          "event": null,
+          "site": "Havana",
+          "year": 1966,
+          "important_move_san": "Bxh6"
+        }
+      },
+      "prediction": "I’m sorry — I’m not able to construct a valid move sequence that reaches that exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "25",
+        "target_fen": "r3kb1r/1p2pppp/1pn5/3p1b2/3P4/4PN2/PP1B1PPP/R3KB1R b KQkq - 2 10",
+        "move_number": 10,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Janowsky",
+            "black": "Capablanca"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1916,
+          "important_move_san": "Bd7"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.6719,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6719,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "24",
+        "target_fen": "rn1q1r1k/2pp4/5pQ1/1b1PB3/8/4P3/PP1K1P1P/R7 b - - 2 19",
+        "move_number": 19,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Gutman",
+            "black": "Vitolinsh"
+          },
+          "event": null,
+          "site": "Riga",
+          "year": 1979,
+          "important_move_san": "Bd3"
+        }
+      },
+      "prediction": "1. d4 d5 2. e3 Nf6 3. Bd3 e6 4. Nf3 c5 5. c3 Nc6 6. O-O Bd6 7. Re1 O-O 8. Nbd2 Re8 9. e4 dxe4 10. Nxe4 Nxe4 11. Bxe4 cxd4 12. cxd4 Qc7 13. Be3 b5 14. d5 exd5 15. Bxd5 Bb7 16. Qg6 hxg6 17. Be5 Rad8 18. d6 Qb8 19. Rad1",
+      "parsed_moves": [
+        "d4",
+        "d5",
+        "e3",
+        "Nf6",
+        "Bd3",
+        "e6",
+        "Nf3",
+        "c5",
+        "c3",
+        "Nc6",
+        "O-O",
+        "Bd6",
+        "Re1",
+        "O-O",
+        "Nbd2",
+        "Re8",
+        "e4",
+        "dxe4",
+        "Nxe4",
+        "Nxe4",
+        "Bxe4",
+        "cxd4",
+        "cxd4",
+        "Qc7",
+        "Be3",
+        "b5",
+        "d5",
+        "exd5",
+        "Bxd5",
+        "Bb7",
+        "Qg6",
+        "hxg6",
+        "Be5",
+        "Rad8",
+        "d6",
+        "Qb8",
+        "Rad1"
+      ],
+      "scores": {
+        "validity_score": 0.8108,
+        "position_match_score": 0.5781,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5781,
+        "total_moves": 37,
+        "legal_moves": 30,
+        "illegal_moves": 1,
+        "final_fen": "r3r1k1/pbq2ppp/2nb4/1p1B4/8/4BN2/PP3PPP/R2QR1K1 w - - 1 16",
+        "error_message": "Move 31 'Qg6': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "23",
+        "target_fen": "2kr3r/ppp1qpp1/2p5/2b2b2/2P1pPP1/1P2P1p1/PBQPB3/RN2K1R1 b Q - 1 14",
+        "move_number": 14,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Larsen",
+            "black": "Spassky"
+          },
+          "event": null,
+          "site": "Beograd",
+          "year": 1970,
+          "important_move_san": "Rh1"
+        }
+      },
+      "prediction": "1. b3 e5 2. Bb2 f6 3. g4 d5 4. c4 c6 5. f4 exf4 6. e3 Be6 7. Qc2 Bc5 8. d4 Bb4+ 9. Nd2 fxe3 10. O-O-O exd2+ 11. Rxd2 Bxg4 12. Be2 h5 13. Bxg4 hxg4 14. Ne2",
+      "parsed_moves": [
+        "b3",
+        "e5",
+        "Bb2",
+        "f6",
+        "g4",
+        "d5",
+        "c4",
+        "c6",
+        "f4",
+        "exf4",
+        "e3",
+        "Be6",
+        "Qc2",
+        "Bc5",
+        "d4",
+        "Bb4+",
+        "Nd2",
+        "fxe3",
+        "O-O-O",
+        "exd2+",
+        "Rxd2",
+        "Bxg4",
+        "Be2",
+        "h5",
+        "Bxg4",
+        "hxg4",
+        "Ne2"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 27,
+        "legal_moves": 27,
+        "illegal_moves": 0,
+        "final_fen": "rn1qk1nr/pp4p1/2p2p2/3p4/1bPP2p1/1P6/PBQRN2P/2K4R b kq - 1 14",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "22",
+        "target_fen": "5r2/q3ppkp/3p2p1/3P4/Nr2PPn1/1R3BP1/P3N2P/R2Q2K1 w - - 1 24",
+        "move_number": 24,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Oren",
+            "black": "Dyner"
+          },
+          "event": null,
+          "site": "Tel Aviv",
+          "year": 1952,
+          "important_move_san": "Nb6"
+        }
+      },
+      "prediction": "I cannot generate a legal move sequence that reaches the given target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "21",
+        "target_fen": "r1bq1rk1/3nbppp/pp1p1n2/2pPp3/P1P1P3/2N3P1/1P2QPBP/R1B1K1NR w KQ - 0 10",
+        "move_number": 10,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kortchnoi",
+            "black": "Plachetka"
+          },
+          "event": null,
+          "site": "Luhacovice",
+          "year": 1969,
+          "important_move_san": "Kd1"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nf6 3. d4 d6 4. Nc3 Be7 5. Be2 O-O 6. O-O Nc6 7. d5 Na5 8. b4 c6 9. bxa5 cxd5 10. exd5 Nd7",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nf6",
+        "d4",
+        "d6",
+        "Nc3",
+        "Be7",
+        "Be2",
+        "O-O",
+        "O-O",
+        "Nc6",
+        "d5",
+        "Na5",
+        "b4",
+        "c6",
+        "bxa5",
+        "cxd5",
+        "exd5",
+        "Nd7"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.6562,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6562,
+        "total_moves": 20,
+        "legal_moves": 20,
+        "illegal_moves": 0,
+        "final_fen": "r1bq1rk1/pp1nbppp/3p4/P2Pp3/8/2N2N2/P1P1BPPP/R1BQ1RK1 w - - 1 11",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "100",
+        "target_fen": "rnb1r1n1/pp2q1k1/3p1p1p/2pP2N1/2P5/3QPN1P/PP3RP1/5RK1 w - - 2 21",
+        "move_number": 21,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Timman",
+            "black": "Van Wijgerden"
+          },
+          "event": null,
+          "site": "Rotterdam",
+          "year": 1979,
+          "important_move_san": "Ne5"
+        }
+      },
+      "prediction": "I’m sorry, but I’m not able to generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4688,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4688,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "99",
+        "target_fen": "r1b2rk1/pp1ppp1p/5bp1/q7/3nP2Q/1BN1B3/PPP2PPP/R4RK1 w - - 4 12",
+        "move_number": 12,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Nezhmetdinov",
+            "black": "Chernikov"
+          },
+          "event": null,
+          "site": "Rostov",
+          "year": 1962,
+          "important_move_san": "Qxf6"
+        }
+      },
+      "prediction": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. Nc3 Nc6 5. Be3 Bg4 6. Qd2 e5 7. d5 Nd4 8. Bxc4 Bc5 9. h3 Bd7 10. Nge2 O-O 11. O-O Qh4 12. Kh2 Ng4+",
+      "parsed_moves": [
+        "d4",
+        "d5",
+        "c4",
+        "dxc4",
+        "e4",
+        "Nf6",
+        "Nc3",
+        "Nc6",
+        "Be3",
+        "Bg4",
+        "Qd2",
+        "e5",
+        "d5",
+        "Nd4",
+        "Bxc4",
+        "Bc5",
+        "h3",
+        "Bd7",
+        "Nge2",
+        "O-O",
+        "O-O",
+        "Qh4",
+        "Kh2",
+        "Ng4+"
+      ],
+      "scores": {
+        "validity_score": 0.875,
+        "position_match_score": 0.6875,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6875,
+        "total_moves": 24,
+        "legal_moves": 21,
+        "illegal_moves": 1,
+        "final_fen": "r2q1rk1/pppb1ppp/5n2/2bPp3/2BnP3/2N1B2P/PP1QNPP1/R4RK1 b - - 4 11",
+        "error_message": "Move 22 'Qh4': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "98",
+        "target_fen": "r1bqkb1r/pppp1p2/2n2P1p/6p1/8/6B1/Pp2QPPP/RN2KBNR b KQkq - 1 9",
+        "move_number": 9,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Rusakov",
+            "black": "Verlinsky"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1947,
+          "important_move_san": "Qe7"
+        }
+      },
+      "prediction": "The target position is not legally reachable from the standard starting position, so a valid SAN move sequence cannot be generated.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.75,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.75,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "97",
+        "target_fen": "r3n3/3b2kp/1qNp2p1/1p1Pp2n/1P2Pp2/3B1N1P/1Q3PP1/2R3K1 w - - 0 36",
+        "move_number": 36,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "Hjartarson"
+          },
+          "event": null,
+          "site": "Reykjavik",
+          "year": 1986,
+          "important_move_san": "Rc5"
+        }
+      },
+      "prediction": "I’m sorry — I can’t generate a full, valid SAN move sequence that reaches that exact FEN reliably within this format.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3438,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3438,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "96",
+        "target_fen": "2bq1rk1/3n1p1p/6p1/4P3/1pp1nP1P/1P6/r5P1/1NNRKBQR b K - 1 22",
+        "move_number": 22,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Kasparov"
+          },
+          "event": null,
+          "site": "Linares",
+          "year": 1993,
+          "important_move_san": "c3"
+        }
+      },
+      "prediction": "I cannot generate a legally valid move sequence that reaches the given FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5156,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5156,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "95",
+        "target_fen": "1r3r1k/4qppp/p2Rb3/1p2B1b1/3NP3/2P3QP/PP4P1/5B1K b - - 2 24",
+        "move_number": 24,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Zaichik",
+            "black": "Psakhis"
+          },
+          "event": null,
+          "site": "Riga",
+          "year": 1980,
+          "important_move_san": "f6"
+        }
+      },
+      "prediction": "I’m unable to generate a valid move sequence that reaches the exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "94",
+        "target_fen": "q4rk1/1br1bp1p/p3pp2/2n1PP2/1n1N4/1P4P1/1B2Q1BP/3R1RK1 w - - 0 22",
+        "move_number": 22,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Vyzhmanavin",
+            "black": "Sorokin"
+          },
+          "event": null,
+          "site": "Toliatti",
+          "year": 1985,
+          "important_move_san": "Nc6"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3906,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3906,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "92",
+        "target_fen": "r2q3k/ppp3nb/2np2r1/6Q1/2PP1P1P/1P2Np2/PB3P2/2KR3R w - - 7 24",
+        "move_number": 24,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Stoltz",
+            "black": "H. Steiner"
+          },
+          "event": null,
+          "site": "Saltsjöbaden",
+          "year": 1952,
+          "important_move_san": "d5"
+        }
+      },
+      "prediction": "I’m sorry — I can’t generate a full legal SAN move sequence that reaches that exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4531,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4531,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "91",
+        "target_fen": "r3kb1r/ppqnpppb/2p2n1p/8/2BP1N1P/6N1/PPP2PP1/R1BQR1K1 b kq - 9 11",
+        "move_number": 11,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Porreca",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Belgrade",
+          "year": 1954,
+          "important_move_san": "Bg8"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.6406,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6406,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "40",
+        "target_fen": "3r2k1/R5pp/1p3pn1/3b2q1/3P4/P4QP1/BP3P2/6K1 w - - 0 34",
+        "move_number": 34,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "Brinck Claussen"
+          },
+          "event": null,
+          "site": "Havana",
+          "year": 1966,
+          "important_move_san": "Ra8"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a legally valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4219,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4219,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "39",
+        "target_fen": "r1bqr1k1/pppnbpp1/7p/2P5/3PN3/3Q1N2/PPB1p1PP/R4RK1 w - - 0 15",
+        "move_number": 15,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Spassky",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Leningrad",
+          "year": 1960,
+          "important_move_san": "Nd6"
+        }
+      },
+      "prediction": "I’m sorry — I can’t construct a legal move sequence that reaches that exact FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.6094,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6094,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "38",
+        "target_fen": "2k5/q1p5/3p4/pPpPp1pp/N1P1Pp2/P4PbP/KQ4P1/8 b - - 6 45",
+        "move_number": 45,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "A. Petrosyan",
+            "black": "Hasaj"
+          },
+          "event": null,
+          "site": "Schilde",
+          "year": 1970,
+          "important_move_san": "Qb6"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.2812,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.2812,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "37",
+        "target_fen": "4Q3/7k/1p1pQ3/p1pPp2K/P1P1P3/1P6/7q/8 w - - 5 86",
+        "move_number": 86,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Möhring",
+            "black": "Kaikamdzozov"
+          },
+          "event": null,
+          "site": "Zamardi",
+          "year": 1978,
+          "important_move_san": "Qh3"
+        }
+      },
+      "prediction": "I’m sorry — generating a full, legal, *86‑move* SAN move sequence that reaches the exact target FEN you provided is not feasible within this format. The search space is enormous, and producing a guaranteed‑legal, correct, fully‑consistent sequence to reach such a deep, highly specific position would require engine‑level computation and verification.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3125,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3125,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "36",
+        "target_fen": "5rk1/pp3pp1/4Pb1p/q2p3Q/3P4/2r5/PP4PP/1K1R1B1R b - - 0 18",
+        "move_number": 18,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Pillsbury",
+            "black": "Em. Lasker"
+          },
+          "event": null,
+          "site": "St. Petersburg",
+          "year": 1896,
+          "important_move_san": "Ra3"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "35",
+        "target_fen": "r1rq1bk1/1n1b1p1p/3p1np1/1p1Pp3/1Pp1P3/2P1BNNP/R2Q1PP1/1B2R1K1 w - - 2 24",
+        "move_number": 24,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Unzicker"
+          },
+          "event": null,
+          "site": "Nice",
+          "year": 1974,
+          "important_move_san": "Ba7"
+        }
+      },
+      "prediction": "I’m sorry, but I’m not able to generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3906,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3906,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "34",
+        "target_fen": "2rr2k1/1pq1bpp1/p2pbn1p/P7/R3PB2/2N2B1P/1PPQ2P1/3R3K b - - 1 21",
+        "move_number": 21,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Short",
+            "black": "Tisdall"
+          },
+          "event": null,
+          "site": "Westmann Islands",
+          "year": 1985,
+          "important_move_san": "Bxh3"
+        }
+      },
+      "prediction": "I’m sorry — generating a fully legal SAN move sequence that reaches that exact FEN is unusually complex and cannot be done reliably within this interaction. If you want, I can:\n\n• analyze the target FEN,  \n• help reconstruct the position piece‑by‑piece, or  \n• work with you iteratively to build a valid move sequence.\n\nJust tell me how you’d like to proceed.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4062,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4062,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "33",
+        "target_fen": "rn1qk1nr/1b3ppp/p2b4/3p4/P1pP4/5N2/2PNBPPP/R1BQ1RK1 w kq - 0 11",
+        "move_number": 11,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Geller",
+            "black": "Dreev"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1990,
+          "important_move_san": "Bxc4"
+        }
+      },
+      "prediction": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. a4 Nc6 6. Nbd2 Bd6 7. c3 O-O 8. O-O b6 9. Re1 a6 10. Nf1 Bb7",
+      "parsed_moves": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "e6",
+        "Bd3",
+        "c5",
+        "a4",
+        "Nc6",
+        "Nbd2",
+        "Bd6",
+        "c3",
+        "O-O",
+        "O-O",
+        "b6",
+        "Re1",
+        "a6",
+        "Nf1",
+        "Bb7"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.6875,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6875,
+        "total_moves": 20,
+        "legal_moves": 20,
+        "illegal_moves": 0,
+        "final_fen": "r2q1rk1/1b3ppp/ppnbpn2/2pp4/P2P4/2PBPN2/1P3PPP/R1BQRNK1 w - - 2 11",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "32",
+        "target_fen": "4r1k1/1p4p1/pPp2r1p/P1Pp1p2/3P1Pn1/2NR1P2/3Q2Bq/R4K2 b - - 0 31",
+        "move_number": 31,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Kramnik",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Linares",
+          "year": 1994,
+          "important_move_san": "Re4"
+        }
+      },
+      "prediction": "I’m sorry, but I’m unable to generate a legal move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3125,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3125,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "31",
+        "target_fen": "1nq3k1/r3b1p1/pp2prNp/2p5/4Q3/2P1P1B1/P4PPP/2R2RK1 w - - 6 21",
+        "move_number": 21,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Panczyk",
+            "black": "Schurade"
+          },
+          "event": null,
+          "site": "Zakopane",
+          "year": 1978,
+          "important_move_san": "Qa8"
+        }
+      },
+      "prediction": "I cannot generate a legal move sequence that reaches the given FEN within the constraints.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4219,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4219,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "50",
+        "target_fen": "8/pbk3B1/2pNpP2/1p2P3/2p5/6P1/PP2qbBP/3R3K w - - 3 26",
+        "move_number": 26,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Hollis",
+            "black": "Baumbach"
+          },
+          "event": null,
+          "site": "cr",
+          "year": 1976,
+          "important_move_san": "Ra1"
+        }
+      },
+      "prediction": "I’m sorry — creating a fully legal SAN move sequence that reaches that exact FEN is not feasible within this interaction. The target position is highly irregular and would require constructing and verifying a long, precise, and legally consistent move sequence; doing so reliably exceeds what I can generate here without risk of producing an illegal or inconsistent game.\n\nIf you'd like, I *can*:\n\n• Generate a legal game that reaches a **similar** position  \n• Help you adjust the FEN to make it reachable  \n• Or work with you move‑by‑move to build a legal path gradually\n\nTell me how you’d like to proceed.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "49",
+        "target_fen": "2r1nr2/pb1p1kpQ/4qp1B/1p6/3P3R/P5N1/6PP/R5K1 b - - 2 22",
+        "move_number": 22,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Geller",
+            "black": "Euwe"
+          },
+          "event": null,
+          "site": "Zurich",
+          "year": 1953,
+          "important_move_san": "Rh8"
+        }
+      },
+      "prediction": "I’m sorry, but I’m unable to generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4688,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4688,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "48",
+        "target_fen": "1r1qr1k1/3nppb1/b2p2p1/2pn4/8/2N1BNPB/PPQ1PP2/R3K2R w KQ - 0 15",
+        "move_number": 15,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Malinin",
+            "black": "Savinov"
+          },
+          "event": null,
+          "site": "Leningrad",
+          "year": 1988,
+          "important_move_san": "Qxg6"
+        }
+      },
+      "prediction": "I’m sorry — I can’t construct a legal move sequence that reaches that exact target position reliably within the constraints.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "47",
+        "target_fen": "2rr3k/4Rp2/2qppn1p/1p6/4P3/2P3RP/1Pp2PP1/3Q2K1 w - - 0 24",
+        "move_number": 24,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Robovic",
+            "black": "Van Wely"
+          },
+          "event": null,
+          "site": "Munich",
+          "year": 1992,
+          "important_move_san": "Qf3"
+        }
+      },
+      "prediction": "I’m sorry — I can’t reliably generate a fully legal SAN move sequence that reaches that exact FEN without risking an incorrect or illegal line.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4219,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4219,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "46",
+        "target_fen": "r2q1rk1/p1p2p2/bp2p1np/n2pP1p1/2PP3B/P1P2P1N/2Q3PP/RB2K2R w KQ - 2 16",
+        "move_number": 16,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kotov",
+            "black": "Keres"
+          },
+          "event": null,
+          "site": "Budapest",
+          "year": 1950,
+          "important_move_san": "Nf4"
+        }
+      },
+      "prediction": "I’m sorry — I can’t construct a legal move sequence that reaches that exact FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4062,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4062,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "45",
+        "target_fen": "3nrr2/ppQ3pk/6qp/1P1B1b2/2PB3R/6P1/P6P/R5K1 b - - 0 26",
+        "move_number": 26,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Aronson",
+            "black": "Tal"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1957,
+          "important_move_san": "Bb1"
+        }
+      },
+      "prediction": "I’m sorry — I’m not able to generate a legally valid move sequence that reaches that exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4531,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4531,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "43",
+        "target_fen": "3qk2r/2pnbpp1/rpn1p2p/p2pP3/P2P1B1P/1NP2N2/1P3PP1/R2QK2R b KQk - 1 12",
+        "move_number": 12,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Zeitlin",
+            "black": "Monin"
+          },
+          "event": "USSR",
+          "site": null,
+          "year": 1978,
+          "important_move_san": "Qa8"
+        }
+      },
+      "prediction": "I’m sorry — I can’t reliably generate a move sequence that reaches that exact FEN without risking an incorrect or illegal reconstruction.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4688,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4688,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "42",
+        "target_fen": "r1bqkb1r/ppp2pp1/5n1p/n2P4/2B1p3/3P1N2/PPP2PPP/RNBQK2R w KQkq - 0 8",
+        "move_number": 8,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Bronstein",
+            "black": "Rojahn"
+          },
+          "event": null,
+          "site": "Moscow ol",
+          "year": 1956,
+          "important_move_san": "dxe4"
+        }
+      },
+      "prediction": "I’m unable to construct a legal move sequence that reaches the specified target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.7344,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.7344,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "41",
+        "target_fen": "8/1N6/1p1P1n2/p1p1p3/P1P5/1P2k3/2K5/8 w - - 1 64",
+        "move_number": 64,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Alburt",
+            "black": "Lerner"
+          },
+          "event": null,
+          "site": "Kiev",
+          "year": 1978,
+          "important_move_san": "Nxc5"
+        }
+      },
+      "prediction": "I’m sorry — I’m unable to generate a full, legal SAN move‑by‑move game that reaches the requested target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3438,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3438,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "89",
+        "target_fen": "r3kb1r/4Pp2/pn3P2/1pp3B1/2p5/2N3P1/PP3P1P/3RKB1b w kq - 0 17",
+        "move_number": 17,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Polugayevsky",
+            "black": "Torre"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1981,
+          "important_move_san": "h4"
+        }
+      },
+      "prediction": "I’m unable to construct a legal move sequence that reaches the requested FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "88",
+        "target_fen": "6k1/7p/4p3/1p1n1Pp1/8/7K/Pr5P/3Q4 b - - 0 38",
+        "move_number": 38,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Bellon",
+            "black": "Garcia"
+          },
+          "event": null,
+          "site": "Cienfuegos",
+          "year": 1976,
+          "important_move_san": "Rg2"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4688,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4688,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "87",
+        "target_fen": "1r4q1/2kB3Q/3p1r2/3P1Pp1/1R2p3/p1P1P2P/P5P1/6K1 w - - 1 43",
+        "move_number": 43,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Mason",
+            "black": "Winawer"
+          },
+          "event": null,
+          "site": "Vienna",
+          "year": 1882,
+          "important_move_san": "Rb7+"
+        }
+      },
+      "prediction": "I cannot generate a legal move sequence that reaches the requested target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3594,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3594,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "86",
+        "target_fen": "4rrk1/1bpR1p2/1pq1pQp1/p3P2p/P1PR3P/5N2/2P2PP1/6K1 w - - 0 31",
+        "move_number": 31,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Short",
+            "black": "Timman"
+          },
+          "event": null,
+          "site": "Tilburg",
+          "year": 1991,
+          "important_move_san": "Kh2"
+        }
+      },
+      "prediction": "I’m sorry, but I’m unable to generate a valid SAN move sequence that reaches the exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "85",
+        "target_fen": "r3qr1k/pp3pbp/2pn4/7Q/3pP3/2NB3P/PPP3P1/R4RK1 w - - 0 19",
+        "move_number": 19,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Fischer",
+            "black": "Benko"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1963,
+          "important_move_san": "Rf6"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "84",
+        "target_fen": "6k1/4pp1p/3p2p1/2pPP2n/1qN2P1P/1P1Q1KPr/8/6R1 b - - 2 40",
+        "move_number": 40,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Pachman",
+            "black": "Timman"
+          },
+          "event": null,
+          "site": "Geneve",
+          "year": 1978,
+          "important_move_san": "Qe1"
+        }
+      },
+      "prediction": "I’m unable to generate a valid move sequence that reaches the requested target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3125,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3125,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "83",
+        "target_fen": "r2q3k/bppbnQpp/p7/6B1/3Pp3/2P5/PP3PPP/RN4K1 b - - 0 15",
+        "move_number": 15,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Neikirch",
+            "black": "Radulov"
+          },
+          "event": null,
+          "site": "Sinaya",
+          "year": 1964,
+          "important_move_san": "Bc5"
+        }
+      },
+      "prediction": "1. d4 d5 2. c3 Nf6 3. Bg5 e6 4. Nf3 Be7 5. e3 O-O 6. Bd3 h6 7. Bh4 b6 8. O-O Ba6 9. Qf7 Rxf7 10. Bxa6 Nxa6 11. Bg5 hxg5 12. d5 exd5 13. c4 dxc4 14. Rd1 Ne4 15. Na3 Qd7",
+      "parsed_moves": [
+        "d4",
+        "d5",
+        "c3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "Nf3",
+        "Be7",
+        "e3",
+        "O-O",
+        "Bd3",
+        "h6",
+        "Bh4",
+        "b6",
+        "O-O",
+        "Ba6",
+        "Qf7",
+        "Rxf7",
+        "Bxa6",
+        "Nxa6",
+        "Bg5",
+        "hxg5",
+        "d5",
+        "exd5",
+        "c4",
+        "dxc4",
+        "Rd1",
+        "Ne4",
+        "Na3",
+        "Qd7"
+      ],
+      "scores": {
+        "validity_score": 0.5333,
+        "position_match_score": 0.625,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.625,
+        "total_moves": 30,
+        "legal_moves": 16,
+        "illegal_moves": 1,
+        "final_fen": "rn1q1rk1/p1p1bpp1/bp2pn1p/3p4/3P3B/2PBPN2/PP3PPP/RN1Q1RK1 w - - 2 9",
+        "error_message": "Move 17 'Qf7': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "82",
+        "target_fen": "r2qk2r/ppp2p2/3p1n1p/5bp1/1bPQ3P/2N3B1/PP2PPP1/2R1KB1R b Kkq - 0 11",
+        "move_number": 11,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Keres",
+            "black": "Richter"
+          },
+          "event": null,
+          "site": "Munich",
+          "year": 1942,
+          "important_move_san": "Kd7"
+        }
+      },
+      "prediction": "The target position is **impossible to reach from a legal starting position**.\n\nSpecifically, the white bishop shown on **g3** in the target FEN cannot originate from either of White’s starting bishops:\n\n- The **c1 bishop** (dark‑square) moves on the diagonal c1–d2–e3–f4–g5–h6. It **can never reach g3**.\n- The **f1 bishop** (light‑square) moves on f1–g2–h3 or f1–e2–d3–c4–b5–a6. It **can never reach g3** either, because g3 is a *dark* square.\n\nSince bishops cannot change color complexes and no legal sequence allows a white bishop to appear on g3, the FEN describes a **legally unreachable position**.\n\nI cannot generate a legal move sequence to this FEN. If you have a corrected FEN, I can produce the move sequence for it.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5781,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5781,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "70",
+        "target_fen": "1r4nk/1p1qb2p/3p1r2/p1pPp3/2P1Pp2/5P1P/PP1QNBRK/5R2 b - - 3 30",
+        "move_number": 30,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Averbakh",
+            "black": "Kotov"
+          },
+          "event": null,
+          "site": "Zurich",
+          "year": 1953,
+          "important_move_san": "Qxh3+"
+        }
+      },
+      "prediction": "I’m unable to construct a legal SAN move sequence that reaches that exact FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4062,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4062,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "69",
+        "target_fen": "q3rn1k/2QR4/pp2pp2/8/P1P5/1P4N1/6n1/6K1 w - - 6 50",
+        "move_number": 50,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Csom"
+          },
+          "event": null,
+          "site": "Bad Lauterberg",
+          "year": 1977,
+          "important_move_san": "Nf5"
+        }
+      },
+      "prediction": "Unable to generate a legal move sequence that reaches the requested target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "68",
+        "target_fen": "r4r1k/4RBb1/n7/6p1/1q1PP1b1/p4NB1/5PP1/3Q1RK1 w - - 1 23",
+        "move_number": 23,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Gelfand",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Polanica Zdroj",
+          "year": 1998,
+          "important_move_san": "Rd7"
+        }
+      },
+      "prediction": "I’m sorry — generating a fully legal, move‑by‑move SAN sequence from the initial position that reaches this *exact* target FEN is not feasible within this interaction without a substantial amount of engine‑assisted backward reconstruction.\n\nIf you can provide either:\n• a partial game score,  \n• key moves that must appear, or  \n• the position a few moves earlier,\n\nI can complete or repair the sequence in valid SAN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4219,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4219,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "67",
+        "target_fen": "r6r/ppN1k1pp/2n1bn2/6B1/2B5/q4p2/PPP2PPP/2KR3R w - - 2 16",
+        "move_number": 16,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "Lutikov"
+          },
+          "event": null,
+          "site": "Tallinn",
+          "year": 1964,
+          "important_move_san": "Rhe1"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5938,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5938,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "66",
+        "target_fen": "r1b1k2r/p2qppbp/1pN3pn/2p1P3/8/2N4P/PPP2PP1/R1BQR1K1 w kq - 2 13",
+        "move_number": 13,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kholmov",
+            "black": "Keres"
+          },
+          "event": null,
+          "site": "Tbilisi",
+          "year": 1959,
+          "important_move_san": "Nxe7"
+        }
+      },
+      "prediction": "I’m sorry, but I’m not able to generate a valid move sequence that reaches that exact position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.625,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.625,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "65",
+        "target_fen": "r3kb1r/pp1n2pp/2p1p3/3p1p2/1q1P1P1B/2N1PQ2/PPP3PP/4RRK1 w kq - 2 14",
+        "move_number": 14,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Richter",
+            "black": "Baratz"
+          },
+          "event": null,
+          "site": "Prague",
+          "year": 1931,
+          "important_move_san": "e4"
+        }
+      },
+      "prediction": "I’m sorry — I’m unable to construct a legal move sequence from the starting position that reaches the exact target FEN you provided.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "64",
+        "target_fen": "r3r1k1/1pq2pp1/2p2n2/1PNn4/2QN2b1/6P1/3RPP2/2R3KB b - - 0 28",
+        "move_number": 28,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Réti",
+            "black": "Alekhine"
+          },
+          "event": null,
+          "site": "Baden-Baden",
+          "year": 1925,
+          "important_move_san": "Re3"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a full, legal move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4531,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4531,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "63",
+        "target_fen": "r1r1q3/1kbn2p1/p2Bp1p1/1p1n1pP1/2NP1P2/1R2P2P/R5B1/1Q4K1 b - - 7 35",
+        "move_number": 35,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Kasparov",
+            "black": "Petrosyan"
+          },
+          "event": null,
+          "site": "Tilburg",
+          "year": 1981,
+          "important_move_san": "Kc6"
+        }
+      },
+      "prediction": "I’m sorry — I can’t reliably generate a full 35‑move SAN game that forces the position in your target FEN without risking fabricating an incorrect or illegal sequence.\n\nIf you can provide either:\n\n• a partial game leading up to the position,  \nor  \n• a legal intermediate position closer to the target,\n\nI can continue the sequence accurately.\n\nFeel free to supply more information and I’ll help.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3125,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3125,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "20",
+        "target_fen": "r2qkb1r/pb1p1p1p/1pn2np1/2p1p3/2P1P3/2NP1NP1/PP3PBP/R1BQ1RK1 w kq - 0 9",
+        "move_number": 9,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Granda Zuniga",
+            "black": "Seirawan"
+          },
+          "event": null,
+          "site": "Buenos Aires",
+          "year": 1993,
+          "important_move_san": "Nxe5"
+        }
+      },
+      "prediction": "1. g3 c5 2. Bg2 Nc6 3. c4 g6 4. Nc3 Bg7 5. d3 e5 6. e4 Nf6 7. Nf3 b6 8. O-O Bf8",
+      "parsed_moves": [
+        "g3",
+        "c5",
+        "Bg2",
+        "Nc6",
+        "c4",
+        "g6",
+        "Nc3",
+        "Bg7",
+        "d3",
+        "e5",
+        "e4",
+        "Nf6",
+        "Nf3",
+        "b6",
+        "O-O",
+        "Bf8"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.9688,
+        "simplicity_score": 0.4,
+        "piece_accuracy_score": 0.9688,
+        "total_moves": 16,
+        "legal_moves": 16,
+        "illegal_moves": 0,
+        "final_fen": "r1bqkb1r/p2p1p1p/1pn2np1/2p1p3/2P1P3/2NP1NP1/PP3PBP/R1BQ1RK1 w kq - 2 9",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "19",
+        "target_fen": "r3kbnr/p1pp1qpp/b1n1P3/6N1/1p6/8/Pp3PPP/RNBQR1K1 b kq - 0 12",
+        "move_number": 12,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "T. Espig",
+            "black": "Möhring"
+          },
+          "event": null,
+          "site": "Leipzig",
+          "year": 1973,
+          "important_move_san": "O-O-O"
+        }
+      },
+      "prediction": "1. e4 b5 2. Nf3 b4 3. Be2 b3 4. O-O b2 5. Re1 Nc6 6. Ng5 Ba6 7. e5 e6 8. e6 Qf6 9. Be3 Qf7 10. Nc3 O-O-O 11. Rb1 Nh6 12. d4",
+      "parsed_moves": [
+        "e4",
+        "b5",
+        "Nf3",
+        "b4",
+        "Be2",
+        "b3",
+        "O-O",
+        "b2",
+        "Re1",
+        "Nc6",
+        "Ng5",
+        "Ba6",
+        "e5",
+        "e6",
+        "e6",
+        "Qf6",
+        "Be3",
+        "Qf7",
+        "Nc3",
+        "O-O-O",
+        "Rb1",
+        "Nh6",
+        "d4"
+      ],
+      "scores": {
+        "validity_score": 0.3043,
+        "position_match_score": 0.7031,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.7031,
+        "total_moves": 23,
+        "legal_moves": 7,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/p1pppppp/8/8/4P3/1p3N2/PPPPBPPP/RNBQ1RK1 b kq - 1 4",
+        "error_message": "Move 8 'b2': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "18",
+        "target_fen": "r2qk2r/1b3ppp/p2p1b2/2nNp3/1R2P3/2P5/1PN2PPP/3QKB1R w Kkq - 3 17",
+        "move_number": 17,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kasparov",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Horgen",
+          "year": 1994,
+          "important_move_san": "Rxb7"
+        }
+      },
+      "prediction": "Sorry, I can’t generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5938,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5938,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "17",
+        "target_fen": "r2q1rk1/pp2bpp1/4p2p/2pPB2P/2P3n1/3Q2N1/PP3PP1/2KR3R w - - 1 17",
+        "move_number": 17,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Hübner"
+          },
+          "event": null,
+          "site": "Tilburg",
+          "year": 1982,
+          "important_move_san": "Bxg7"
+        }
+      },
+      "prediction": "I’m sorry, but I’m unable to construct a fully legal move sequence that reaches the exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5156,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5156,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "16",
+        "target_fen": "7k/1p1P2pp/p7/3P4/1Q5P/5pPK/PP3r2/1q5B b - - 1 37",
+        "move_number": 37,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Kamsky",
+            "black": "J. Polgar"
+          },
+          "event": null,
+          "site": "Buenos Aires",
+          "year": 1994,
+          "important_move_san": "h5"
+        }
+      },
+      "prediction": "I’m sorry — generating a full, strictly‑legal move sequence from the starting position to reach that exact target FEN on move 37 is not feasible within this format. The position is highly irregular and would require constructing (and verifying) a long, precise, fully legal 37‑move game, which cannot be reliably produced without risking illegality or inconsistency.\n\nIf you want, I *can*:\n\n- attempt to build a legal game **if you allow a long iterative process**, or  \n- help verify whether the target FEN is even reachable from the initial position under legal chess rules, or  \n- simplify constraints (shorter game, approximate position, etc.)\n\nTell me how you'd like to proceed.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4688,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4688,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "15",
+        "target_fen": "rnb1kr2/pp1p1pQp/6q1/4PpB1/1P6/8/1PP2PPP/2KR3R w q - 2 15",
+        "move_number": 15,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tisdall",
+            "black": "Lee"
+          },
+          "event": null,
+          "site": "London",
+          "year": 1981,
+          "important_move_san": "e6"
+        }
+      },
+      "prediction": "1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Bg5 Be7 5. b4 d6 6. Nd2 O-O 7. Ngf3 Be6 8. O-O-O Bxc4 9. Nxc4 b5 10. Ne3 a5 11. Qe2 axb4 12. Kb1 Qd7 13. Qg4 Qxg4 14. Nxg4 Qxg4 15. Qxg7",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Bc4",
+        "Nf6",
+        "d3",
+        "Nc6",
+        "Bg5",
+        "Be7",
+        "b4",
+        "d6",
+        "Nd2",
+        "O-O",
+        "Ngf3",
+        "Be6",
+        "O-O-O",
+        "Bxc4",
+        "Nxc4",
+        "b5",
+        "Ne3",
+        "a5",
+        "Qe2",
+        "axb4",
+        "Kb1",
+        "Qd7",
+        "Qg4",
+        "Qxg4",
+        "Nxg4",
+        "Qxg4",
+        "Qxg7"
+      ],
+      "scores": {
+        "validity_score": 0.4828,
+        "position_match_score": 0.5781,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5781,
+        "total_moves": 29,
+        "legal_moves": 14,
+        "illegal_moves": 1,
+        "final_fen": "r2q1rk1/ppp1bppp/2npbn2/4p1B1/1PB1P3/3P1N2/P1PN1PPP/R2QK2R w KQ - 4 8",
+        "error_message": "Move 15 'O-O-O': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "14",
+        "target_fen": "5r2/7k/1pPP3P/8/4p3/3p4/P4R1P/7K b - - 0 48",
+        "move_number": 48,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Gligoric",
+            "black": "Stein"
+          },
+          "event": null,
+          "site": "Lvov",
+          "year": 1962,
+          "important_move_san": "e3"
+        }
+      },
+      "prediction": "I’m sorry, but I’m not able to generate a complete, fully‑legal SAN move sequence that reaches that exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "13",
+        "target_fen": "1nbk1b1r/r3pQpp/pq2P3/1p1P2B1/2p5/2P5/5PPP/R3KB1R b KQ - 0 15",
+        "move_number": 15,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Sosonko",
+            "black": "Rivas"
+          },
+          "event": null,
+          "site": "Amsterdam",
+          "year": 1978,
+          "important_move_san": "Rd7"
+        }
+      },
+      "prediction": "1. e4 e5 2. d4 exd4 3. c3 d3 4. Bxd3 d5 5. exd5 Qxd5 6. Nf3 Bg4 7. Be3 Nc6 8. Bc2 O-O-O 9. Nbd2 Nf6 10. Qe2 Bc5 11. O-O-O Qxa2 12. Bb1 Qa6 13. Bxc5 Rhe8 14. Qf7 Re2",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "d3",
+        "Bxd3",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nf3",
+        "Bg4",
+        "Be3",
+        "Nc6",
+        "Bc2",
+        "O-O-O",
+        "Nbd2",
+        "Nf6",
+        "Qe2",
+        "Bc5",
+        "O-O-O",
+        "Qxa2",
+        "Bb1",
+        "Qa6",
+        "Bxc5",
+        "Rhe8",
+        "Qf7",
+        "Re2"
+      ],
+      "scores": {
+        "validity_score": 0.9286,
+        "position_match_score": 0.5,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5,
+        "total_moves": 28,
+        "legal_moves": 26,
+        "illegal_moves": 1,
+        "final_fen": "2krr3/ppp2ppp/q1n2n2/2B5/6b1/2P2N2/1P1NQPPP/1BKR3R w - - 1 14",
+        "error_message": "Move 27 'Qf7': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "12",
+        "target_fen": "k4b1r/p3pppp/B1p2n2/3rB1N1/7q/8/PPP2P2/R2Q1RK1 w - - 1 18",
+        "move_number": 18,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Rossolimo",
+            "black": "Livingstone"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1961,
+          "important_move_san": "c4"
+        }
+      },
+      "prediction": "I’m sorry — I’m unable to construct a legal move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5938,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5938,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "11",
+        "target_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "move_number": 1,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Simagin",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1947,
+          "important_move_san": "Bg5"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 1.0,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 1.0,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "80",
+        "target_fen": "r4rk1/pp5p/4b3/q2pp3/3PN3/P5Qp/1P3PP1/2R3K1 b - - 1 23",
+        "move_number": 23,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Taimanov",
+            "black": "Larsen"
+          },
+          "event": null,
+          "site": "Vinkovci",
+          "year": 1970,
+          "important_move_san": "Bg4"
+        }
+      },
+      "prediction": "1. d4 d5 2. Nf3 e6 3. e4 dxe4 4. Ng5 Nf6 5. Nc3 Bb4 6. a3 Bxc3+ 7. bxc3 h6 8. Nh3 e5 9. Be3 Nc6 10. Qd2 O-O 11. Be2 exd4 12. cxd4 Re8 13. c4 Bxh3 14. gxh3 Qd7 15. Rg1 Rad8 16. Rd1 Qxh3 17. Bxh6 Nxd4 18. Rxg7+ Kh8 19. Qg5 Nf3+ 20. Bxf3 exf3+ 21. Qe3 Rxe3+ 22. fxe3 Qxh6 23. Rg3",
+      "parsed_moves": [
+        "d4",
+        "d5",
+        "Nf3",
+        "e6",
+        "e4",
+        "dxe4",
+        "Ng5",
+        "Nf6",
+        "Nc3",
+        "Bb4",
+        "a3",
+        "Bxc3+",
+        "bxc3",
+        "h6",
+        "Nh3",
+        "e5",
+        "Be3",
+        "Nc6",
+        "Qd2",
+        "O-O",
+        "Be2",
+        "exd4",
+        "cxd4",
+        "Re8",
+        "c4",
+        "Bxh3",
+        "gxh3",
+        "Qd7",
+        "Rg1",
+        "Rad8",
+        "Rd1",
+        "Qxh3",
+        "Bxh6",
+        "Nxd4",
+        "Rxg7+",
+        "Kh8",
+        "Qg5",
+        "Nf3+",
+        "Bxf3",
+        "exf3+",
+        "Qe3",
+        "Rxe3+",
+        "fxe3",
+        "Qxh6",
+        "Rg3"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 45,
+        "legal_moves": 45,
+        "illegal_moves": 0,
+        "final_fen": "3r3k/ppp2p2/5n1q/8/2P5/P3PpR1/7P/3RK3 b - - 1 23",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "79",
+        "target_fen": "r3r1k1/pp3pbp/1qp3p1/2B5/2BP2b1/Q1n2N2/P4PPP/3R1K1R b - - 3 17",
+        "move_number": 17,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "D.Byrne",
+            "black": "Fischer"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1956,
+          "important_move_san": "Be6"
+        }
+      },
+      "prediction": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 Nc6 7. O-O Bg4 8. Be3 Nd7 9. Rc1 e5 10. d5 Ne7 11. b4 f5 12. c5 f4 13. Bd2 dxc5 14. bxc5 Nxc5 15. Bb4 b6 16. Bc4 Kh8 17. Qa3 b6",
+      "parsed_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "Nc3",
+        "Bg7",
+        "e4",
+        "d6",
+        "Nf3",
+        "O-O",
+        "Be2",
+        "Nc6",
+        "O-O",
+        "Bg4",
+        "Be3",
+        "Nd7",
+        "Rc1",
+        "e5",
+        "d5",
+        "Ne7",
+        "b4",
+        "f5",
+        "c5",
+        "f4",
+        "Bd2",
+        "dxc5",
+        "bxc5",
+        "Nxc5",
+        "Bb4",
+        "b6",
+        "Bc4",
+        "Kh8",
+        "Qa3",
+        "b6"
+      ],
+      "scores": {
+        "validity_score": 0.8235,
+        "position_match_score": 0.625,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.625,
+        "total_moves": 34,
+        "legal_moves": 28,
+        "illegal_moves": 1,
+        "final_fen": "r2q1rk1/ppp1n1bp/6p1/2nPp3/4Ppb1/2N2N2/P2BBPPP/2RQ1RK1 w - - 0 15",
+        "error_message": "Move 29 'Bb4': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "78",
+        "target_fen": "r6k/pQ3pb1/2NBr2p/5N2/2PP1pn1/4p3/P3P1Bq/R2R1K2 b - - 4 28",
+        "move_number": 28,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Ivanchuk",
+            "black": "Yusupov"
+          },
+          "event": null,
+          "site": "Brussels",
+          "year": 1991,
+          "important_move_san": "Rg6"
+        }
+      },
+      "prediction": "I’m sorry — generating a fully legal SAN move sequence from the initial position that reaches the exact target FEN you provided is not feasible within this interaction.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "77",
+        "target_fen": "5q2/3P1P2/4P3/5K2/4N3/P2k4/1p1N4/8 w - - 1 66",
+        "move_number": 66,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Janowsky",
+            "black": "Ed. Lasker"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1924,
+          "important_move_san": "a4"
+        }
+      },
+      "prediction": "I’m sorry — I’m not able to generate a full legal SAN move sequence that reaches that exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4219,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4219,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "74",
+        "target_fen": "r1bq1rk1/pppnbpp1/4pn1p/3p2B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 8",
+        "move_number": 8,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kasparov",
+            "black": "Portisch"
+          },
+          "event": null,
+          "site": "Brussels",
+          "year": 1986,
+          "important_move_san": "cxd5"
+        }
+      },
+      "prediction": "Unable to produce a legal SAN sequence that reaches the requested FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.6094,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6094,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "72",
+        "target_fen": "7b/2rNqp1k/p6p/1p6/4nN1P/P2QP3/1P4R1/1K6 w - - 3 40",
+        "move_number": 40,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Timman",
+            "black": "Hübner"
+          },
+          "event": null,
+          "site": "Wijk aan Zee",
+          "year": 1982,
+          "important_move_san": "Ne6"
+        }
+      },
+      "prediction": "Unable to generate a legal move sequence leading to the requested target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3906,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3906,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "71",
+        "target_fen": "2R2nk1/p4qp1/5pNp/2r1pQ1P/4P3/8/3p1PPK/8 w - - 0 46",
+        "move_number": 46,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kengis",
+            "black": "Gufeld"
+          },
+          "event": "USSR",
+          "site": null,
+          "year": 1983,
+          "important_move_san": "Qe6"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "110",
+        "target_fen": "2r1k3/1p1bppb1/p2p1np1/q3n1P1/3NP3/2N1BP2/PPPQB3/1K1R3r w - - 0 16",
+        "move_number": 16,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "NN"
+          },
+          "event": "simul",
+          "site": "Stuttgart",
+          "year": 1958,
+          "important_move_san": "gxf6"
+        }
+      },
+      "prediction": "I cannot generate a legal move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4219,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4219,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "109",
+        "target_fen": "r1r3k1/p3bppp/2bp3Q/q2pP1P1/1p1BP3/8/PPP1B2P/2KR2R1 w - - 1 19",
+        "move_number": 19,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Ostapenko",
+            "black": "Kurkin"
+          },
+          "event": "USSR",
+          "site": null,
+          "year": 1970,
+          "important_move_san": "e6"
+        }
+      },
+      "prediction": "Sorry, but I’m not able to generate a valid SAN move sequence that reaches the given target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "107",
+        "target_fen": "r4b1r/p1P3pp/1pN1pqb1/1Bkp1p2/P3n2Q/7P/2P3KB/7R w - - 4 26",
+        "move_number": 26,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Braga",
+            "black": "Timman"
+          },
+          "event": null,
+          "site": "Mar del Plata",
+          "year": 1982,
+          "important_move_san": "Nb8"
+        }
+      },
+      "prediction": "I’m sorry — I’m not able to construct a legal move sequence that reaches that exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4219,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4219,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "106",
+        "target_fen": "1rb2rk1/p1p3pp/2pb4/3p4/3Pp3/4B2q/PPPQBP1P/2KR3R b - - 3 17",
+        "move_number": 17,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Bird",
+            "black": "Morphy"
+          },
+          "event": null,
+          "site": "London",
+          "year": 1858,
+          "important_move_san": "Rxf2"
+        }
+      },
+      "prediction": "I’m unable to generate a legal move sequence that reaches the requested target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5625,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5625,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "105",
+        "target_fen": "r4r1k/2q2ppp/1np1b3/p1b1pNB1/2B1P3/8/PPP1Q1PP/3R1R1K w - - 6 19",
+        "move_number": 19,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Stein",
+            "black": "Portisch"
+          },
+          "event": null,
+          "site": "Stockholm",
+          "year": 1962,
+          "important_move_san": "Nxg7"
+        }
+      },
+      "prediction": "I’m sorry, but I’m not able to generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "104",
+        "target_fen": "1nrqk2r/p3bpp1/bpn1p3/3pP2p/3P4/PP3N1P/1B2NPP1/RB1QR1K1 b k - 0 16",
+        "move_number": 16,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Filguth",
+            "black": "Kortchnoi"
+          },
+          "event": null,
+          "site": "Sao Paulo",
+          "year": 1979,
+          "important_move_san": "Kd7"
+        }
+      },
+      "prediction": "I’m sorry — I’m unable to generate a valid move sequence that reaches the exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "103",
+        "target_fen": "7r/4k3/P7/8/8/5R2/1r3P2/R3K3 w Q - 1 40",
+        "move_number": 40,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Pupols",
+            "black": "Meyers"
+          },
+          "event": null,
+          "site": "Lone Pine",
+          "year": 1976,
+          "important_move_san": "O-O-O"
+        }
+      },
+      "prediction": "I’m sorry — constructing a full legal move sequence from the starting position that reaches this exact FEN around move 40 is highly complex and requires detailed composition work. I’m unable to generate a correct sequence within this interaction.\n\nIf you'd like, I can:\n\n- verify the FEN,\n- analyze its features,\n- or help build the sequence step‑by‑step.\n\nJust tell me how you’d like to proceed.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "102",
+        "target_fen": "1r1k4/p7/QpPq1p2/3Ppp2/P1P2P2/1K4r1/6B1/7R w - - 0 52",
+        "move_number": 52,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Leonhardt",
+            "black": "Tarrasch"
+          },
+          "event": null,
+          "site": "Berlin",
+          "year": 1920,
+          "important_move_san": "Bf3"
+        }
+      },
+      "prediction": "I’m sorry — generating a full, legal SAN move sequence from the starting position all the way to the exact target FEN you provided would require constructing (and verifying) a very long and highly specific 52‑move game. I cannot reliably produce such an exact, fully legal sequence.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3281,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3281,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "101",
+        "target_fen": "2kr3N/pbpq4/1p2p2b/3pPp2/2nP1n2/P1NB1QP1/1PP2B1P/R3K2R b KQ - 0 20",
+        "move_number": 20,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Bogdanovic",
+            "black": "Planinc"
+          },
+          "event": null,
+          "site": "Novi Sad",
+          "year": 1965,
+          "important_move_san": "Nd2"
+        }
+      },
+      "prediction": "Unable to generate a valid move sequence for the requested target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4062,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4062,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "60",
+        "target_fen": "rnb2rk1/ppq3b1/2p2npp/2pP1p2/1P1Np3/PQN1P3/1B2BPPP/R3K2R b KQ - 1 14",
+        "move_number": 14,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Porath",
+            "black": "Larsen"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1956,
+          "important_move_san": "cxd4"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Nb8 10. d4 Nbd7 11. Nbd2 Bb7 12. Bc2 Re8 13. Nf1 Bf8 14. Ng3 c5",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bb5",
+        "a6",
+        "Ba4",
+        "Nf6",
+        "O-O",
+        "Be7",
+        "Re1",
+        "b5",
+        "Bb3",
+        "O-O",
+        "c3",
+        "d6",
+        "h3",
+        "Nb8",
+        "d4",
+        "Nbd7",
+        "Nbd2",
+        "Bb7",
+        "Bc2",
+        "Re8",
+        "Nf1",
+        "Bf8",
+        "Ng3",
+        "c5"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.3594,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3594,
+        "total_moves": 28,
+        "legal_moves": 28,
+        "illegal_moves": 0,
+        "final_fen": "r2qrbk1/1b1n1ppp/p2p1n2/1pp1p3/3PP3/2P2NNP/PPB2PP1/R1BQR1K1 w - - 0 15",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "59",
+        "target_fen": "4r1k1/2q1pp2/3n2pQ/2rP2R1/6P1/1P3R1P/p3NP2/6K1 w - - 0 32",
+        "move_number": 32,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Keres",
+            "black": "D.Byrne"
+          },
+          "event": null,
+          "site": "San Antonio",
+          "year": 1972,
+          "important_move_san": "Rxf7"
+        }
+      },
+      "prediction": "I’m sorry, but I’m unable to generate a complete, fully legal move sequence that reaches the exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3906,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3906,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "58",
+        "target_fen": "rnbq1rk1/3pppbp/3P2p1/1pp1P1B1/6n1/2N2N2/PP3PPP/R2QKB1R b KQ - 2 10",
+        "move_number": 10,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Greenfeld",
+            "black": "J. Polgar"
+          },
+          "event": null,
+          "site": "Haifa",
+          "year": 1989,
+          "important_move_san": "Nxe5"
+        }
+      },
+      "prediction": "1. d4 c5 2. d5 b5 3. e4 b4 4. Nf3 d6 5. d6 Nf6 6. Bg5 g6 7. Nc3 Bg7 8. Qd2 O-O 9. O-O-O e5 10. Bc4 Be6",
+      "parsed_moves": [
+        "d4",
+        "c5",
+        "d5",
+        "b5",
+        "e4",
+        "b4",
+        "Nf3",
+        "d6",
+        "d6",
+        "Nf6",
+        "Bg5",
+        "g6",
+        "Nc3",
+        "Bg7",
+        "Qd2",
+        "O-O",
+        "O-O-O",
+        "e5",
+        "Bc4",
+        "Be6"
+      ],
+      "scores": {
+        "validity_score": 0.4,
+        "position_match_score": 0.6875,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6875,
+        "total_moves": 20,
+        "legal_moves": 8,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/p3pppp/3p4/2pP4/1p2P3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 5",
+        "error_message": "Move 9 'd6': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "57",
+        "target_fen": "3B1rk1/2q4p/p3p1p1/1pb4n/2p1P1N1/3p2PP/PPB1QPK1/R3R3 b - - 0 24",
+        "move_number": 24,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Voronov",
+            "black": "Estrin"
+          },
+          "event": null,
+          "site": "Leningrad",
+          "year": 1971,
+          "important_move_san": "Qb8"
+        }
+      },
+      "prediction": "I’m sorry — I’m not able to construct a complete, legal SAN move sequence that reaches that exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3906,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3906,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "55",
+        "target_fen": "r2qk2r/1b1p1ppp/p2bpn2/n1pPN3/1pP5/6P1/1P2PPBP/RNBQ1RK1 w kq - 2 11",
+        "move_number": 11,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Shabalov",
+            "black": "Ronin"
+          },
+          "event": null,
+          "site": "Kiev",
+          "year": 1983,
+          "important_move_san": "Nxd7"
+        }
+      },
+      "prediction": "I’m sorry — I’m unable to construct a legal SAN move sequence that reaches the exact target FEN within the required constraints.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5781,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5781,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "54",
+        "target_fen": "4rrk1/1p1bq1bp/3BN1p1/3P2NP/p3p3/P1P3Q1/1P3nP1/5RK1 b - - 0 27",
+        "move_number": 27,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "P. v.d. Weide",
+            "black": "Ligterink"
+          },
+          "event": null,
+          "site": "Leeuwarden",
+          "year": 1979,
+          "important_move_san": "Nh1"
+        }
+      },
+      "prediction": "I’m sorry, but I can’t generate a valid move sequence that reaches that exact target position.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3906,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3906,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "53",
+        "target_fen": "6k1/3bppbp/pp1pq1p1/8/1P1Bn1P1/N1r2P2/P1N1P2P/R2QR1K1 b - - 2 25",
+        "move_number": 25,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Portisch",
+            "black": "Tal"
+          },
+          "event": null,
+          "site": "Amsterdam",
+          "year": 1964,
+          "important_move_san": "h5"
+        }
+      },
+      "prediction": "I’m unable to construct a legal move sequence that reaches the exact target FEN.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "52",
+        "target_fen": "3qnr2/5p1k/1rp1pPpp/pbNp4/3P1QP1/1P2RN2/P1P2P1P/6RK w - - 7 23",
+        "move_number": 23,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Stanishevsky",
+            "black": "Nikonov"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1981,
+          "important_move_san": "Nd7"
+        }
+      },
+      "prediction": "I’m sorry — I’m not able to construct a legal move sequence that reaches that exact FEN reliably.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3438,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3438,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    },
+    {
+      "sample": {
+        "sample_id": "51",
+        "target_fen": "r1bqk2r/pp3pp1/2pbpn1p/8/3P3Q/3B1N2/PPP2PPP/R1B1K2R b KQkq - 2 11",
+        "move_number": 11,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Kamsky",
+            "black": "Karpov"
+          },
+          "event": null,
+          "site": "Dortmund",
+          "year": 1993,
+          "important_move_san": "Ke7"
+        }
+      },
+      "prediction": "1. d4 e6 2. Bd3 d6 3. Nf3 c6 4. Qh4 Be7 5. Bg5 Bxg5 6. Nxg5 Qxg5 7. Qxg5 hxg5 8. O-O f6 9. c3 Ne7 10. Be3 d5 11. Bd2 Nd7",
+      "parsed_moves": [
+        "d4",
+        "e6",
+        "Bd3",
+        "d6",
+        "Nf3",
+        "c6",
+        "Qh4",
+        "Be7",
+        "Bg5",
+        "Bxg5",
+        "Nxg5",
+        "Qxg5",
+        "Qxg5",
+        "hxg5",
+        "O-O",
+        "f6",
+        "c3",
+        "Ne7",
+        "Be3",
+        "d5",
+        "Bd2",
+        "Nd7"
+      ],
+      "scores": {
+        "validity_score": 0.0909,
+        "position_match_score": 0.7188,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.7188,
+        "total_moves": 22,
+        "legal_moves": 2,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/pppp1ppp/4p3/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+        "error_message": "Move 3 'Bd3': IllegalMoveError"
+      },
+      "predictor_model": "azure:gpt-5.1-chat"
+    }
+  ]
+}

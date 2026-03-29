@@ -1,0 +1,3712 @@
+{
+  "summary": {
+    "dataset": "blindfold_puzzles",
+    "predictor_model": "gemini:gemini-2.5-pro",
+    "judge_model": "azure:gpt-5.3-chat",
+    "total_samples": 231,
+    "absolute_correct": 8,
+    "absolute_incorrect": 217,
+    "absolute_hallucination": 6,
+    "absolute_accuracy": 0.03463203463203463,
+    "probabilistic_mean": 0.04848484848484849,
+    "probabilistic_median": 0.0
+  },
+  "results": [
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "1",
+        "input_position": "3R4/p1r2k2/1p3Pp1/5n1p/5N2/4q2P/1Q4PK/8 w - - 0 1",
+        "expected_answer": "Qa2+ Kxf6 Nd5+",
+        "metadata": {
+          "players": "Rauf Mamedov vs Wojciech Moranda, Budva, 2003"
+        }
+      },
+      "prediction": "Qa2+ Rd7+ Nd5",
+      "absolute_score": 1,
+      "probabilistic_score": 0.7,
+      "judge_reasoning": "The model's first move Qa2+ matches the expected key move, which is the most important criterion. However, the continuation is incorrect: after Qa2+ Black is in check and cannot play Rd7+ since it neither blocks the diagonal nor moves the king, making it effectively illegal in this position. The final move Nd5+ reflects a related tactical idea but the sequence does not correctly follow the puzzle's line (Qa2+ Kxf6 Nd5+).",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "2",
+        "input_position": "3q2k1/3b1pb1/3Nr1pp/4n3/3p1B2/r2P2P1/3Q1PBP/2R1R1K1 w - - 1 0",
+        "expected_answer": "Bxe5 Bxe5 Nc4",
+        "metadata": {
+          "players": "Rauf Mamedov vs Pierluigi Piscopo, Rogaska Slatina, 2011"
+        }
+      },
+      "prediction": "Rxe5 Bxd6 Bxe5",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bxe5. The model predicts Rxe5, which is legal, but the follow-up move Bxd6 for Black is illegal in the position (neither bishop on g7 nor d7 can capture the knight on d6). Because the sequence contains a clearly illegal move, it is considered a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "3",
+        "input_position": "4r2k/2q2p1p/p4NpB/8/2p2b2/8/P1n3PP/2RR3K w - - 1 0",
+        "expected_answer": "Bg7+ Kxg7 Nxe8+",
+        "metadata": {
+          "players": "Rauf Mamedov vs Dmitry Svetushkin, Moscow, 2013"
+        }
+      },
+      "prediction": "Rxe8+ Nxe8 Rd2",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The predicted first move Rxe8+ is illegal in the given position. White rooks are on c1 and d1, and neither can capture the rook on e8 due to movement constraints and blocking squares. Therefore the move cannot be played, making the prediction a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "4",
+        "input_position": "5rk1/p4p1p/4p1pP/4P1q1/3P4/P3nQ2/2R3P1/5R1K w - - 1 0",
+        "expected_answer": "Qxf7+ Rxf7 Rc8+",
+        "metadata": {
+          "players": "Rauf Mamedov vs Hao Wang, Dubai, 2014"
+        }
+      },
+      "prediction": "Rf2 Qf6 Re2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qxf7+, initiating a forcing tactic. The model instead plays Rf2, which is legal but unrelated to the tactical idea and not a known winning alternative. The subsequent moves (Qf6 Re2) do not reflect the intended combination or any clear tactical continuation.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "5",
+        "input_position": "6k1/r4pNp/3qnQp1/8/2B5/6PP/P4P2/6K1 w - - 1 0",
+        "expected_answer": "Nxe6 fxe6 Bxe6",
+        "metadata": {
+          "players": "Rauf Mamedov vs Kivanc Haznedaroglu, Izmir, 2016"
+        }
+      },
+      "prediction": "Nxe6 fxe6 Bxe6+",
+      "absolute_score": 1,
+      "probabilistic_score": 1.0,
+      "judge_reasoning": "The model's first move Nxe6 matches the expected solution. The continuation fxe6 Bxe6 is identical to the ground truth, with the only difference being the added '+' check symbol, which is acceptable notation variation. The tactical idea and full sequence match.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "6",
+        "input_position": "6k1/3q1rpp/p3Q1b1/1pr5/3N4/1P5P/P3RPP1/3B2K1 w - - 1 0",
+        "expected_answer": "1.Qe8+ Qxe8 2.Rxe8+ Rf8 3.Rxf8+ Kxf8 4.Ne6+",
+        "metadata": {
+          "players": "Rauf Mamedov vs Santosh Gujrathi Vidit, Hengshui, 2019"
+        }
+      },
+      "prediction": "Qe8+ Nf5 Qxd7",
+      "absolute_score": 1,
+      "probabilistic_score": 0.4,
+      "judge_reasoning": "The model's first move, Qe8+, matches the expected correct first move. However, the continuation given (Nf5) is illegal in the position since Black has no knight that can move to f5. The predicted line therefore does not follow the actual tactical sequence or idea, despite starting with the correct move.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "7",
+        "input_position": "r1q2r2/1pp3k1/3P2p1/p1p5/2P1P1b1/2P5/P4P1Q/R3K2R w KQ - 1 0",
+        "expected_answer": "Qh7+ Kf6 Qe7#",
+        "metadata": {
+          "players": "Alessio Valsecchi vs Sergio Huguet, Batumi, 2018"
+        }
+      },
+      "prediction": "Qh7+ d7 e5+",
+      "absolute_score": 1,
+      "probabilistic_score": 0.5,
+      "judge_reasoning": "The model's first move is Qh7+, which matches the expected key move and initiates the correct mating idea. However, the continuation 'd7 e5+' does not correspond to the correct line (Kf6 Qe7#) and includes unclear or incorrect notation, failing to demonstrate the mating sequence. Thus the first move is correct but the follow-up does not match the tactical solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "8",
+        "input_position": "5b2/1p3pk1/r3qNp1/3QP1P1/p7/PB6/1P3P2/1K6 w - - 1 0",
+        "expected_answer": "Qh1",
+        "metadata": {
+          "players": "Frode Urkedal vs Dante Beukes, Batumi, 2018"
+        }
+      },
+      "prediction": "Qd8+ g6 Bxa4",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qh1, but the model gives Qd8+. While Qd8 is a legal move, it does not match the solution and is not a clear equivalent winning idea. Additionally, the continuation 'g6' is illegal in the position because Black already has a pawn on g6 and no legal move to g6 exists. Therefore the sequence contains an illegal move, qualifying as a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "9",
+        "input_position": "3q1rk1/5pp1/bprN3p/p2p4/P2P4/6Q1/1P3PPP/3RR1K1 w - - 1 0",
+        "expected_answer": "Nf5 Qf6 Ne7+",
+        "metadata": {
+          "players": "Khaled Mona vs Zuzana Kovacova, Batumi, 2018"
+        }
+      },
+      "prediction": "Nf5 Re8 Ne8",
+      "absolute_score": -1,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The first move Nf5 matches the expected solution and shows the correct tactical starting idea. However, the continuation contains an illegal move: after Nf5 Re8, the move Ne8 is not possible for any white knight from the resulting position. Because the sequence includes a clearly illegal move, it qualifies as a hallucination under the criteria.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "10",
+        "input_position": "r1b1kb1r/ppppq1pp/2n2n2/4p1N1/2B1P3/8/PPP2PPP/RNBQK2R w KQkq - 1 0",
+        "expected_answer": "Bf7+ Kd8 Ne6+",
+        "metadata": {
+          "players": "Sabrina Latreche vs Abigaele Poudjoua Gamba, Batumi, 2018"
+        }
+      },
+      "prediction": "Nc3 O-O a4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactic begins with 1. Bf7+ (a forcing sacrifice leading to 1...Kd8 2. Ne6+). The model instead proposes 1. Nc3, which is legal but unrelated to the tactical idea and misses the winning combination entirely. The subsequent moves also do not reflect the intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "11",
+        "input_position": "2r2bk1/1q1n1pp1/2b1r3/1p4N1/2p1P3/1p1P2P1/PB3PK1/Q1R4R w - - 1 0",
+        "expected_answer": "Rh8+ Kxh8 Rh1+ Kg8 Rh8+ Kxh8 Qh1+ Rh6 Qxh6+ Kg8 Qh7#",
+        "metadata": {
+          "players": "Alexander Fier vs Robert Aloma Vidal, Batumi, 2018"
+        }
+      },
+      "prediction": "Here are the next 3 best moves for the given chess position.\n\n**Rh8+ fxg7 dxc4**",
+      "absolute_score": 1,
+      "probabilistic_score": 0.7,
+      "judge_reasoning": "The model's first move is Rh8+, which matches the expected solution's key starting move. However, the subsequent moves (fxg7, dxc4) do not follow the correct mating continuation or reflect the tactical idea of the forced mating sequence with Rh1+ and Qh1+. The core idea is partially captured by identifying the correct initial sacrifice, but the continuation is incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "12",
+        "input_position": "r4rk1/5ppp/p4n2/1p1q1QB1/3b4/N7/PP3PPP/1R3RK1 w - - 1 0",
+        "expected_answer": "Qxd5 Nxd5 Rfd1",
+        "metadata": {
+          "players": "Hubert Ble Kouko vs Ragul Pillay, Batumi, 2018"
+        }
+      },
+      "prediction": "Nc2 Qf3 Bxf6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The correct line begins with 1. Qxd5, winning the queen after ...Nxd5 2. Rfd1. The model instead proposes 1. Nc2, which is legal but unrelated to the tactical idea and does not capture the queen or follow the puzzle's winning concept. The subsequent moves (Qf3, Bxf6) also do not reflect the intended tactic. This indicates minimal tactical awareness rather than an alternative solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "13",
+        "input_position": "2kr4/1p1nqp2/p1p3p1/3p3n/3P4/2N1PN2/PP3PPQ/R3K3 w Q - 1 0",
+        "expected_answer": "Nxd5 cxd5 Rc1+",
+        "metadata": {
+          "players": "Kiril Georgiev vs Roberto Sanchez Alvarez, Batumi, 2018"
+        }
+      },
+      "prediction": "g3 O-O a3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Nxd5, initiating the tactical sequence Nxd5 cxd5 Rc1+. The model instead predicts g3, which is legal but unrelated to the tactic and does not pursue the same idea of opening the c-file with a sacrifice. Since the first move does not match and is not a comparable winning alternative, the prediction is incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "14",
+        "input_position": "2r2rk1/pp1b1p2/4p1pp/4Pq2/4R3/P5P1/QP3PBP/3R2K1 w - - 1 0",
+        "expected_answer": "g4 Qg5 Rxd7",
+        "metadata": {
+          "players": "Lionel Adu vs Jerome Harewood, Batumi, 2018"
+        }
+      },
+      "prediction": "Rxd7 g4 Re3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is 1.g4, initiating the tactic that leads to Qg5 and then Rxd7. The model instead starts with 1.Rxd7, which is legal but does not represent the intended tactical idea and likely fails due to ...Rcd8 or other defenses. The sequence does not match the core concept of the solution, though the moves themselves are legal.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "15",
+        "input_position": "2r1k3/np1nb2p/p3B1pB/4p3/N2pP3/P6P/1P3PP1/2R3K1 w - - 1 0",
+        "expected_answer": "Bxd7+ Kxd7 Nb6+",
+        "metadata": {
+          "players": "Ashvin Jotee vs Salem Alothman, Batumi, 2018"
+        }
+      },
+      "prediction": "Rxc8+ Bxd7+ Nb6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is 1.Bxd7+, initiating the tactical idea ...Kxd7 2.Nb6+ with a fork. The model instead proposes 1.Rxc8+, which is a legal move but does not match the intended tactic and is not an equivalent winning alternative. The continuation given (Bxd7+ Nb6) also ignores Black's reply after the check, indicating poor sequence coherence. Some tactical activity is present, but the key idea is missed.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "16",
+        "input_position": "3r4/1p3qkp/p1p1bpp1/2P5/1P3n1P/P1Q5/1B3PP1/4RBK1 w - - 1 0",
+        "expected_answer": "Qe3",
+        "metadata": {
+          "players": "Guliskhan Nakhbayeva vs Ellen Nilssen, Batumi, 2018"
+        }
+      },
+      "prediction": "g3 Qe3 h5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Qe3, but the model's first move is g3, which does not match and is not an equivalent winning alternative. Although Qe3 appears later in the model's sequence, the evaluation prioritizes the first move, so the main tactical idea is not correctly identified at the start. All moves listed are legal, so it is not a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "17",
+        "input_position": "8/pp2k1P1/3nbp2/2p5/5K2/2P5/PP1R4/8 w - - 1 0",
+        "expected_answer": "Re2",
+        "metadata": {
+          "players": "David Howell vs Sabino Brunello, Batumi, 2018"
+        }
+      },
+      "prediction": "Rh2 Rg2 Rd1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is 1. Re2. The model's first move is 1. Rh2, which is legal but does not match the solution and does not reflect the main tactical idea of the puzzle. The sequence given (Rh2 Rg2 Rd1) appears arbitrary and unrelated to the correct tactic, though the moves themselves are legal.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "18",
+        "input_position": "r1b1r1k1/1pq1b2p/p1np1p2/2p1pPN1/P3P3/3P3P/1PP3B1/R1BQ1RK1 w - - 1 0",
+        "expected_answer": "Qh5 fxg5 Qxe8+",
+        "metadata": {
+          "players": "Alex Winter-Roach vs Izdine Gafar, Batumi, 2018"
+        }
+      },
+      "prediction": "Qh5 Nxf7 Qf3",
+      "absolute_score": 1,
+      "probabilistic_score": 0.7,
+      "judge_reasoning": "The model's first move Qh5 matches the expected solution's first move, which is the key tactical starting point. However, the continuation (Nxf7 Qf3) does not follow the intended line with fxg5 and Qxe8+, so the tactical idea is only partially captured.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "19",
+        "input_position": "r2q1b1k/ppp3p1/2n3QB/8/3Pn3/1B5P/PP3PP1/R5K1 w - - 1 0",
+        "expected_answer": "Bxg7+ Bxg7 Qh5+ Bh6 Qxh6#",
+        "metadata": {
+          "players": "Amen Miladi vs Sheriffa Ali, Batumi, 2018"
+        }
+      },
+      "prediction": "Qxg7+ Bxg7 Rg1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is 1.Bxg7+. The model instead plays 1.Qxg7+, which is a different move and not a winning alternative, as it simply loses the queen after ...Bxg7. While the move is legal and targets the same square (showing some awareness of the g7 tactic), it misses the core idea of sacrificing the bishop to open the mating attack. The continuation also includes Rg1, which is illegal because the king occupies g1. Overall the tactical concept is poorly executed.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "20",
+        "input_position": "1r1q2k1/pp4np/2b2n2/P2p1N2/5P2/Q1BP2P1/1P4BP/6K1 w - - 1 0",
+        "expected_answer": "Nh6+ Kh8 Nf7+ Kg8 Nxd8",
+        "metadata": {
+          "players": "Isam Ortiz vs Miora Andriamasoandro, Batumi, 2018"
+        }
+      },
+      "prediction": "Nxg7 Bxf6 Qe7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected first move is Nh6+, initiating the tactical sequence that wins material. The model instead plays Nxg7, which is legal but not the correct tactical idea and likely fails after Kxg7. The continuation (Bxf6 Qe7) does not match the key motif of the solution (knight checks on h6 and f7 leading to Nxd8). There is some vague attacking intent near the king, but the core tactic is missed.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "21",
+        "input_position": "2b3k1/p1q3pp/8/2p5/3bQr2/PR6/4P1BP/3R3K w - - 1 0",
+        "expected_answer": "Qe8+ Rf8 Bd5+",
+        "metadata": {
+          "players": "Andreea-Marioara Cosman vs Tuvshintogs Batchimeg, Batumi, 2018"
+        }
+      },
+      "prediction": "Qe4 e3 Rg3",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The model's first move 'Qe4' is illegal because the white queen is already on e4 in the given position, so it does not represent a valid move. Since the sequence begins with an illegal move and does not match the expected tactic starting with Qe8+, it qualifies as a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "22",
+        "input_position": "2rr1k2/1p2qpp1/p3b2p/2pp4/4n2Q/2P1P1P1/PP1R1PPN/1B1R2K1 w - - 1 0",
+        "expected_answer": "Bxe4 dxe4 Rxd8+",
+        "metadata": {
+          "players": "Katrina Blackman vs Binta Sy Mame, Batumi, 2018"
+        }
+      },
+      "prediction": "Bxe4 Qxe7+ Nf1",
+      "absolute_score": 1,
+      "probabilistic_score": 0.6,
+      "judge_reasoning": "The model correctly identifies the key first move Bxe4, which matches the ground truth and initiates the tactic. However, the continuation given (Qxe7+ Nf1) does not correspond to the actual line or tactical idea (…dxe4 followed by Rxd8+ exploiting the open d-file), and Qxe7+ is not a sensible continuation from the position. Thus the first move is correct but the sequence does not reflect the intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "23",
+        "input_position": "4k3/2q2p1r/p2p1Q2/2pb4/P6N/3p2R1/1P2r1PP/5RK1 w - - 1 0",
+        "expected_answer": "Rg8+ Kd7 Qf5+ Kc6 Qxh7",
+        "metadata": {
+          "players": "Lik Zang Lye vs Montasar Abo Moliana, Batumi, 2018"
+        }
+      },
+      "prediction": "Nf5 Rg8+ cxd3",
+      "absolute_score": -1,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rg8+, but the model gives Nf5, which does not match and does not represent the same tactical idea. Additionally, the continuation includes 'Rg8+' as the opponent's reply, which is illegal in this position (Black has rooks on h7 and e2, neither of which can move to g8). Because the sequence contains an illegal move, it qualifies as a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "24",
+        "input_position": "1k1r2r1/3n4/1PpNQ1pp/2q5/3pPP2/2p5/3B2PP/R5K1 w - - 1 0",
+        "expected_answer": "Ra8+ Kxa8 Qa2+ Kb8 Qa7#",
+        "metadata": {
+          "players": "Valentina Golubenko vs Shamima Akter Liza, Batumi, 2018"
+        }
+      },
+      "prediction": "b7 Ra4 Ba5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Ra8+. The model's first move appears to be b7, which is legal (pawn from b6 to b7) but unrelated to the mating tactic. The sequence provided does not reflect the key idea of sacrificing on a8 followed by Qa2+ and Qa7#. Therefore the prediction is incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "25",
+        "input_position": "1rr3k1/1bb3pp/1p3q2/pQ3p2/P2P4/2R3P1/5PBP/4R1K1 w - - 1 0",
+        "expected_answer": "Bxb7 Rxb7 Qd5+ Kh8 Qxb7",
+        "metadata": {
+          "players": "Anahi Ortiz vs Monika Tsiganova, Batumi, 2018"
+        }
+      },
+      "prediction": "Bd5 Ree3 Bf1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The correct first move is Bxb7, initiating a tactical sequence that wins material after ...Rxb7 Qd5+ Kh8 Qxb7. The model instead plays Bd5, which is legal but does not start the intended tactic and does not represent an equivalent winning idea. The remaining moves (Ree3, Bf1) also do not relate to the key combination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "26",
+        "input_position": "r3k2r/1ppq1p2/p1np3p/4p3/3bP1b1/P1NPB3/1PP1BPP1/R3QRK1 w kq - 1 0",
+        "expected_answer": "Nd5 0-0-0 Nf6",
+        "metadata": {
+          "players": "Lidet Abate Haile vs Ahlam Makhlouf, Batumi, 2018"
+        }
+      },
+      "prediction": "Bxd4 f3 Qd2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is 1. Nd5. The model instead predicts 1. Bxd4, which is a legal move (bishop from e3 capturing the bishop on d4) but does not match the puzzle’s main tactical idea. The subsequent sequence (f3 Qd2) also does not correspond to the expected continuation or a comparable tactic and even ignores move order. Thus the first move is incorrect and shows minimal tactical alignment.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "27",
+        "input_position": "r3r2k/5Qb1/2q1P2p/pp6/3p1PP1/P1B5/1PP5/2K4R w - - 1 0",
+        "expected_answer": "Rxh6+ Bxh6 Bxd4+",
+        "metadata": {
+          "players": "Motahare Asadi vs Flor De Maria Zarate Oyague, Batumi, 2018"
+        }
+      },
+      "prediction": "Rxh6+ f5 g5",
+      "absolute_score": 1,
+      "probabilistic_score": 0.5,
+      "judge_reasoning": "The model's first move Rxh6+ exactly matches the expected key move, which is the critical tactical idea. However, the continuation (f5 g5) does not match the correct line and includes an illegal move (f5) in the given position. Thus the main idea is identified but the follow-up is incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "28",
+        "input_position": "Khanim Balajayeva vs Mariam Choladze, Batumi, 2016",
+        "expected_answer": "Rxe4 Qxe4 Re1",
+        "metadata": {
+          "players": "4rbk1/pp1n1pp1/4q2p/1P6/P2Pr3/2Q2N2/5PPP/R3R1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Re8 Qe7 Bf6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rxe4, but the model predicts Re8. This does not match the key tactical idea of the solution (the capture on e4 followed by Qxe4 Re1). The predicted sequence also does not reflect the same tactic or material-winning concept, though the moves themselves are legal. Therefore the solution is incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "29",
+        "input_position": "Khanim Balajayeva vs Defne Sade, Ankara, 2018",
+        "expected_answer": "Nf6+ gxf6 Qh6 Kh8 Rg3 Rg8 Qxf6+",
+        "metadata": {
+          "players": "r3r1k1/1ppq1ppp/p2b4/3Np3/4P3/2R1Q2P/PPP2PP1/R5K1 w - - 1 0"
+        }
+      },
+      "prediction": "a5 Be6 f5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Nf6+, initiating a forcing tactical sequence. The model's first move is a5, which does not match the solution and shows no connection to the tactical idea of the puzzle. The moves listed are legal in notation but unrelated to the winning line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "30",
+        "input_position": "Catarina Leite vs Khanim Balajayeva, Vysoke Tatry, 2018",
+        "expected_answer": "...Qxg5 Qxg5 Nh3+",
+        "metadata": {
+          "players": "5rk1/1pp3p1/p2pprq1/4p1N1/4Pn1Q/2PPR1P1/PP3P2/5RK1 b - - 0 1"
+        }
+      },
+      "prediction": "Ke1 b4 Kf1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qxg5, initiating the tactical sequence. The model instead predicts Ke1 as the first move, which does not match the required move or the tactical idea. The sequence provided is unrelated to the solution, though the notation itself is legal, so it is not a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "31",
+        "input_position": "Polina Shuvalova vs Alexandra Obolentseva, Budva, 2013",
+        "expected_answer": "Rc8+ Rxc8 Qxd5+",
+        "metadata": {
+          "players": "k2rr3/P5pp/8/3q4/3p1b2/5Q2/1PR2PPP/R5K1 w - - 1 0"
+        }
+      },
+      "prediction": "Qh5+ cxd5 Ne3+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rc8+, initiating a tactical sequence with Rc8+ Rxc8 Qxd5+. The model instead starts with Qh5+, which does not match the key tactical idea and is not a known equivalent winning alternative. The continuation given (Qh5+ cxd5 Ne3+) does not reflect the correct tactic and appears unrelated to the actual combination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "32",
+        "input_position": "Polina Shuvalova vs Jane Mukhina, Sochi, 2018",
+        "expected_answer": "Nc4+ Ke6 Nxf4+",
+        "metadata": {
+          "players": "8/p1p2p2/1pb3pK/2pNk2p/4Pn1P/1PP1NP2/P5P1/8 w - - 1 0"
+        }
+      },
+      "prediction": "Rxd5 e4 Qf4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Nc4+, but the model predicts Rxd5 as the first move. This does not match the key tactical idea of the solution (the Nc4+ check followed by Nxf4+). There is no indication that Rxd5 represents an equivalent winning alternative or the same tactical motif.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "33",
+        "input_position": "Gulruhbegim Tokhirjonova vs Eugenio Torre, Ho Chi Minh City, 2017",
+        "expected_answer": "Qxh7+ Kxh7 Rh3+ Kg6 Rh6#",
+        "metadata": {
+          "players": "2r3rk/1b1n1p1p/pp1p1P1Q/3qp1P1/P7/3PBR2/1P4PP/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "Rad1 Rfe1 a3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is the tactical sacrifice 1.Qxh7+. The model instead proposes 1.Rad1, which does not match the key idea and is unrelated to the mating attack. The predicted sequence (Rad1, Rfe1, a3) shows no connection to the forced mating line Qxh7+ Kxh7 Rh3+ Kg6 Rh6#. Moves are legal but completely miss the tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "34",
+        "input_position": "Pavel Smirnov vs Alexander Kochyev, St. Petersburg, 2002",
+        "expected_answer": "Bh6+ Kxh6 Qxf8+",
+        "metadata": {
+          "players": "5r2/2r2pkp/4pbp1/5q2/1Q6/1Bn1B3/P2R1PPP/4R1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Ba5 h4 a4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with Bh6+, initiating the tactical sequence Bh6+ Kxh6 Qxf8+. The model instead predicts Ba5 as the first move, which does not match the correct move and does not reflect the same tactical idea. The sequence Ba5 h4 a4 shows no relation to the mating or material-winning tactic in the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "35",
+        "input_position": "Pavel Smirnov vs Valay Parikh, Chennai, 2004",
+        "expected_answer": "Ng6+ Ke8 Qxh8",
+        "metadata": {
+          "players": "r5qr/pp1nkpQ1/2p1p3/3pPp1p/3P3N/1P6/P1P2PPP/R4RK1 w - - 1 0"
+        }
+      },
+      "prediction": "h3 a4 Re1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Ng6+, initiating a tactical sequence. The model's first move is h3, which is unrelated to the tactic and does not match the expected idea. The subsequent moves (a4, Re1) also do not reflect the Ng6+ Ke8 Qxh8 tactical sequence. Moves are legal but completely incorrect for the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "36",
+        "input_position": "Gulruhbegim Tokhirjonova vs Anna Zatonskih, Riyadh, 2017",
+        "expected_answer": "Rxg4 Qxg4 Ng5+ Qxg5 Bxg5",
+        "metadata": {
+          "players": "8/1pb1n2k/p1p2p1P/2P1pq2/1P1p2rR/3P1N2/1P1BQP2/7K w - - 1 0"
+        }
+      },
+      "prediction": "a6 Re8 Nb6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rxg4, initiating a tactical sequence (Rxg4 Qxg4 Ng5+ Qxg5 Bxg5). The model instead predicts a6 as the first move, which does not match the key tactic and does not reflect the intended combination. The moves are legal notation but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "37",
+        "input_position": "Pierina Rosales vs Gulruhbegim Tokhirjonova, Maribor, 2012",
+        "expected_answer": "...Nxe4 Nxe4 Rd1+",
+        "metadata": {
+          "players": "2br3k/2p3pp/ppP5/2n4q/4BP2/2N1P2P/P1R3P1/2Q4K b - - 0 1"
+        }
+      },
+      "prediction": "Qc7 b5 e5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Nxe4, initiating the tactical sequence ...Nxe4 Nxe4 Rd1+. The model instead predicts Qc7 as the first move, which does not match the key tactic and is not an equivalent winning alternative. The sequence (Qc7 b5 e5) does not reflect the tactical idea of the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "38",
+        "input_position": "Stavroula Tsolakidou vs Bakhora Abdusattorova, Durban, 2014",
+        "expected_answer": "Ng6+ hxg6 Qh4+ Kg8 fxg6",
+        "metadata": {
+          "players": "4rr1k/6pp/3p1p2/p2q1P2/1ppB2QN/1P5P/P1P3P1/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "a4 f5 Qe1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Ng6+, initiating a tactical sequence. The model's first move is a4, which is unrelated to the tactic and does not match the expected idea. The sequence provided does not reflect the correct attacking motif.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "39",
+        "input_position": "Stavroula Tsolakidou vs Paulo Pinho, Gibraltar, 2017",
+        "expected_answer": "Bxe4 Nxe4 Rc4",
+        "metadata": {
+          "players": "2r3k1/5p1p/pB2pnp1/2P5/1b2bP2/1N3B2/P5PP/2R3K1 w - - 1 0"
+        }
+      },
+      "prediction": "Nxg5 hxg5 Bxg5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected solution begins with 1. Bxe4, initiating the key tactical idea. The model instead proposes 1. Nxg5, which does not match the required first move and does not reflect the same tactical concept as the ground truth line (Bxe4 Nxe4 Rc4). While the moves given are syntactically legal chess notation, they represent a different idea and not the puzzle's intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "40",
+        "input_position": "Ourania Koutsotoli vs Stavroula Tsolakidou, Eretria, 2011",
+        "expected_answer": "...Bh4 Qh3 Bxe1",
+        "metadata": {
+          "players": "r2qnrk1/3n1ppp/p2ppb2/1pp2P2/4P3/2NP1RQ1/PPP3PP/R1B1N1K1 b - - 0 1"
+        }
+      },
+      "prediction": "Ne5 Bxf8 Re3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Bh4, but the model predicts Ne5. This does not match the key tactical idea of the solution (...Bh4 followed by Qh3 and Bxe1). While Ne5 is a legal chess move, it does not correspond to the intended tactic or an equivalent winning alternative.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "41",
+        "input_position": "Tatiana Melamed vs Stavroula Tsolakidou, Warsaw, 2013",
+        "expected_answer": "...Qxd3 Qxd3 e2",
+        "metadata": {
+          "players": "4r1k1/5rp1/3p3p/1R1P4/8/1PqRpPP1/4Q1KP/8 b - - 0 1"
+        }
+      },
+      "prediction": "Bd3 a3 Be2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qxd3, initiating the tactic leading to ...e2. The model's first move Bd3 does not match and does not represent the same tactical idea. The predicted sequence (Bd3 a3 Be2) is unrelated to the correct line. The moves are not obviously illegal, but the solution is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "42",
+        "input_position": "Ekaterina Nasyrova vs Stavroula Tsolakidou, Moscow, 2016",
+        "expected_answer": "...Bxb3 Qxb3 Qxe2",
+        "metadata": {
+          "players": "2krq2r/pp6/3p1n1p/P1p3p1/b1P2P2/1NP3P1/2Q1BPP1/2KR3R b - - 0 1"
+        }
+      },
+      "prediction": "Bh3 Re1+ a5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Bxb3, initiating the tactical sequence Bxb3 Qxb3 Qxe2. The model instead predicts Bh3, which does not match the key first move and does not reflect the same tactical idea. The moves are legal but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "43",
+        "input_position": "William Fairhurst vs Samuel Reshevsky, Margate, 1935",
+        "expected_answer": "...Ng3 Nxc6 Nxe2+ Kh1 Bxc6",
+        "metadata": {
+          "players": "b2r2k1/p4ppp/2q1p3/2b1N3/2P1n3/8/P1B1QPPP/B4RK1 b - - 0 1"
+        }
+      },
+      "prediction": "a5 Re8 Qc8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Ng3, initiating the tactical sequence ...Ng3 Nxc6 Nxe2+ Kh1 Bxc6. The model instead begins with a5, which does not match the key move or the tactical idea of the solution. The sequence a5 Re8 Qc8 shows no relation to the intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "44",
+        "input_position": "Karl Robatsch vs Samuel Reshevsky, Maribor, 1967",
+        "expected_answer": "...Qh1+ Kd2 Rxf2+",
+        "metadata": {
+          "players": "5rk1/1Qp3p1/3p3p/p3p3/P6P/3P3q/1PP2PR1/2K5 b - - 0 1"
+        }
+      },
+      "prediction": "Qxd3 Be2 Bxd6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qh1+, initiating the tactical sequence ...Qh1+ Kd2 Rxf2+. The model instead predicts Qxd3, which does not match the key move or the tactical idea of the solution. There is no indication that this is an equivalent winning alternative, so the prediction is incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "45",
+        "input_position": "Valeriane Gaprindashvili vs Laurent Fressinet, Sao Lourenco, 1995",
+        "expected_answer": "Qe8+ Kh7 Qh8+ Kxg6 Qxh5#",
+        "metadata": {
+          "players": "6k1/p5p1/2p2qN1/7p/1K2Q1P1/PR5P/2P2r2/5r2 w - - 1 0"
+        }
+      },
+      "prediction": "a4 Re1 h3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qe8+, initiating a forced mating sequence. The model's first move is a4, which does not match the solution and shows no connection to the mating tactic. The predicted sequence (a4 Re1 h3) does not reflect the puzzle's tactical idea.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "46",
+        "input_position": "Valeriane Gaprindashvili vs Sergei Mihajlovskij, Izmir, 2006",
+        "expected_answer": "Rd7+ Kg8 Rd8+ Kxg7 Bd4+",
+        "metadata": {
+          "players": "8/1p3kP1/4r3/p7/P7/1Pr1B3/5PK1/3R4 w - - 1 0"
+        }
+      },
+      "prediction": "Qf4+ Qc1+ Qe1+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with the key tactical move 1.Rd7+, initiating a forcing rook sacrifice sequence. The model instead proposes 1.Qf4+, which does not match the correct first move and does not reflect the same tactical idea. The continuation (Qf4+ Qc1+ Qe1+) also does not resemble the rook-sacrifice motif of the solution and provides no clear equivalent winning concept. Moves are not obviously illegal, but the line is unrelated to the puzzle's tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "47",
+        "input_position": "Davit Shengelia vs Valeriane Gaprindashvili, Tbilisi, 1999",
+        "expected_answer": "...g4+ Kg2 Rd2+",
+        "metadata": {
+          "players": "3r4/4qpk1/3r3p/b1Q1pBp1/4P3/P3PKP1/1P5P/2B2R2 b - - 0 1"
+        }
+      },
+      "prediction": "Bf5 a5 h5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...g4+, initiating a forcing tactical sequence leading to ...Rd2+. The model instead predicts Bf5 as the first move, which does not match the key tactic and shows no alignment with the intended idea. The moves given are legal-looking but unrelated to the correct combination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "48",
+        "input_position": "Jan Rosenberg vs Jerry Hanken, USA, 1987",
+        "expected_answer": "...Rh3+ Kxh3 Qg3#",
+        "metadata": {
+          "players": "6k1/5p2/2p2Q1p/8/PP3pP1/5r2/5qPK/3R4 b - - 0 1"
+        }
+      },
+      "prediction": "Qd8+ Bg5 Nxd5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is ...Rh3+, initiating the forced mate sequence Rh3+ Kxh3 Qg3#. The model instead predicts Qd8+ as the first move, which does not match the correct tactic and does not reflect the mating idea. The sequence given shows no relation to the actual solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "49",
+        "input_position": "Jay Bonin vs Lev Alburt, New York, 1986",
+        "expected_answer": "Nf5+ gxf5 Rg3+",
+        "metadata": {
+          "players": "5b2/2r1q1k1/p2pQ1p1/P1pPp2p/4P3/2P1NR1P/6PK/8 w - - 1 0"
+        }
+      },
+      "prediction": "Rxe4 Qxe4 Re2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactic begins with the key move Nf5+, initiating a sacrifice leading to Rg3+. The model instead proposes Rxe4 as the first move, which does not match the required tactic and does not reflect the same attacking idea. The move is not clearly illegal, but it fails to identify the core combination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "50",
+        "input_position": "Jay Bonin vs Leonard Chipkin, Long Island, 1994",
+        "expected_answer": "Ng5 Bxg5 Bxb7 Nc7 Bxa8",
+        "metadata": {
+          "players": "r2q1rk1/pb3pp1/np1ppb1p/8/1PP5/P4NP1/3NPPBP/1QRR2K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rf1 Qf6 h4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with 1. Ng5, initiating a tactical sequence involving a knight sacrifice and subsequent material gain. The model's first move Rf1 does not match the correct move and does not reflect the key tactical idea of the puzzle. The continuation (Rf1 Qf6 h4) is unrelated to the winning tactic. The moves are syntactically legal but completely miss the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "51",
+        "input_position": "Jay Bonin vs Angelo Young, New York, 2000",
+        "expected_answer": "Nf6+ Kg7 Nh5+ Kg8 Qxd2",
+        "metadata": {
+          "players": "2bQ1qk1/pp3p1p/4r3/3N4/8/5BP1/PP1b3P/R6K w - - 1 0"
+        }
+      },
+      "prediction": "e5 Nfd7 Re8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Nf6+, initiating a forcing tactical sequence. The model's first move e5 does not match and does not represent the same tactical idea. The subsequent moves (Nfd7, Re8) also do not correspond to the solution line or its motif. The moves are not illegal, but the prediction is completely incorrect relative to the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "52",
+        "input_position": "Jay Bonin vs Dennis Moore, Parsippany, 2007",
+        "expected_answer": "Nd5 Nxd5 Qxd5 Rd8 Qxc5",
+        "metadata": {
+          "players": "r1b2rk1/pp2qpbp/5np1/2n1p3/2P1P3/B1N2N2/P3BPPP/1R1Q1RK1 w - - 1 0"
+        }
+      },
+      "prediction": "cxd5 Bb2 a3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected solution begins with Nd5, initiating a tactical sequence that wins material. The model's first move cxd5 does not match this key move and does not reflect the same tactical idea. While cxd5 is plausible notation and not inherently illegal, it does not correspond to the puzzle’s main tactic. The remaining moves (Bb2, a3) also do not align with the expected continuation.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "53",
+        "input_position": "Boris Privman vs Jay Bonin, Philadelphia, 2002",
+        "expected_answer": "...Nb3+ axb3 Rxc8 b6 Ra8+ Ba6 Rxa6#",
+        "metadata": {
+          "players": "2N2rk1/5p1p/3pp1p1/1P4P1/3nbP2/7P/PP2B3/K4RR1 b - - 0 1"
+        }
+      },
+      "prediction": "h6 Nbd7 a6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Nb3+, initiating the tactical sequence leading to mate. The model's first move 'h6' does not match and does not represent an equivalent winning tactic. The subsequent moves ('Nbd7 a6') also do not reflect the key idea of the solution. The moves are legal but unrelated to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "54",
+        "input_position": "Jeroen Piket vs Vinny Puri, Baguio, 1987",
+        "expected_answer": "Qxe6 Qxe6 R1xe6",
+        "metadata": {
+          "players": "4rr2/1p2Rpkp/p2qb1p1/3p4/1P1P4/P3QN1P/5PP1/4R1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Qxf3 gxf3 hxg3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qxe6, initiating an exchange sacrifice followed by Qxe6 R1xe6. The model instead proposes Qxf3, which does not match the key tactical idea and is unrelated to the solution line. Therefore the first move is incorrect and the sequence does not reflect the intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "55",
+        "input_position": "Jeroen Piket vs Tibor Karolyi, Brussels, 1987",
+        "expected_answer": "Rxe8+ Rxe8 Qf7 Rg8 Rxc7",
+        "metadata": {
+          "players": "2r1r2k/ppn3bp/1q3p2/5p1N/2Q5/8/PP3PPP/2R1R1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Qxe8+ Rxe8 Rxe8+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected solution begins with 1. Rxe8+, a rook sacrifice that deflects the rook and enables the follow-up Qf7 and Rxc7 tactic. The model instead proposes 1. Qxe8+, which does not match the key first move and changes the tactical idea entirely. While the notation is legal-looking and still involves captures on e8, it misses the core rook-sacrifice concept of the puzzle. Therefore the first move is incorrect, though it shows some vague tactical awareness around e8.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "56",
+        "input_position": "Jeroen Piket vs Friso Nijboer, Eindhoven, 1991",
+        "expected_answer": "Qg4+ Ke5 Qe4+ Kf6 Qh4+",
+        "metadata": {
+          "players": "3q4/8/r2p4/5k2/1p1Q4/1P3B2/P5pK/8 w - - 1 0"
+        }
+      },
+      "prediction": "Nxd3 f5 Bf5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with 1. Qg4+, initiating a forcing queen-check sequence. The model instead predicts 1. Nxd3, which does not match the key first move and does not reflect the same tactical idea of repeated queen checks. While the move notation is legal-looking, it is unrelated to the known solution line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "57",
+        "input_position": "Jeroen Piket vs Gerald Hertneck, Tilburg, 1993",
+        "expected_answer": "Qxb8 Rxb8 Re8+ Rxe8 Rxe8#",
+        "metadata": {
+          "players": "1r3rk1/p3Rp1p/q5p1/2pP4/2P5/5pQ1/PB4bP/4R1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Re8 Nb6 Nf8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qxb8, initiating a queen sacrifice to deflect the rook and allow the mating sequence Re8+ followed by Rxe8#. The model instead begins with Re8, which does not match the required tactical idea and skips the necessary deflection on b8. The remaining moves (Nb6, Nf8) are unrelated to the mating motif. The notation is legal-looking, so it is not a hallucination, but the solution is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "58",
+        "input_position": "Martin Martens vs Jeroen Piket, Amsterdam, 1988",
+        "expected_answer": "...Rxg3+ Nxg3 Qxd4+",
+        "metadata": {
+          "players": "1k6/1pb5/5q2/8/3Q3P/4r1P1/1R2N3/6K1 b - - 0 1"
+        }
+      },
+      "prediction": "Nd4 fxg6 Ne5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxg3+, initiating the tactical sequence. The model instead predicts Nd4, which does not match the key move or the tactical idea of the combination. While the move notation itself is legal-looking, it does not correspond to the winning line or an equivalent tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "59",
+        "input_position": "Gererald Hertneck vs Jeroen Piket, Tilburg, 1993",
+        "expected_answer": "...Qxf4 Qxf4 Rd1+",
+        "metadata": {
+          "players": "3r2k1/1P2ppb1/2B3pp/3r1q2/R3pB2/8/2PQ1PPP/2R3K1 b - - 0 1"
+        }
+      },
+      "prediction": "Rxd4 exd4 Ne2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Qxf4, initiating the tactic leading to Qxf4 Rd1+. The model instead predicts Rxd4, which does not match the key move and does not reflect the same tactical idea. The move is not obviously illegal, but it misses the central tactic entirely.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "60",
+        "input_position": "Svetozar Gligoric vs Vladimir Tukmakov, Odessa, 1975",
+        "expected_answer": "Rxc8+ Bxc8 Qc3 Bb7 Qxb4",
+        "metadata": {
+          "players": "2r3k1/pb2qpb1/4p1p1/1p2P2p/1n1P1N1P/1B4Q1/P2B1PP1/2R3K1 w - - 1 0"
+        }
+      },
+      "prediction": "dxc5 h3 Na4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rxc8+, initiating a tactical exchange sacrifice. The model's first move is dxc5, which does not match the correct move and does not represent the same tactical idea. The predicted sequence (dxc5 h3 Na4) is unrelated to the solution line and does not demonstrate the key tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "61",
+        "input_position": "Svetozar Gligoric vs Gyula Sax, Vrbas, 1977",
+        "expected_answer": "Qc3 Bf5 Qc8+",
+        "metadata": {
+          "players": "6k1/p4r1p/1p4pB/3qp2P/8/6Q1/2b2PP1/2R3K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rxf6 Bxf6 Rdc1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The correct tactic begins with 1. Qc3, preparing the key follow-up Qc8+. The model instead proposes 1. Rxf6, which does not match the expected first move and does not reflect the same tactical idea. While the move is not obviously illegal, it represents a different plan and misses the puzzle’s core motif.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "62",
+        "input_position": "Svetozar Gligoric vs Georgi Tringov, Scara, 1980",
+        "expected_answer": "Rde3 R5e7 Qxc7",
+        "metadata": {
+          "players": "4r3/p1q3kp/1pb3p1/3pr3/5Q2/3R3P/PP3PP1/3BR1K1 w - - 1 0"
+        }
+      },
+      "prediction": "f6 a6 Re8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rde3, initiating the tactical sequence. The model's first move f6 does not match and does not represent the same tactical idea. The subsequent moves (a6, Re8) also do not align with the winning line. The moves are legal-looking but completely miss the tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "63",
+        "input_position": "Norman MacLeod vs Jackson Showalter, New York, 1889",
+        "expected_answer": "...Bg4",
+        "metadata": {
+          "players": "5rk1/p1p2ppp/8/2b5/2Pq4/5QPb/PP5P/R1BR3K b - - 0 1"
+        }
+      },
+      "prediction": "Re3 Nf6+ Qe3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Bg4, but the model's first move is Re3, which does not match the solution and does not reflect the same tactical idea. The sequence provided does not correspond to the known tactic from the position.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "64",
+        "input_position": "Milko Popchev vs Sergey Dolmatov, Polanica Zdroj, 1987",
+        "expected_answer": "...Bxh2+ Kxh2 Qxf1",
+        "metadata": {
+          "players": "5r1k/p5pp/8/N2p4/1Pq1pbQ1/P7/5PPP/5RK1 b - - 0 1"
+        }
+      },
+      "prediction": "Bd3 Be2 O-O",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactic begins with ...Bxh2+ followed by Kxh2 Qxf1. The model's first move is Bd3, which does not match the key sacrifice Bxh2+ and does not represent the same tactical idea. The sequence Bd3 Be2 O-O also does not correspond to the mating/material-winning tactic in the position. Moves are syntactically valid but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "65",
+        "input_position": "Erich Cohn vs Alfred Moewig, Barmen, 1905",
+        "expected_answer": "Nf3+ Kxg4 Ne5+ Kh3 Nxd7",
+        "metadata": {
+          "players": "8/p2r2pp/PpR5/6k1/2KNn1P1/4P3/7P/8 w - -1 0"
+        }
+      },
+      "prediction": "Qe8+ Kxe8 Rd8+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Nf3+, initiating the knight sacrifice combination. The model instead proposes Qe8+, which does not match the key tactical idea of the puzzle. While the notation is legal, it does not correspond to the known winning line or the core tactic, so the prediction is considered incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "66",
+        "input_position": "Janos Gajdos vs Erich Cohn, Barmen, 1905",
+        "expected_answer": "...Rxb3 Rxb3 Bxc4+ Ke1 Bxb3",
+        "metadata": {
+          "players": "1r6/4k1b1/2ppb2p/2p1p1p1/2P1P3/1PN5/3B1PPP/1R3K2 b - - 0 1"
+        }
+      },
+      "prediction": "Bxf7+ Rxf7 Nxf7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Rxb3, initiating a tactical sequence with a rook sacrifice on b3. The model instead predicts Bxf7+, which is a completely different idea and does not match the key tactic of the puzzle. The move itself is legal in many positions but does not correspond to the correct combination or objective here.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "67",
+        "input_position": "Milan Vidmar Sr vs Erich Cohn, Carlsbad, 1911",
+        "expected_answer": "...Qxe4 Nxe4 Ne2+ Kh2 Nxc3",
+        "metadata": {
+          "players": "r2rb1k1/pp3pp1/4p1p1/1P2B3/2PnR2q/2Q3NP/P4PP1/R5K1 b - - 0 1"
+        }
+      },
+      "prediction": "Qxh7+ Kxh7 Rh3#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qxe4, starting a tactical sequence involving exchanges and a knight fork (...Ne2+). The model instead proposes Qxh7+ followed by a mating idea (Qxh7+ Kxh7 Rh3#), which does not match the actual tactical theme and is unrelated to the known solution. The first move is different and not a recognized alternative winning line for this position.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "68",
+        "input_position": "Jesus De La Villa Garcia vs Xavier Rechi Montes, Andorra, 2000",
+        "expected_answer": "Ngxf6+ exf6 Nxd6",
+        "metadata": {
+          "players": "2b5/p3p2k/2pn1b1p/4pqp1/2P1N1N1/1P1P3P/P2B2P1/4Q2K w - - 1 0"
+        }
+      },
+      "prediction": "h4 a4 Qd2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Ngxf6+, initiating a tactical sequence. The model predicts h4 as the first move, which does not match the correct move and does not represent the same tactical idea. The moves listed are legal in general notation but unrelated to the puzzle's solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "69",
+        "input_position": "Pedro Aparicio Navarro vs Jesus De La Villa Garcia, Zaragoza, 1993",
+        "expected_answer": "...Rxd3+ Nxd3 Qc2+ Ke3 Qe2#",
+        "metadata": {
+          "players": "2kr3r/ppp2ppp/2n5/4p3/4P3/Pq1B4/QP1K1PPP/R1BbN2R b - - 0 1"
+        }
+      },
+      "prediction": "a4 a3 O-O",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxd3+, initiating a forcing mating sequence. The model's first move is a4, which does not match the required move and does not reflect the tactical idea of the puzzle. The subsequent moves (a3, O-O) also do not relate to the mating combination. The notation is legal-looking but the line is completely unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "70",
+        "input_position": "Jesus Baron Rodriguez vs S Radisic, Traben, 1993",
+        "expected_answer": "Qa4",
+        "metadata": {
+          "players": "r1b1k2r/2p1qpp1/p1pp1n1p/b3p3/4P3/2PP1N1P/PP2NPP1/R1BQ1RK1 w kq - 1 0"
+        }
+      },
+      "prediction": "Be6 b5 Bxe2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is Qa4, but the model's first move is Be6, which does not match the solution and does not represent the same tactical idea. The moves given are legal-looking but unrelated to the puzzle's key concept.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "71",
+        "input_position": "Jesus Baron Rodriguez vs Jose Naya Sancho, Zaragoza, 1999",
+        "expected_answer": "Rxh7+ Kxh7 Qh3+ Kg8 Qh6",
+        "metadata": {
+          "players": "2q2r1k/1n3p1p/pp1rpPp1/2p5/2P2P2/3Q3R/PB4PP/3R2K1 w - - 1 0"
+        }
+      },
+      "prediction": "Qxh7+ Nf6+ Rc3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is 1.Rxh7+. The model instead proposes 1.Qxh7+, which does not match the correct sacrifice initiating the tactic. The subsequent moves (Nf6+ Rc3) also do not follow the known mating pattern (…Kxh7 Qh3+ Kg8 Qh6) and do not reflect the same tactical idea. The notation itself is legal-looking, so it is not a hallucination, but the line misses the core tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "72",
+        "input_position": "V Guerrero vs Jesus Baron Rodriguez, Spain, 1991",
+        "expected_answer": "...c5 N4b3 Bb5",
+        "metadata": {
+          "players": "1r2r1k1/3b1ppp/pqpp1nn1/8/2QNP3/5P2/PPRNB1PP/5R1K b - - 0 1"
+        }
+      },
+      "prediction": "Rxe7 dxe7 Nxe7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...c5, while the model predicts Rxe7. This does not match the key move of the solution and does not reflect the same tactical idea indicated by the ground truth sequence (...c5 N4b3 Bb5). The move is not obviously illegal, but it is unrelated to the correct line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "73",
+        "input_position": "Juan Gil Reguera vs Jesus Baron Rodriguez, La Coruna, 1996",
+        "expected_answer": "...Bg4 Qg3 Nh5 Qh4 g5",
+        "metadata": {
+          "players": "r1q1r1k1/pp3pp1/2p2n1p/3pPb2/3P4/2N1PQ2/PP3PBP/R4R1K b - - 0 1"
+        }
+      },
+      "prediction": "Qg5 Nd5 g5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Bg4, initiating the tactical idea of driving the queen and following with ...Nh5 and ...g5. The model instead proposes Qg5 as the first move, which does not match the key move and does not reflect the same tactical motif. The moves given are legal but do not correspond to the intended solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "74",
+        "input_position": "Pedro Mascaro March vs Jesus Baron Rodriguez, Ponferrada, 1997",
+        "expected_answer": "...Nxe5 Qxe5 Qxe5 dxe5 Rxd3",
+        "metadata": {
+          "players": "2rr2k1/4bppp/N3p3/1p1qN3/1PnP4/P2R4/4QPPP/3R2K1 b - - 0 1"
+        }
+      },
+      "prediction": "Kb4 Ka6 Kb6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Nxe5, initiating a tactical sequence to win material. The model instead proposes Kb4 as the first move, which does not match the required tactic and shows no relation to the Nxe5 idea. The moves are syntactically legal chess notation, so not a hallucination, but they are completely unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "75",
+        "input_position": "Jesus Garrido Dominguez vs Matias Perez Candelario, Oropesa, 2000",
+        "expected_answer": "Rxe6 Rxe6 Bxd5",
+        "metadata": {
+          "players": "4rrk1/ppq3pp/4b3/2pn1p1N/3p4/3P1B1P/PPP2PP1/1R1QR1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rxf6 Nxc4+ a4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Rxe6, but the model predicts Rxf6. This does not match the key tactical idea of the solution. The move is not obviously illegal, so it is not a hallucination, but it fails to identify the correct sacrifice and follow-up (Rxe6 Rxe6 Bxd5).",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "76",
+        "input_position": "Jesus Garrido Dominguez vs Nicolas Natalicchio Escalante, San Agustin, 2012",
+        "expected_answer": "Nh5+",
+        "metadata": {
+          "players": "r4r2/p1p1qpk1/4bnpp/2p3Q1/3pP3/3B2N1/PPP2PPP/2K1R2R w - - 1 0"
+        }
+      },
+      "prediction": "Nxg7+ e6 Rg1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected key move is Nh5+. The model instead starts with Nxg7+, which does not match the required first move. While Nxg7+ is syntactically legal and suggests some attacking intent, it does not correspond to the main tactical idea of the puzzle. Therefore the first move is incorrect, though not a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "77",
+        "input_position": "M A Justiniano vs Jesus Garrido Dominguez, Sevilla, 2002",
+        "expected_answer": "...Rxg2+ Kxg2 Be4+",
+        "metadata": {
+          "players": "6k1/p5Pp/2pq2bQ/3p4/3P4/6P1/Pr4BP/5RK1 b - - 0 1"
+        }
+      },
+      "prediction": "Rxc4+ Rxc4 Rd1+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Rxg2+, initiating a forcing tactic with ...Be4+. The model instead predicts Rxc4+, which does not match the key move or the tactical idea of the solution. While the notation is legal-looking and not gibberish, it represents a different line and does not reflect the intended combination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "78",
+        "input_position": "Jesus Iruzubieta Villaluenga vs Juan Alonso Arburu, Euskadi, 2008",
+        "expected_answer": "Rxe6 Qxd2 Rxe8+",
+        "metadata": {
+          "players": "r1b1r1k1/p4pp1/2pRn1n1/4p1q1/RB2P3/1N4p1/1PPQ1P1P/5B1K w - - 1 0"
+        }
+      },
+      "prediction": "Bxg7 Rc7 Rd1+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is 1. Rxe6, but the model proposes 1. Bxg7, which does not match the correct first move and does not reflect the same tactical idea as the Rxe6 sacrifice followed by Rxe8+. The predicted line is legal in notation but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "79",
+        "input_position": "Jesus Iruzubieta Villaluenga vs Marcos Camacho Collados, Leiria, 2017",
+        "expected_answer": "Rxf8+ Bxf8 Qf7+ Kh8 Qxf8+ Kh7 Qh6+ Kg8 Rf8#",
+        "metadata": {
+          "players": "5rk1/2n2R2/8/1p4PQ/1bp1q3/8/2P1r2P/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "Rg4 Bxe4 Rd8+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is the tactical sacrifice Rxf8+. The model instead proposes Rg4, which does not match the key move and does not reflect the mating combination or tactical idea of the solution. The moves given are legal-looking but unrelated to the correct line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "80",
+        "input_position": "Adrian Galiana Fernandez vs Jesus Iruzubieta Villaluenga, La Roda, 2017",
+        "expected_answer": "...Rxe3 Qxe3 Bd4",
+        "metadata": {
+          "players": "r3r1k1/3p1pp1/2Pq3p/p7/Rp3PP1/1PbPBQ2/2P4P/5RK1 b - - 0 1"
+        }
+      },
+      "prediction": "Re8+ Kxe8 Qe6+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxe3, but the model predicts Re8+. This does not match the key move or tactical idea of the solution (...Rxe3 followed by Qxe3 Bd4). The move Re8+ is different and does not reflect the same combination. While the notation is legal, it is not a correct or equivalent tactical alternative.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "81",
+        "input_position": "Jesus Nogueiras Santiago vs Dimitar Donchev, Varna, 1982",
+        "expected_answer": "e5 Ne7 Rxc8+ Nxc8 Bb7",
+        "metadata": {
+          "players": "2r3k1/p4p1p/1bn1p1p1/8/4P3/B4B2/P1R2PPP/6K1 w - - 1 0"
+        }
+      },
+      "prediction": "Qxb2 Kd2 f6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with the key move e5. The model's first move is Qxb2, which does not match the expected move and does not reflect the same tactical idea as the given solution line (e5 Ne7 Rxc8+ Nxc8 Bb7). The moves are legal-looking but unrelated to the puzzle's tactic, indicating a completely incorrect line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "82",
+        "input_position": "Jesus Nogueiras Santiago vs Carlos Bielicki, Buenos Aires, 2003",
+        "expected_answer": "Nf5 Re6 Ne7+",
+        "metadata": {
+          "players": "4Rnk1/p1p2pp1/1p1r3p/3b4/2PN4/3B4/P4PPP/6K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rxf6 Bxe4 h3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected solution begins with Nf5, initiating the key knight maneuver (Nf5–e7+) central to the tactic. The model instead proposes Rxf6 as the first move, which does not match the required idea and is not an identified alternative winning line. The move is legal-looking but unrelated to the intended tactical sequence.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "83",
+        "input_position": "Vladislav Kovalev vs Anish Giri, Herceg Novi, 2005",
+        "expected_answer": "Qxf8+ Kxf8 Bh6+ Ke7 Rxd4",
+        "metadata": {
+          "players": "rnb1kb2/ppp2p1p/4pn1Q/8/3qp1r1/2N5/PPPB1PPP/2KR1BNR w q - 1 0"
+        }
+      },
+      "prediction": "cxd5 Bg2 a3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with the forcing move Qxf8+. The model's first move is cxd5, which does not match the key tactical idea or the correct line. The predicted sequence shows no connection to the sacrifice on f8 followed by Bh6+ and Rxd4, so it does not reflect the puzzle's tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "84",
+        "input_position": "Vladislav Kovalev vs Andrei Volokitin, Dubai, 2014",
+        "expected_answer": "Qxg7+ Rxg7 Rf8+",
+        "metadata": {
+          "players": "6rk/6rp/pp2pQ2/3p4/P5R1/7P/2q3P1/5R1K w - - 1 0"
+        }
+      },
+      "prediction": "f5 a3 Rf3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qxg7+, initiating a queen sacrifice leading to Rf8+. The model's first move is f5, which does not match the key tactical idea and is unrelated to the combination. The sequence provided (f5 a3 Rf3) does not reflect the mating or forcing tactic in the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "85",
+        "input_position": "Vladislav Kovalev vs Ritvars Reimanis, Wroclaw, 2014",
+        "expected_answer": "Qc4+ Kh8 Rxc8",
+        "metadata": {
+          "players": "2r2rk1/pp4pp/1q6/2R5/1n1Q4/4pP2/P5PP/4RBK1 w - - 1 0"
+        }
+      },
+      "prediction": "b5 O-O Be6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qc4+. The model instead predicts b5 as the first move, which does not match the solution and does not reflect the same tactical idea leading to Rxc8. The moves given are legal chess notation but unrelated to the puzzle’s winning line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "86",
+        "input_position": "Vladislav Kovalev vs Michael Bezold, Berlin, 2015",
+        "expected_answer": "Bxg7 Kxg7 h4 Ne6 Nd6",
+        "metadata": {
+          "players": "r5k1/1q3pb1/6pp/4B1n1/1pN1b3/6NP/1PP2QP1/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "e5 a5 Bd7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bxg7, initiating the key tactical idea of sacrificing on g7. The model instead predicts e5, which does not match the correct move and does not reflect the same tactical concept. The sequence given (e5 a5 Bd7) shows no relation to the intended combination. The moves are legal but strategically unrelated to the puzzle solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "87",
+        "input_position": "Vladislav Kovalev vs Hong Zhu, Philadelphia, 2015",
+        "expected_answer": "Qxf6 exf6 Rxe8+",
+        "metadata": {
+          "players": "4r1k1/1pq1pp1p/p2p1bp1/2rP4/P1PN4/1P3Q1P/4RPP1/4R1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rxe6 fxe6 d5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected tactic begins with Qxf6, a key queen sacrifice to deflect the defender and allow Rxe8+. The model instead starts with Rxe6, which does not match the critical first move and does not reflect the same tactical idea. The sequence Rxe6 fxe6 d5 does not correspond to the intended combination. Moves appear syntactically legal but are strategically incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "88",
+        "input_position": "Vladislav Kovalev vs Igor Malakhov, Minsk, 2015",
+        "expected_answer": "Qd6+ Rc6 Qb4+",
+        "metadata": {
+          "players": "3Q4/2r2p2/1k4p1/4p2p/8/7P/1P3PPK/4r3 w - - 1 0"
+        }
+      },
+      "prediction": "b5 c5 a6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected line begins with Qd6+. The model's first move is b5, which does not match the correct move and does not reflect the same tactical idea. The sequence b5 c5 a6 appears unrelated to the puzzle's solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "89",
+        "input_position": "H Ettehadi vs Alireza Firouzja, Tabriz, 2017",
+        "expected_answer": "...Be5 g3 g5",
+        "metadata": {
+          "players": "r4rk1/pb5p/1pnq2p1/2p5/3bPBB1/P2P1Q2/1P4PP/R2N1R1K b - - 0 1"
+        }
+      },
+      "prediction": "Rxd5 Nxd5 Rg5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Be5, but the model predicts Rxd5. This does not match the key move of the solution and represents a different tactical idea. The move is not clearly illegal, but it fails to capture the intended tactic beginning with ...Be5 followed by g3 and g5.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "90",
+        "input_position": "Hrant Melkumyan vs Parham Maghsoodloo, St. Petersburg, 2018",
+        "expected_answer": "...Nb3 Rad1 Nd2",
+        "metadata": {
+          "players": "3rk2r/4bppp/pq2b3/1p2P3/2pnQ1B1/P1N3B1/1P3PPP/R4RK1 b k - 0 1"
+        }
+      },
+      "prediction": "Rxe3 Nf4 Rxe2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Nb3, while the model predicts Rxe3. The first move does not match and does not reflect the same tactical idea as the Nb3 line (...Nb3 Rad1 Nd2). The sequence appears unrelated to the puzzle solution, though not necessarily illegal.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "91",
+        "input_position": "Bogdan-Daniel Deac vs Lukasz Jarmula, Budapest, 2018",
+        "expected_answer": "Nf5 Rd7 Qc3",
+        "metadata": {
+          "players": "r5k1/1q2rppp/ppQ5/3p4/3N4/3nP3/PP3PPP/2R2RK1 w - - 1 0"
+        }
+      },
+      "prediction": "Qb6 Qc7 a5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Nf5, but the model predicts Qb6. This does not match the key tactical move and does not appear to represent the same tactical idea. The moves given are syntactically legal-looking but unrelated to the solution line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "92",
+        "input_position": "George Stoleriu vs Bogdan-Daniel Deac, Olanesti, 2018",
+        "expected_answer": "...f5 Bf3 e4",
+        "metadata": {
+          "players": "r2b1r2/pp3pkp/6p1/3Pp3/4B3/3RP3/PP4PP/2R3K1 b - - 0 1"
+        }
+      },
+      "prediction": "cxd5 b4 Qb3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...f5, but the model predicts cxd5. This does not match the key move and there is no indication it represents an equivalent tactical idea. The subsequent moves (b4, Qb3) also do not align with the expected continuation (...Bf3 e4). The moves are legal in notation but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "93",
+        "input_position": "Adam Bohus vs Andrey Esipenko, Porec, 2015",
+        "expected_answer": "...Qd3+ Kg2 Qc2+ Kf1 Qxb1+",
+        "metadata": {
+          "players": "4k2r/p2n1pp1/4p3/2P5/3P1P2/2q1pQP1/P6P/1R3K1R b k - 0 1"
+        }
+      },
+      "prediction": "Qc7 Rfe8 h6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected line begins with the forcing move ...Qd3+. The model instead predicts Qc7 as the first move, which does not match the correct tactic and does not reflect the same forcing queen-check idea leading to material gain (...Qxb1+). The sequence given (Qc7 Rfe8 h6) is unrelated to the tactical solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "94",
+        "input_position": "Sergey Karjakin vs Andrey Esipenko, Riyadh, 2017",
+        "expected_answer": "...Bxb2+ Rxb2 Qc1+ Rb1 Nc2+",
+        "metadata": {
+          "players": "2kr3r/pp3ppp/4p3/4P2N/2Pn1P2/b1qP3P/PB1R1QP1/K4B1R b - - 0 1"
+        }
+      },
+      "prediction": "Qxc4 f5 Ra7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Bxb2+. The model instead predicts Qxc4 as the first move, which does not match the tactical idea of the puzzle and is unrelated to the forcing sequence (...Bxb2+ Rxb2 Qc1+ Rb1 Nc2+). While the notation is legal-looking, it does not correspond to the correct tactic or a comparable winning alternative.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "95",
+        "input_position": "Hrant Melkumyan vs Andrey Esipenko, Riyadh, 2017",
+        "expected_answer": "...e4 Bf1 Bxc3",
+        "metadata": {
+          "players": "r1q2rk1/1b3pp1/p4b1p/3pp3/P7/1NPBP1P1/3Q1P1P/RR4K1 b - - 0 1"
+        }
+      },
+      "prediction": "Bxh7+ O-O Qe2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...e4 (a pawn push by Black). The model predicts Bxh7+, which is a completely different move and from the opposite side. It does not match the key tactical idea of the solution line (...e4 Bf1 Bxc3) and shows no alignment with the correct sequence.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "96",
+        "input_position": "M Amin Tabatabaei vs Chithambaram Aravindh, Moscow, 2018",
+        "expected_answer": "Nf8+ Kh8 Qg6",
+        "metadata": {
+          "players": "2rrb3/pp3Bbk/5QNp/q7/3P4/8/PP4PP/2RR2K1 w - - 1 0"
+        }
+      },
+      "prediction": "a4 Bf4 h3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Nf8+, initiating a tactical sequence (Nf8+ Kh8 Qg6). The model instead proposes a4, which does not match the key move or the tactical idea and is not a recognized winning alternative in this context. The moves are legal but unrelated to the puzzle's solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "97",
+        "input_position": "Jinshi Bai vs Murad Nuri, Kocaeli, 2013",
+        "expected_answer": "Qxh5+ Kxh5 Bd1+ Kh6 Rf4",
+        "metadata": {
+          "players": "r2q1n2/1p1b4/p2p1p1k/2pPrP1p/2P4Q/P5RP/1PB3P1/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "O-O-O h4 Ne5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with the tactical move Qxh5+. The model's first move O-O-O does not match and does not reflect the same tactical idea. There is no indication that O-O-O is an equivalent winning alternative in this position, and the rest of the sequence (h4, Ne5) does not align with the mating or forcing line involving Qxh5+, Bd1+, and Rf4.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "98",
+        "input_position": "Jinshi Bai vs V Lozhnikov, Kocaeli, 2013",
+        "expected_answer": "Ned6",
+        "metadata": {
+          "players": "7k/pp4R1/2p4p/3n1N2/1n2N3/4r3/PP4PP/5K2 w - - 1 0"
+        }
+      },
+      "prediction": "Qxh7+ Kxh7 Ng6+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Ned6, but the model predicts Qxh7+. This does not match the key move of the puzzle. While Qxh7+ is a plausible tactical idea in many positions and the notation is legal, it does not correspond to the known solution starting with Ned6, indicating the model missed the core tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "99",
+        "input_position": "Jinshi Bai vs Markus Watzlawek, Neustadt a.d. Weinstrasse, 2018",
+        "expected_answer": "Re8+ Rxe8 Rxe8+ Nd8 Qd2",
+        "metadata": {
+          "players": "1k3r2/ppq5/2n1R3/2p3rp/8/2P3P1/PPQ2PP1/4R1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Qe1+ Qe2 Qe3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Re8+, initiating a tactical exchange sacrifice. The model instead starts with Qe1+, which does not match the key move or tactical idea. The follow-up sequence (Qe1+ Qe2 Qe3) also does not reflect the intended tactic and appears incoherent with normal move alternation, though not clearly illegal. Overall, the prediction misses the core idea.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "100",
+        "input_position": "Jinshi Bai vs Nima Javanbakht, Hamedan, 2018",
+        "expected_answer": "Rd7 Re7 Qc7",
+        "metadata": {
+          "players": "4rrk1/pb3qpp/1p1Rp3/2p1Q3/2P5/P1P2P2/2B3PP/3R2K1 w - - 1 0"
+        }
+      },
+      "prediction": "d4 Nbd2 a4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key first move is Rd7, initiating the tactical sequence Rd7 Re7 Qc7. The model instead predicts d4 followed by Nbd2 and a4, which does not match the key idea or first move and shows no relation to the intended tactic. The moves are syntactically legal but represent a completely different plan.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "101",
+        "input_position": "Antonios Pavlidis vs Jinshi Bai, Kocaeli, 2013",
+        "expected_answer": "...Rd2 Rxc6 Nfd5",
+        "metadata": {
+          "players": "1r4k1/5ppp/2pR1n2/p4P2/P2N4/2n5/2B1rPPP/5RK1 b - - 0 1"
+        }
+      },
+      "prediction": "Be2 O-O Nb1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rd2, but the model predicts Be2 as the first move, which does not match the correct tactic or the main idea of the solution. The moves given are legal-looking but unrelated to the required tactical sequence (...Rd2 Rxc6 Nfd5), so the prediction is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "102",
+        "input_position": "Jesus Diez Del Corral vs Napoleon Garces, Leipzig, 1960",
+        "expected_answer": "Rxc8 Bxc8 Qe8+",
+        "metadata": {
+          "players": "2rb2k1/1b3pp1/p2p3p/3Np3/QP2q3/2R5/5PPP/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "bxc3 Qe3 Rxc3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rxc8, initiating a tactical exchange sacrifice. The model instead predicts bxc3 as the first move, which does not match the key idea or the main tactical sequence. There is no clear connection to the intended tactic (Rxc8 Bxc8 Qe8+), so the prediction is considered incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "103",
+        "input_position": "Jesus Diez Del Corral vs Antonio Tauler, Pamplona, 2001",
+        "expected_answer": "Nb5 Qd7 Qxd5 Qxd5 Nc7+",
+        "metadata": {
+          "players": "rnb1kb1r/pp3ppp/3q4/3np3/3N4/2P5/PP3PPP/RNBQKB1R w KQkq - 1 0"
+        }
+      },
+      "prediction": "Qb6+ Ka8 Qa7#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected solution begins with 1. Nb5, initiating a tactical sequence involving Qd7 and Nc7+. The model instead proposes 1. Qb6+ followed by a quick mate idea (Qa7#), which does not match the known tactic from the position. While the notation itself is legal-looking and not gibberish, the first move is different from the correct solution and does not reflect the same tactical concept. Hence it receives a low score.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "104",
+        "input_position": "Jesus Nogueiras Santiago vs Luis Fonseca De Olivera, Internet, 2003",
+        "expected_answer": "f5 gxf5 exf5 Bxf5 Rxf5 Qxf5 Be4",
+        "metadata": {
+          "players": "r4rn1/pppq1pbk/2npb1pp/4p3/2P1PP2/2NPB1PP/PP2N1BK/R2Q1R2 w - - 1 0"
+        }
+      },
+      "prediction": "d5 Kf1 Kg2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is f5, initiating a tactical sequence. The model instead predicts d5, which does not match the key move and does not reflect the same tactical idea. The moves listed (d5 Kf1 Kg2) are syntactically valid but unrelated to the solution line, indicating no alignment with the intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "105",
+        "input_position": "Jesus Nogueiras Santiago vs Goran Todorovic, Internet, 2005",
+        "expected_answer": "Ne7+ Kh8 Rxh7+ Kxh7 Qh5#",
+        "metadata": {
+          "players": "1r3rk1/p4ppp/b1N1p3/3p2P1/3PnP2/1Pq5/P2N2P1/R2QK2R w KQ - 1 0"
+        }
+      },
+      "prediction": "Rxh8+ O-O-O O-O",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The correct tactic starts with Ne7+ leading to the forced mating line Ne7+ Kh8 Rxh7+ Kxh7 Qh5#. The model instead predicts Rxh8+ followed by castling moves, which does not match the key first move or the mating idea. The sequence also shows no relation to the tactical motif of the puzzle, so it receives no partial credit.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "106",
+        "input_position": "Vlastimil Hort vs Jesus Nogueiras Santiago, Salonika, 1984",
+        "expected_answer": "...Rd1+ Kg2 Ne3+ Kh3 Qf5+",
+        "metadata": {
+          "players": "4RQ2/5ppk/2p2q2/5n1p/p3N3/P5P1/1P1r1P1P/6K1 b - - 0 1"
+        }
+      },
+      "prediction": "Bxa2 fxg6 c2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rd1+, initiating a forcing checking sequence. The model instead predicts Bxa2 as the first move, which does not match the correct tactic and does not reflect the same checking/forcing idea. The remainder of the sequence (fxg6 c2) is unrelated to the known tactical line. While the moves are not obviously illegal, they show no alignment with the puzzle's solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "107",
+        "input_position": "Ioannis Papaioannou vs Jesus Nogueiras Santiago, Chalkidiki, 1992",
+        "expected_answer": "...Rd1+ Kg2 Rg1+ Kh3 Ng5+ Kh4 Nxe6",
+        "metadata": {
+          "players": "3r2k1/p6p/4R3/2p5/N3n3/4p1P1/P3Rb1P/7K b - - 0 1"
+        }
+      },
+      "prediction": "Qe7 e5 a5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rd1+, initiating a forcing tactical sequence. The model instead predicts Qe7 as the first move, which does not match the key tactic and does not represent the same attacking idea. The sequence provided (Qe7 e5 a5) is unrelated to the mating attack and does not reflect the correct line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "108",
+        "input_position": "Thomas Luther vs Zoltan Varga, Brno, 1991",
+        "expected_answer": "Be4 Qxe4 Qxf6+ Kg8 Qg7#",
+        "metadata": {
+          "players": "4r2k/4qp1p/pr1b1p1B/2pB1Q2/8/2P5/P1P3PP/3R3K w - - 1 0"
+        }
+      },
+      "prediction": "a5 Qc7 Re8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Be4, initiating the tactical sequence leading to mate. The model's first move a5 does not match this move and does not represent the same tactical idea. The subsequent moves (Qc7, Re8) also do not correspond to the mating line. The moves are legal-looking but unrelated to the puzzle solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "109",
+        "input_position": "Thomas Luther vs Nikola Stajcic, Budapest, 1992",
+        "expected_answer": "Qxg6 fxg6 Be6+",
+        "metadata": {
+          "players": "3r1rk1/5pp1/p5q1/1pbPp2R/4Q1BP/2P5/PP6/1K3R2 w - - 1 0"
+        }
+      },
+      "prediction": "Bxd6 Qf6 Bxd4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with Qxg6, initiating the key tactical idea (a queen sacrifice followed by Be6+). The model instead proposes Bxd6 as the first move, which does not match the critical tactic and does not reflect the same attacking concept. The moves are legal-looking but unrelated to the solution, indicating a completely incorrect line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "110",
+        "input_position": "Thomas Luther vs Nasib Ginting, Liechtenstein, 1992",
+        "expected_answer": "Rxf8+ Kxf8 Qxd6+ Kg8 Qg3+ Kf8 Qg7+",
+        "metadata": {
+          "players": "2r1kbR1/5p2/3p1P1p/qp6/4P3/1bN5/1PnQ4/1K1R4 w - - 1 0"
+        }
+      },
+      "prediction": "Kh2 Rd2+ Kh3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is the tactical sacrifice Rxf8+, but the model's first move is Kh2, which does not match and does not represent an equivalent winning tactic. The predicted sequence shows no connection to the tactical idea of the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "111",
+        "input_position": "Thomas Luther vs Olivier Touzane, Lippstadt, 1994",
+        "expected_answer": "Qxe6+ fxe6 Bg6#",
+        "metadata": {
+          "players": "1r2kb1r/3n1pp1/p2pp2p/6B1/1pQ1BP2/1N2q1P1/PPPN3P/2K4R w k - 1 0"
+        }
+      },
+      "prediction": "Nxe4 Ngxe4 f3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with the key tactical sacrifice 1. Qxe6+, leading to a forced mate after ...fxe6 2. Bg6#. The model instead predicts 1. Nxe4, which does not match the required first move and does not reflect the mating idea of the puzzle. The moves are syntactically valid chess notation, so it is not a hallucination, but the tactic is completely missed.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "112",
+        "input_position": "Istvan Csom vs M Batres, Lugano, 1968",
+        "expected_answer": "Rxc8 Qxc8 Ne7+",
+        "metadata": {
+          "players": "2rq1rk1/3n1pbp/3pbnp1/1p1Np1B1/1P2P3/2R3P1/P2QNPBP/R5K1 w - - 1 0"
+        }
+      },
+      "prediction": "O-O dxc5 a3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is 1. Rxc8, initiating the tactical sequence Rxc8 Qxc8 Ne7+. The model instead begins with 1. O-O, which is unrelated to the tactic and does not capture on c8 or initiate the combination. The subsequent moves (dxc5, a3) also do not reflect the intended tactical idea. The moves are legal but completely miss the puzzle's solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "113",
+        "input_position": "Istvan Csom vs Jan Plachetka, Berlin, 1979",
+        "expected_answer": "Rd8+",
+        "metadata": {
+          "players": "1r4k1/1Q1R1p2/4p1pp/1q6/1p6/1P3PP1/5PKP/8 w - - 1 0"
+        }
+      },
+      "prediction": "Bxe7 d5 Re1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is Rd8+. The model's first move is Bxe7, which does not match the correct tactic and does not represent the same idea. The sequence given (Bxe7 d5 Re1) does not correspond to the puzzle's tactical solution. The moves are legal in notation, so this is not a hallucination, but the solution is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "114",
+        "input_position": "Istvan Csom vs Vaszilij Sikula, Hungary, 2003",
+        "expected_answer": "Nf6",
+        "metadata": {
+          "players": "1n1rr2k/p2q2bp/1pppb1p1/3N1p2/2PB1P2/1P1Q1BPP/P4P2/2RR2K1 w - - 1 0"
+        }
+      },
+      "prediction": "Bf4 h3 Be3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is Nf6, but the model's first move is Bf4, which does not match and does not represent the same tactical idea. The subsequent moves (h3, Be3) also do not align with the expected tactic. The moves are syntactically legal but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "115",
+        "input_position": "Andre Lombard vs Istvan Csom, Athens, 1969",
+        "expected_answer": "...Rxd4",
+        "metadata": {
+          "players": "3r2k1/2q2ppp/p3p1b1/3rR3/1p1N1Q1P/1P4B1/1PPR2P1/2K5 b - - 0 1"
+        }
+      },
+      "prediction": "Ne5 Rfe1 h3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is ...Rxd4, but the model's first move is Ne5, which does not match the solution and does not represent the same tactical idea. The moves listed are legal but unrelated to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "116",
+        "input_position": "Tom O'Donnell vs Istvan Csom, Slofok, 1990",
+        "expected_answer": "...Qxc7 Rxc7 Nd5",
+        "metadata": {
+          "players": "3r3k/p1Qq2p1/1p5p/4p3/3rNn2/2R1R2P/PP3PPK/8 b - - 0 1"
+        }
+      },
+      "prediction": "Nh2 Nd1 Nd5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qxc7, but the model predicts Nh2 as the first move, which does not match the key tactic and does not represent the same idea (capturing on c7 followed by Rxc7 Nd5). The sequence shows no alignment with the intended combination, so it is considered completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "117",
+        "input_position": "Alexander Hoenig vs Istvan Csom, Hungary, 1991",
+        "expected_answer": "...Rd2 Qc1 Rxf2 Kxf2 Nd3+",
+        "metadata": {
+          "players": "6k1/p2q1pp1/3rp2p/4n3/2p1P3/2P5/PPQ2NPP/1R4K1 b - - 0 1"
+        }
+      },
+      "prediction": "a3 Qd2 c5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rd2, initiating the tactical sequence. The model instead predicts 'a3' as the first move, which does not match the correct move and does not represent an alternative winning tactic. The sequence 'a3 Qd2 c5' also shows no relation to the tactical idea involving ...Rd2 followed by ...Rxf2 and ...Nd3+. Therefore the prediction is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "118",
+        "input_position": "Janis Klovans vs Istvan Csom, Saint Vincent, 2001",
+        "expected_answer": "...Qa5+",
+        "metadata": {
+          "players": "r3k2r/ppqnn1bp/2p1p1p1/1P1pPp2/N2P1PP1/3B1Q1P/P1P2B2/1R2K2R b Kkq - 0 1"
+        }
+      },
+      "prediction": "Rxe8+ Bd2 Rb1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Qa5+, but the model's first move is Rxe8+. This does not match the solution and does not reflect the same tactical idea. The moves are syntactically legal chess notation, so it is not a hallucination, but the line appears unrelated to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "119",
+        "input_position": "Ivan Farago vs Istvan Csom, Hungary, 2007",
+        "expected_answer": "...Rxb7 Bxb7 Nxe5 Bxc8 Nf3+",
+        "metadata": {
+          "players": "2r3k1/rR1nbpp1/4p2p/2p1B3/2P5/4P1PP/P2R1PBK/8 b - - 0 1"
+        }
+      },
+      "prediction": "f5 fxg5 Qe2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxb7, initiating a specific tactical sequence. The model instead predicts f5 as the first move, which does not match the required move and does not reflect the tactical idea of the solution. The notation is legal but unrelated to the correct combination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "120",
+        "input_position": "Deepan Chakkravarthy vs Alexander Filipenko, Moscow, 2012",
+        "expected_answer": "Qh6 gxf6 Qxf6+",
+        "metadata": {
+          "players": "1r1r1b1k/2qb2pp/3ppN2/p3n3/np1NPQ1P/4BP2/PPP5/1K1R1BR1 w - - 1 0"
+        }
+      },
+      "prediction": "Bf6 Rfe8 Bd6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactic begins with Qh6, initiating a forcing line (Qh6 gxf6 Qxf6+). The model instead proposes Bf6 as the first move, which does not match the key tactical idea and is not an equivalent winning alternative. The sequence provided (Bf6 Rfe8 Bd6) does not reflect the sacrifice and follow-up check motif of the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "121",
+        "input_position": "Deepan Chakkravarthy vs Samuel Buet, Sevilla, 2017",
+        "expected_answer": "Nd7",
+        "metadata": {
+          "players": "3r1rk1/pp4b1/4pqpp/4N3/P4P2/1Q4P1/1P5P/3RR1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Re8 Bg4 a5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is Nd7, but the model's first move is Re8, which does not match the solution and does not represent the same tactical idea. The sequence given (Re8 Bg4 a5) does not align with the puzzle's intended tactic. The moves are syntactically valid, so it is not a hallucination, but the solution is incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "122",
+        "input_position": "Deepan Chakkravarthy vs Jorge Rincon Bascon, Sevilla, 2017",
+        "expected_answer": "Qxc8 Qxc8 Ne7+",
+        "metadata": {
+          "players": "2rq1rk1/p4pbp/3p1np1/1b1N4/8/1P4PP/PBQ2PB1/3RR1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rd8+ Kxd8 Nf8+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Qxc8, but the model predicts Rd8+. This does not match the key tactical idea of the solution (queen capture on c8 followed by Ne7+). While Rd8+ is not obviously illegal, it represents a different line and does not correspond to the intended tactic, so it is considered incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "123",
+        "input_position": "D Stativkin vs Deepan Chakkravarthy, Heraklio, 2002",
+        "expected_answer": "...Bg5 Qd3 Bb5 Qxb5 Qxc2+",
+        "metadata": {
+          "players": "2rr3k/p1qb1ppp/3p1b2/4pP2/1p2P1P1/1N5R/PPPQN2P/1K1R4 b - - 0 1"
+        }
+      },
+      "prediction": "gxf3 Nxf3 O-O-O",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Bg5, but the model predicts gxf3 as the first move. This does not match the key move or tactical idea of the solution line (...Bg5 Qd3 Bb5 Qxb5 Qxc2+). While the notation itself is legal-looking, it represents a completely different plan with no overlap with the intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "124",
+        "input_position": "H L M Hapuarachchi vs Deepan Chakkravarthy, New Delhi, 2009",
+        "expected_answer": "...Rxb4 cxb4 Bd4",
+        "metadata": {
+          "players": "1r1r4/5k2/p1q1pbpp/2P2p2/pN3P2/2P1Q1P1/1P5P/R3R1K1 b - - 0 1"
+        }
+      },
+      "prediction": "Ba6 Be4 a4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxb4, but the model predicts Ba6. This does not match the key tactical move and shows no alignment with the intended sequence (...Rxb4 cxb4 Bd4). The predicted line appears unrelated to the tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "125",
+        "input_position": "K Priyadharshan vs Deepan Chakkravarthy, Chennai, 2010",
+        "expected_answer": "...Rc1+ Nd1 Rxd1+ Bxd1 Nd3+",
+        "metadata": {
+          "players": "2b1k2B/5p2/p1pqp3/4nP1p/4P3/2N5/P1r1BQ1P/4K1R1 b - - 0 1"
+        }
+      },
+      "prediction": "Rd3 Rxd3 cxd3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rc1+, initiating a forcing tactical sequence. The model instead predicts Rd3 as the first move, which does not match the key move or the tactical idea of the solution. The sequence provided (Rd3 Rxd3 cxd3) does not reflect the intended tactic. The moves are not obviously illegal, but they are unrelated to the correct line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "126",
+        "input_position": "Marc Gruenhagen vs Deepan Chakkravarthy, Dieren, 2011",
+        "expected_answer": "...Bxc3 Rxc3 Rxc3 bxc3 Qxa3",
+        "metadata": {
+          "players": "2r2qk1/1br2pb1/p3p2p/3P4/5p2/N1N2P2/PP1Q2PP/2RR2K1 b - - 0 1"
+        }
+      },
+      "prediction": "Bh6+ Nxf7 cxd5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Bxc3, initiating a tactical sequence involving exchanges on c3 followed by Qxa3. The model instead predicts Bh6+, which is a completely different move and does not match the key tactical idea of the solution. The subsequent moves (Nxf7 cxd5) also do not align with the expected combination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "127",
+        "input_position": "S Yogit vs Deepan Chakkravarthy, Al-Ain, 2015",
+        "expected_answer": "...Nxd3 Rxd3 Bxe4",
+        "metadata": {
+          "players": "6k1/2rp2pp/p1b1p3/5r2/1P2Nn2/3BR3/PP3PPP/4R1K1 b - - 0 1"
+        }
+      },
+      "prediction": "a3 Rad1 Bb3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected line begins with ...Nxd3, initiating a tactical sequence. The model's first move is a3, which does not match the expected move and does not reflect the same tactical idea. The subsequent moves (Rad1 Bb3) are unrelated to the given combination. Moves are legal but completely incorrect for the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "128",
+        "input_position": "Chatterjee Koustav vs Deepan Chakkravarthy, New Delhi, 2018",
+        "expected_answer": "...Ne2+ Kh1 Qf2 Bxh3 Bxa1",
+        "metadata": {
+          "players": "5rk1/1p3pb1/2p2qpp/8/1P6/1NnPP1Pb/2QB2BP/R5K1 b - - 0 1"
+        }
+      },
+      "prediction": "cxd4 c4 b5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Ne2+, initiating a forcing tactical sequence. The model instead predicts cxd4 as the first move, which does not match the correct tactic and does not reflect the same idea. While the moves listed are syntactically legal, they are unrelated to the solution line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "129",
+        "input_position": "Henry Grob vs MIguel Najdorf, Zuerich, 1948",
+        "expected_answer": "Rxd5 Qxd5 Re8+ Kh7 Qxd5",
+        "metadata": {
+          "players": "1r1r2k1/5pp1/p2q3p/1pRb4/1P6/5N1P/P4PP1/3QR1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Ref1 Re2 Kh1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rxd5, initiating a tactical sequence that wins material after Qxd5 Re8+ Kh7 Qxd5. The model instead predicts Ref1, which does not match the required first move and does not reflect the tactical idea of the puzzle. The move is legal but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "130",
+        "input_position": "Henry Grob vs Jose Sanz Aguado, Madrid, 1951",
+        "expected_answer": "Rf8+ Kxf8 Qf7#",
+        "metadata": {
+          "players": "6k1/1p2pRb1/p1n1P1Q1/2p1q3/2P3P1/1P1r4/P5K1/8 w - - 1 0"
+        }
+      },
+      "prediction": "O-O O-O-O Be3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rf8+, initiating a forced mating sequence (Rf8+ Kxf8 Qf7#). The model instead predicts O-O, which is unrelated to the tactical idea and does not match the key move or mating concept. The move is legal but completely misses the puzzle's solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "131",
+        "input_position": "Henry Grob vs Rainer Weisshaupt, Switzerland, 1960",
+        "expected_answer": "Rxe5",
+        "metadata": {
+          "players": "r3r1k1/pp3ppp/8/2pPn1q1/3Q2b1/2B3N1/P4PPP/4RRK1 w - c6 1 0"
+        }
+      },
+      "prediction": "Qh4 bxc3 Qf4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rxe5, but the model's first move is Qh4, which does not match and is not a known equivalent winning alternative. The sequence given does not reflect the key tactical idea of the puzzle. The notation is legal-looking, so it is not a hallucination, but the solution is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "132",
+        "input_position": "Henry Grob vs M Steinbrucher, corr., 1970",
+        "expected_answer": "Rh8+ Kxh8 Qh1+ Kg8 Qh7#",
+        "metadata": {
+          "players": "4rrk1/2pbq1p1/p1nb2p1/1p1n2N1/2Pp1P2/1P1P2N1/P2B1K2/R2Q3R w - - 1 0"
+        }
+      },
+      "prediction": "Bd3 Bd2 Be2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rh8+, initiating a forced mating sequence. The model instead predicts Bd3 as the first move, which does not match the correct move and does not reflect the tactical idea of the mating combination. The moves given are legal-looking chess notation, so this is not a hallucination, but the solution is completely unrelated to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "133",
+        "input_position": "Carlos Guimard vs Henry Grob, Zuerich, 1950",
+        "expected_answer": "...Qd1+ Kh2 Qd6+ f4 Qxc5",
+        "metadata": {
+          "players": "8/5Qpk/4p3/p1R4p/8/7P/Pr2qPP1/6K1 b - - 0 1"
+        }
+      },
+      "prediction": "Kf8 Rxg7 Qxe5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qd1+. The model instead gives Kf8 as the first move, which does not match the key tactical idea or the correct line. The continuation (Rxg7 Qxe5) is unrelated to the mating/forcing sequence beginning with ...Qd1+. Moves are syntactically legal but represent a completely incorrect plan.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "134",
+        "input_position": "Tigran Nalbandian vs Johan Eriksson, Hallsberg, 1993",
+        "expected_answer": "Rc6",
+        "metadata": {
+          "players": "1r3k2/p2rbpp1/3np1p1/4B3/NP6/P5P1/5P1P/2RR2K1 w - - 1 0"
+        }
+      },
+      "prediction": "h3 Qd2 Kh2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is Rc6, but the model's first move is h3, which does not match the correct solution and does not represent the same tactical idea. The subsequent moves (Qd2 Kh2) also do not reflect the intended tactic. The moves are legal but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "135",
+        "input_position": "Tigran Nalbandian vs Ernesto Ma, Yerevan, 1996",
+        "expected_answer": "e4 Nb4 Qd2",
+        "metadata": {
+          "players": "r1bq2k1/pp3ppp/2pb4/3n3r/8/5NP1/PPQ1PPBP/R1BR2K1 w - - 1 0"
+        }
+      },
+      "prediction": "a4 h3 f4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is e4, but the model predicts a4. This does not match the key move of the solution and does not represent a known equivalent winning alternative. The subsequent moves (h3, f4) also do not reflect the tactical idea of the expected line (e4 Nb4 Qd2). The moves are legal but unrelated to the puzzle’s solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "136",
+        "input_position": "Tigran Nalbandian vs Vladimir Kosyrev, Moscow, 1998",
+        "expected_answer": "Rxg7 Rxg7 h6",
+        "metadata": {
+          "players": "6rk/5Rrp/2p2Q2/pp1q3P/4p1P1/PP6/5PBK/8 w - - 1 0"
+        }
+      },
+      "prediction": "cxd5 O-O dxc5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rxg7, initiating the tactical sequence Rxg7 Rxg7 h6. The model instead proposes cxd5 as the first move, which does not match the key tactical idea and is not an equivalent winning alternative. The moves given are legal-looking but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "137",
+        "input_position": "Aleksandr Poluljahov vs S Nev, Belorechensk, 1988",
+        "expected_answer": "Qxg6+ hxg6 Rh8#",
+        "metadata": {
+          "players": "r5k1/3nq2p/p5pQ/Pp5R/8/2B3P1/P3r2P/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "Rfe1 a4 h3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactic begins with the sacrifice 1. Qxg6+ leading to 1...hxg6 2. Rh8#. The model's first move Rfe1 does not match the required move and does not reflect the mating idea on g6/h8. The suggested sequence (Rfe1 a4 h3) is unrelated to the tactical solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "138",
+        "input_position": "Denis Lopushnoy vs Aleksandr Poluljahov, Orel, 1997",
+        "expected_answer": "...Qxg1+ Kxg1 gxh5+ Kh2 Rxf6",
+        "metadata": {
+          "players": "6r1/1b3p1k/1q1ppQpr/7P/1p2P3/1PN2B1R/P7/6RK b - - 0 1"
+        }
+      },
+      "prediction": "Nd5 Na4 Ncb5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qxg1+, initiating a forcing tactical sequence. The model's first move is Nd5, which does not match the required move and does not reflect the same tactical idea. The subsequent moves (Na4, Ncb5) also do not relate to the mating/material-winning combination. The notation is legal, so it is not a hallucination, but it is completely incorrect for the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "139",
+        "input_position": "Dawid Janowski vs Carl Schlechter, London, 1899",
+        "expected_answer": "Qxh7+ Kxh7 Rh5+ Kg8 Ng6 Rf6 Rh8+ Kf7 Rf8#",
+        "metadata": {
+          "players": "2b3k1/4rrpp/p2p4/2pP2RQ/1pP1Pp1N/1P3P1P/1q6/6RK w - - 1 0"
+        }
+      },
+      "prediction": "Nf3 a3 Nb3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qxh7+, initiating a forcing mating attack. The model instead predicts Nf3, which does not match the correct first move and does not reflect the tactical idea of the sacrifice on h7 leading to mate. The sequence Nf3 a3 Nb3 shows no relation to the mating pattern, though the moves themselves are legal-looking, so it is not a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "140",
+        "input_position": "Dawid Janowski vs M Didier, Paris, 1900",
+        "expected_answer": "Bc3 h6 h3 h5 h4",
+        "metadata": {
+          "players": "8/7p/8/2Pk4/1Pr2p2/3K1P2/3B3P/8 w - - 1 0"
+        }
+      },
+      "prediction": "Nxf7 Nxd6+ Bb5+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Bc3, but the model predicts Nxf7. This does not match the key move of the solution. While Nxf7 is syntactically valid chess notation and could be a tactical attempt in some positions, it does not reflect the intended idea of the puzzle sequence starting with Bc3 followed by h6, h3, h5, h4. Therefore the prediction is incorrect, though not a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "141",
+        "input_position": "Dawid Janowski vs Francisco Sterling, Paris, 1900",
+        "expected_answer": "Be1 Rxg2+ Bf2+ Rxf2 Kxf2",
+        "metadata": {
+          "players": "4R3/kb6/p7/Bp6/4P3/6r1/P3K1P1/8 w - - 1 0"
+        }
+      },
+      "prediction": "Nb5 Na4 Qd2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Be1, initiating the tactical sequence Be1 Rxg2+ Bf2+ Rxf2 Kxf2. The model instead predicts Nb5 as the first move, which does not match the key move or the tactical idea of the solution. The predicted sequence shows no relation to the correct combination, though the moves themselves are legal, so it is not a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "142",
+        "input_position": "Dawid Janowski vs Amos Burn, San Sebastian, 1911",
+        "expected_answer": "Rh8+ Ke7 Bb4+ Kf6 Rf8+",
+        "metadata": {
+          "players": "3k4/7R/2K1p3/3p4/2n4p/2B5/5rPP/8 w - - 1 0"
+        }
+      },
+      "prediction": "Bxc6 Qf4 h4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is 1. Rh8+, initiating the tactical sequence. The model instead predicts 1. Bxc6, which does not match the correct first move and does not reflect the same tactical idea. The moves given (Bxc6 Qf4 h4) are unrelated to the mating/forcing sequence starting with Rh8+.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "143",
+        "input_position": "Carl Walbrodt vs Dawid Janowski, Berlin, 1897",
+        "expected_answer": "...Qxd5 Nxd5 Nxe2+ Kb1 Nxf4",
+        "metadata": {
+          "players": "r1bqr1k1/pp3ppp/8/2bN4/3n1Q2/2N2P2/PPP1B1PP/2KR3R b - - 0 1"
+        }
+      },
+      "prediction": "h3 a3 Qf4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qxd5, initiating the tactical sequence. The model instead predicts h3 as the first move, which does not match the correct move and shows no connection to the tactical idea (...Qxd5 followed by Nxe2+ and Nxf4). The predicted sequence is unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "144",
+        "input_position": "Isidor Gunsberg vs Dawid Janowski, Hannover, 1902",
+        "expected_answer": "...Qxh3+ gxh3 Rh2#",
+        "metadata": {
+          "players": "4r1k1/1p4pp/p2Rq3/2Q5/2P1p3/1P2Nn1P/r5P1/4R2K b - - 0 1"
+        }
+      },
+      "prediction": "Bxc3 b4 Qb2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactic begins with ...Qxh3+, leading to a forced mate after gxh3 Rh2#. The model's first move Bxc3 does not match the required queen sacrifice and does not reflect the mating idea. While the move itself is not illegal, it is unrelated to the key tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "145",
+        "input_position": "Julius Perlis vs Dawid Janowski, Ostend, 1906",
+        "expected_answer": "...Re1+ Rxe1 Rxe1+ Kh2 Qg1+ Kg3 Re3+",
+        "metadata": {
+          "players": "4r3/p2P2kp/5p2/2q1r1p1/6R1/1Q5P/P5P1/3R3K b - - 0 1"
+        }
+      },
+      "prediction": "Nce4 Ncd7 Bf5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Re1+, initiating a forcing tactical sequence. The model instead predicts Nce4 as the first move, which does not match the key move or the tactical idea of the solution. The subsequent moves (Ncd7, Bf5) also do not reflect the mating/forcing line involving rook checks and queen coordination. The notation is legal-looking but unrelated to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "146",
+        "input_position": "Frank Marshall vs Dawid Janowski, Carlsbad, 1907",
+        "expected_answer": "...Nc2 Qe8 Ne3+",
+        "metadata": {
+          "players": "8/5pk1/B6p/5p2/Q2n4/P5P1/3q3P/5K2 b - - 0 1"
+        }
+      },
+      "prediction": "Qg3 Rxf1+ Kh8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Nc2, but the model predicts Qg3. This does not match the key tactical idea of the solution and does not appear to represent the same combination. The sequence provided (Qg3 Rxf1+ Kh8) is unrelated to the known winning line starting with ...Nc2.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "147",
+        "input_position": "Mikhail Yudovich vs Vladimir Zagorovsky, corr., 1972",
+        "expected_answer": "Qxh6+ gxh6 Bb2+ Qf6 Bxf6+",
+        "metadata": {
+          "players": "5r1k/p2rqBp1/1p4Pp/2pP4/P1P1b1pQ/B3P3/6P1/4R1K1 w - - 1 0"
+        }
+      },
+      "prediction": "a4 Kf7 h6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is the tactical sacrifice Qxh6+. The model instead predicts a4, which does not match the key move and does not reflect the tactical idea of the combination. The moves given are legal but unrelated to the winning line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "148",
+        "input_position": "Tatev Abrahamyan vs Paul Iinuma, Philadelphia, 2006",
+        "expected_answer": "Bf5+",
+        "metadata": {
+          "players": "2r5/1b1k1prp/p7/1p1p4/5N1P/2nBRP2/P1PK4/7R w - - 1 0"
+        }
+      },
+      "prediction": "Rxb7 Qxb7 Qe8+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is 1. Bf5+, but the model's first move is 1. Rxb7, which does not match and does not reflect the same tactical idea. The moves given are legal in notation but do not correspond to the puzzle’s intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "149",
+        "input_position": "Tatev Abrahamyan vs Aleksandra Lach, Warsaw, 2011",
+        "expected_answer": "Rxh7 Bh6 R1xh6 Qxh6 Rxh6",
+        "metadata": {
+          "players": "r5k1/5rpp/p1q5/2p1p1b1/2Q5/2N5/PPP2P1R/1K5R w - - 1 0"
+        }
+      },
+      "prediction": "Na5 Qb6 Rd5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rxh7, initiating a sacrifice on h7. The model instead predicts Na5, which does not match the key tactical idea and is not an equivalent winning alternative. The sequence provided shows no relation to the Rxh7 sacrifice motif.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "150",
+        "input_position": "Tatev Abrahamyan vs Sophie Milliet, Tromsoe, 2014",
+        "expected_answer": "Rg7+ Kxg7 Qxg5+ Kh8 Qe5+ Rf6 Qxf6#",
+        "metadata": {
+          "players": "q4r2/2pR3p/2b3k1/6p1/1p2p3/1B4QP/2P2PP1/6K1 w - - 1 0"
+        }
+      },
+      "prediction": "Nxd5 Ba5 Bd3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rg7+, initiating a forced mating attack. The model instead predicts Nxd5, which does not match the key tactical idea and does not correspond to the mating sequence. While the move is not obviously illegal, it is unrelated to the solution, so the prediction is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "151",
+        "input_position": "Dereque Kelley vs Tatev Abrahamyan, Las Vegas, 2013",
+        "expected_answer": "...Rh2+ Ke1 Qh4+",
+        "metadata": {
+          "players": "6rk/p7/5n1P/2Q1p1q1/7r/P4P2/4BK2/6RR b - - 0 1"
+        }
+      },
+      "prediction": "Re7 Qf5 Qc7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rh2+, initiating a forcing check sequence (...Rh2+ Ke1 Qh4+). The model's first move is Re7, which does not match the key tactical move and does not reflect the same idea. While the notation is legal-looking, it does not correspond to the correct tactic or line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "152",
+        "input_position": "Radoslaw Jedynak vs Tomasz Kubit, Krakow, 2005",
+        "expected_answer": "Rxf5",
+        "metadata": {
+          "players": "3r4/ppp1Rrk1/5q1p/5pp1/8/2Q3PP/PP4PK/5R2 w - - 1 0"
+        }
+      },
+      "prediction": "Bg5 Be3 O-O",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rxf5, but the model's first move is Bg5, which does not match and does not indicate the same tactical idea. The sequence 'Bg5 Be3 O-O' also does not correspond to the puzzle's tactical solution. The moves are syntactically legal, so it is not a hallucination, but the prediction is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "153",
+        "input_position": "Pawel Stoma vs Radoslaw Jedynak, Straszetin, 1999",
+        "expected_answer": "...Na2+ Kb1 Nxc3+",
+        "metadata": {
+          "players": "1k1r1bnr/1ppq1bpp/p4p2/3p4/Qn1P2P1/P1N1B2P/1PPN1PB1/2KR3R b - - 0 1"
+        }
+      },
+      "prediction": "dxc5 b3 Re1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Na2+. The model's first move is dxc5, which does not match the key move and does not reflect the same tactical idea (the knight check and follow-up Nxc3+). The sequence given is unrelated to the solution line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "154",
+        "input_position": "Carissa Yip vs Martha Samadashvili, Al-Ain, 2013",
+        "expected_answer": "Qxc2 Bxc2 Ne6+",
+        "metadata": {
+          "players": "3q4/1p2n1k1/3p2p1/p3prN1/4Np2/Pb1P2P1/1PrQPPBP/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "f3 a3 g4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qxc2, initiating the tactical sequence Qxc2 Bxc2 Ne6+. The model's first move f3 does not match and does not reflect the same tactical idea or material-winning sequence. The predicted line (f3 a3 g4) appears unrelated to the tactic in the position.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "155",
+        "input_position": "Anna Ushenina vs Carissa Yip, Astana, 2019",
+        "expected_answer": "...Nd4 Qxd7 Qxc3 Rxc3 Rb1+",
+        "metadata": {
+          "players": "1r3r2/Q2n1pkp/3p2p1/3Pp3/1q2P2B/1nR2P2/2R1B1PP/7K b - - 0 1"
+        }
+      },
+      "prediction": "gxf2+ Kxf2 b4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with ...Nd4, initiating the tactical sequence leading to Qxd7 Qxc3 Rxc3 Rb1+. The model instead predicts gxf2+, which is a completely different first move and does not reflect the core tactical idea of the solution. The move notation is legal-looking but unrelated to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "156",
+        "input_position": "Emily Nguyen vs Carissa Yip, Saint Louis, 2019",
+        "expected_answer": "...Qxc1 Qxc1 Ne2+",
+        "metadata": {
+          "players": "2q1r1k1/pp1b2b1/7p/3P1p2/n2np1p1/B5P1/PP3PBP/2RQNRK1 b - - 0 1"
+        }
+      },
+      "prediction": "Qxe4 Qd2 Ngxe4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Qxc1, initiating the tactic leading to ...Ne2+. The model instead predicts Qxe4, which does not match the key move or the tactical idea of the solution. The moves are syntactically valid but represent a different and likely incorrect plan.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "157",
+        "input_position": "Konstantin Chernyshov vs Andrzej Lesiak, URS, 1969",
+        "expected_answer": "Qh5 gxh5 Bh7#",
+        "metadata": {
+          "players": "rn1q1rk1/p1ppbp2/1p2pBp1/6N1/1P6/P2BP3/2PP1P1P/RN1QK2b w Q - 1 0"
+        }
+      },
+      "prediction": "f5 Nf3+ Bxc3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qh5, initiating the mating sequence Qh5 gxh5 Bh7#. The model instead predicts f5, which does not match the key move and does not represent an equivalent winning tactic. The subsequent moves (Nf3+, Bxc3) also do not align with the mating idea.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "158",
+        "input_position": "Konstantin Chernyshov vs Pavel Cech, Litomysl, 1996",
+        "expected_answer": "Rc1+ Kb8 Qf4+ Qd6 Qxd6#",
+        "metadata": {
+          "players": "r2q1r2/ppk5/4bp1p/3p4/1Q6/3B4/PP4PP/5R1K w - - 1 0"
+        }
+      },
+      "prediction": "Bxd5 c4 Kd2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rc1+, initiating a forced mating sequence. The model instead predicts Bxd5 as the first move, which does not match the key tactical idea and provides no indication of the mating pattern with Rc1+. The subsequent moves also do not align with the solution. The moves are legal-looking but tactically unrelated to the puzzle's solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "159",
+        "input_position": "Konstantin Chernyshov vs Maxim Turov, Decin, 1998",
+        "expected_answer": "Qf6 Nxb7 Bc3 Kf8 Re1",
+        "metadata": {
+          "players": "r2r2k1/pR3p1p/6p1/2n5/q7/P6P/3B1PP1/Q4RK1 w - - 1 0"
+        }
+      },
+      "prediction": "Bxc3 O-O-O c4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Qf6, initiating the tactical sequence. The model instead proposes Bxc3, which does not match the key move and does not reflect the same tactical idea. The moves given are legal-looking but unrelated to the solution line, indicating minimal alignment with the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "160",
+        "input_position": "Albert Becker vs Manuel Golmayo De La Torriente, Hague, 1928",
+        "expected_answer": "...Qxe3+ Qxe3 Nc4+",
+        "metadata": {
+          "players": "rnb1r3/pp4k1/1np4p/3Pq3/8/1Q2B1P1/PP1KN1B1/R6R b - - 0 1"
+        }
+      },
+      "prediction": "Qh6 gxh6 Rxh6+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with ...Qxe3+, but the model's first move is Qh6, which does not match the key move or tactical idea. The predicted sequence (Qh6 gxh6 Rxh6+) is unrelated to the known tactic involving ...Qxe3+ followed by ...Nc4+. The notation itself is legal, so it is not a hallucination, but it is completely incorrect for the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "161",
+        "input_position": "Ivan Sokolov vs Bernard Spycher, Groningen, 1986",
+        "expected_answer": "a5 Qc7 Na7",
+        "metadata": {
+          "players": "2r1r2k/1b3ppp/pqN1pn2/1p6/PQ6/2R1PB2/1P3PPP/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "d4 h3 a4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is a5, while the model predicts d4. This does not match the key move of the puzzle and does not reflect the same tactical idea (followed by Qc7 and Na7). The moves listed are legal but unrelated to the known solution, indicating a completely incorrect line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "162",
+        "input_position": "Ivan Sokolov vs Jeroen Piket, Dordrecht, 2002",
+        "expected_answer": "Bb6+",
+        "metadata": {
+          "players": "3k2r1/1b1q4/p4p2/2B1pp1Q/Pp3Pp1/8/1PR3PP/7K w - - 1 0"
+        }
+      },
+      "prediction": "Rxf1+ Nf5 b5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is Bb6+. The model’s first move Rxf1+ does not match this and does not represent the same tactical idea. While the move notation itself is legal-looking, it is unrelated to the known solution and shows little alignment with the intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "163",
+        "input_position": "Lajos Steiner vs Andor Lilienthal, Budapest, 1931",
+        "expected_answer": "Ne5",
+        "metadata": {
+          "players": "5r1k/5Pp1/7p/pn1p4/6N1/P7/6PP/5R1K w - - 1 0"
+        }
+      },
+      "prediction": "Rh6 c5 Rg6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is Ne5, but the model's first move is Rh6, which does not match and is not a known alternative winning move for this puzzle. The subsequent moves (c5 Rg6) also do not reflect the tactical idea associated with Ne5. The moves are syntactically legal but unrelated to the correct solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "164",
+        "input_position": "Lajos Steiner vs Asmundur Asgeirsson, Folkestone, 1933",
+        "expected_answer": "Re8+ Kh7 f7",
+        "metadata": {
+          "players": "7k/4R3/5P1p/6p1/2pr4/6P1/7P/6K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rf8 exf4 Ne7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected solution begins with Re8+, but the model's first move is Rf8, which does not match the key tactical move. The continuation (exf4 Ne7) does not reflect the intended idea of Re8+ followed by Kh7 and f7, which likely drives a decisive pawn advance. The moves are legal in notation but do not correspond to the puzzle's tactical concept.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "165",
+        "input_position": "Lajos Steiner vs Trajan Ichim, Munich, 1936",
+        "expected_answer": "Qb4+",
+        "metadata": {
+          "players": "8/1bq1k1P1/p3pp2/1p5p/8/P4P2/1P1Q1KP1/1B1r4 w - - 1 0"
+        }
+      },
+      "prediction": "Qe8 Ra4 h5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qb4+. The model's first move is Qe8, which does not match the solution and does not reflect the key tactical idea. The subsequent moves (Ra4, h5) do not correspond to the known tactic. The notation is legal-looking but the line is unrelated to the correct solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "166",
+        "input_position": "Jozsef Barta vs Lajos Steiner, Brno, 1937",
+        "expected_answer": "...Qg1+",
+        "metadata": {
+          "players": "3r2k1/p2Q1ppp/4P3/1p1N4/3bPBn1/8/P4qPP/3R1R1K b - - 0 1"
+        }
+      },
+      "prediction": "cxd5 a3 Nb5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is ...Qg1+, but the model's first move is cxd5, which does not match the correct tactical idea. The sequence provided does not reflect the mating/checking motif starting with ...Qg1+ and appears unrelated to the puzzle solution. The moves are syntactically legal but tactically incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "167",
+        "input_position": "Vladimir Liberzon vs Alexander Zaitsev, Moscow, 1969",
+        "expected_answer": "...Qd7 Qc1 Rd6",
+        "metadata": {
+          "players": "6k1/p5p1/2q1r3/8/2P5/5P2/PB4PP/3Q3K b - - 0 1"
+        }
+      },
+      "prediction": "Bxg6 fxg6 Qxg6+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qd7, but the model predicts Bxg6 as the first move. This does not match the ground truth and does not reflect the same tactical idea (...Qd7 followed by Qc1 and Rd6). The moves given are syntactically valid but represent a completely different line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "168",
+        "input_position": "Peter Svidler vs Evgeny Bareev, Wijk aan Zee, 2004",
+        "expected_answer": "Bxb7",
+        "metadata": {
+          "players": "r1b1k2r/1p2qpp1/p6p/8/4Bp2/3Q4/PPP3PP/3R1RK1 w kq - 1 0"
+        }
+      },
+      "prediction": "a3 Bd3 f3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bxb7, but the model predicts a3 as the first move. This does not match the key tactical move and is not a recognized alternative winning continuation for the puzzle. The moves listed are legal-looking but unrelated to the tactic, indicating no alignment with the correct idea.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "169",
+        "input_position": "Jan Timman vs Peter Svidler, Wijk aan Zee, 1999",
+        "expected_answer": "...Rxd3",
+        "metadata": {
+          "players": "3r1b2/p4pk1/1np3pp/2q1p3/3rP3/P2B2PP/1PQ1NPK1/3RR3 b - - 0 1"
+        }
+      },
+      "prediction": "h3 a4 Rfe1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is ...Rxd3, but the model's first move is h3, which does not match and does not represent the same tactical idea. The moves listed are legal-looking but unrelated to the correct tactic, indicating a completely incorrect prediction.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "170",
+        "input_position": "Vladimir Baklan vs Peter Svidler, Brussels, 2000",
+        "expected_answer": "...Rxd3 Rxd3 Qc1+ Ka2 Rc2",
+        "metadata": {
+          "players": "2rr4/2q2pkp/4pb2/p4p2/Pp3P1P/1P1B2PR/1P3Q2/1K1R4 b - - 0 1"
+        }
+      },
+      "prediction": "Qd2 Qb3 Rb1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxd3, initiating the tactical sequence. The model instead predicts Qd2, which does not match the required first move and does not reflect the same tactical idea. The sequence given (Qd2 Qb3 Rb1) is unrelated to the known solution, so the prediction is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "171",
+        "input_position": "Etienne Bacrot vs Peter Svidler, New Delhi, 2000",
+        "expected_answer": "...Qe2 Rf2 Qe1+ Rf1 Qe3+",
+        "metadata": {
+          "players": "2k5/pp3ppp/2p4r/4P2q/1bPP3Q/6P1/PB5P/5RK1 b - - 0 1"
+        }
+      },
+      "prediction": "a5 Be7 Qc7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected line begins with ...Qe2, initiating a forcing queen check sequence. The model's first move is a5, which does not match the correct move and does not reflect the tactical idea of the puzzle. The rest of the predicted moves (Be7 Qc7) also do not correspond to the forcing checking sequence. Moves are legal-looking but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "172",
+        "input_position": "Levon Aronian vs Peter Svidler, Moscow, 2006",
+        "expected_answer": "...Re1+ Rxe1 Qxd3",
+        "metadata": {
+          "players": "2r1r1k1/1p3pbp/6p1/p5B1/P1qP4/3Q4/5PPP/R2R2K1 b - - 0 1"
+        }
+      },
+      "prediction": "Rg8+ Rxc3 Be2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Re1+, but the model predicts Rg8+ as the first move. This does not match the key tactical idea of the solution (...Re1+ followed by Rxe1 Qxd3), and the sequence provided does not reflect the same tactic. The moves are syntactically valid chess notation, so it is not a hallucination, but it is completely incorrect relative to the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "173",
+        "input_position": "Erno Gereben vs Pal Benko, Budapest, 1951",
+        "expected_answer": "Ng5+ hxg5 Qh3+",
+        "metadata": {
+          "players": "4qrn1/p1Rr3k/1p1p2pp/3P4/4N3/2Q5/P4PP1/3R2K1 w - - 1 0"
+        }
+      },
+      "prediction": "Qxa2 b4 Bxe3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Ng5+, initiating the key tactical idea. The model instead predicts Qxa2, which does not match the correct first move and does not reflect the same tactical motif. The moves are legal-looking but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "174",
+        "input_position": "Erno Gereben vs Eugenio Szabados, Budapest, 1951",
+        "expected_answer": "Qxe8+ Bxe8 Rxe8+ Ke7 Re6 Qd7 Rxc6",
+        "metadata": {
+          "players": "4r1k1/3b2p1/1pnq1p1p/p1pP4/2P1Qp2/P1B4P/1P3PP1/4RBK1 w - - 1 0"
+        }
+      },
+      "prediction": "Nxc3 Bxc3 f6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with Qxe8+, initiating a forcing tactical sequence. The model's first move Nxc3 does not match this move and does not reflect the key tactical idea of the combination. The moves given are legal-looking but unrelated to the correct tactic, so the prediction is simply incorrect rather than a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "175",
+        "input_position": "Erno Gereben vs Bogdan Sliwa, Sopot, 1951",
+        "expected_answer": "Qe4 Nf6 Qxb7",
+        "metadata": {
+          "players": "4rrk1/pnpq1ppp/1p6/2bnp1N1/8/P1NP4/1PPBQPPP/4RRK1 w - - 1 0"
+        }
+      },
+      "prediction": "cxd5 Be2 a3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qe4, initiating the tactical sequence Qe4 Nf6 Qxb7. The model instead predicts cxd5, which does not match the key move and does not reflect the same tactical idea. The moves are not obviously illegal, but they are unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "176",
+        "input_position": "Erno Gereben vs Ulrich Eggenberger, Arlesheim, 1961",
+        "expected_answer": "Rd8+ Rf8 Rg7+ Kh8 Rxf8+",
+        "metadata": {
+          "players": "6k1/4Rr1p/1pr1b2P/p4p2/4p1P1/8/P4PBK/3R4 w - - 1 0"
+        }
+      },
+      "prediction": "bxa3 b3 Kb6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with the key move Rd8+. The model instead predicts bxa3 as the first move, which does not match the correct tactic and does not represent an equivalent winning idea. The sequence provided (bxa3 b3 Kb6) is unrelated to the mating/forcing combination starting with Rd8+, though the notation itself is legal, so it is not a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "177",
+        "input_position": "Sabrina Vega Gutierrez vs Camille De Seroux, Antalya, 2019",
+        "expected_answer": "Qg5+ Kf8 Rxe7",
+        "metadata": {
+          "players": "8/pp2rqkp/2npR3/3Q4/1PB5/8/P5PP/7K w - - 1 0"
+        }
+      },
+      "prediction": "Bxc6+ Qf4 Rd3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected tactic begins with Qg5+. The model instead plays Bxc6+, which does not match the key first move and does not reflect the same tactical idea leading to Rxe7. The move is plausible/likely legal, so it is not a hallucination, but it does not correspond to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "178",
+        "input_position": "Ketevan Arakhamia-Grant vs Anna Styazhkina, Antalya, 2019",
+        "expected_answer": "Rb7",
+        "metadata": {
+          "players": "5k2/8/pR3Np1/1p3bP1/1n6/1B6/1P3P1K/2r5 w - - 1 0"
+        }
+      },
+      "prediction": "Ka1 Rh4 Ng5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is 1. Rb7, while the model's first move is 1. Ka1, which does not match the correct solution and does not reflect the same tactical idea. The moves listed are syntactically legal but unrelated to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "179",
+        "input_position": "Denise Trippold vs Sophie Milliet, Antalya, 2019",
+        "expected_answer": "...Rxh2+ Kxh2 Rh8#",
+        "metadata": {
+          "players": "r7/p2b2kr/1p1p4/2qPp3/PRP1NpP1/8/3Q2PN/R4B1K b - - 0 1"
+        }
+      },
+      "prediction": "Nf1 h3 a4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactic begins with ...Rxh2+ leading to a forced mate (...Rxh2+ Kxh2 Rh8#). The model's first move, Nf1, does not match the correct move and does not reflect the mating sacrifice idea. The sequence given (Nf1 h3 a4) is unrelated to the tactical solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "180",
+        "input_position": "Marina Brunello vs Olga Girya, Antalya, 2019",
+        "expected_answer": "...Qxc4 Qxc4 Bxc4 Bxc4 Nxg5",
+        "metadata": {
+          "players": "1r2kb1r/1p3ppp/p3b3/P2qp1B1/2N1n3/8/1PP1QPPP/3RKB1R b Kk - 0 1"
+        }
+      },
+      "prediction": "Bxe3 Nc4 Ra8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Qxc4, initiating a tactical exchange sequence. The model's first move Bxe3 does not match and does not reflect the same tactical idea. The rest of the predicted sequence (Nc4 Ra8) also does not correspond to the exchange tactic in the ground truth. The moves appear syntactically legal but unrelated to the correct solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "181",
+        "input_position": "Black mates in 5.<br>Svetlana Petrenko vs Fiona Sieber, Antalya, 2019",
+        "expected_answer": "...Rh1+ Kxh1 Qxh3+ Kg1 Ra1+",
+        "metadata": {
+          "players": "r5k1/6pp/2N1qp2/1PP5/3Qp3/2R3PP/5P1K/r7 b - - 0 1"
+        }
+      },
+      "prediction": "Ra4-b4+ Kc4-b3 Rxb4xb3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Rh1+, initiating a forced mating attack. The model instead proposes Ra4-b4+, which does not match the key move or the tactical idea of the solution. The continuation given also does not resemble the known mating pattern. While the notation is somewhat awkward, it is not clearly illegal or nonsensical, so it is not a hallucination—just an incorrect line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "182",
+        "input_position": "Ramon Mateo vs Dario Alzate, Lucerne, 1982",
+        "expected_answer": "Qxe8+ Nxe8 Bxd5+",
+        "metadata": {
+          "players": "3br1k1/1N4p1/p1Q2n2/1p1q4/4B3/2PP3P/3BKP2/8 w - - 1 0"
+        }
+      },
+      "prediction": "Rxh6+ Kxh6 Nh4+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qxe8+, initiating a queen sacrifice tactic. The model predicts Rxh6+, which is a completely different move and does not reflect the same tactical idea. The move is not necessarily illegal, but it does not match the key tactic or an equivalent winning alternative.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "183",
+        "input_position": "Ramon Mateo vs Jaco Nelson, San Sebastian, 1999",
+        "expected_answer": "Bc6+ Kd8 Rxf8#",
+        "metadata": {
+          "players": "1r2kr2/7p/3P1RpP/p2Bp3/4P3/2p1B3/2P5/2K2b2 w - - 1 0"
+        }
+      },
+      "prediction": "Rfe8 a5 Nb6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bc6+, initiating a forced mating sequence (Bc6+ Kd8 Rxf8#). The model's first move Rfe8 does not match and does not reflect the tactical idea leading to immediate mate. The predicted sequence is unrelated to the solution, though the notation itself is not illegal.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "184",
+        "input_position": "Ramon Mateo vs Roberto Griffa, Genoa, 2004",
+        "expected_answer": "Bd4",
+        "metadata": {
+          "players": "1k2rb2/ppp2p1p/5np1/q7/8/2P1B2P/PPB2PP1/4RQK1 w - - 1 0"
+        }
+      },
+      "prediction": "Nxd3 f6 h4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is Bd4, but the model's first move is Nxd3, which does not match the ground truth. The move appears syntactically valid and not illegal, so it is not a hallucination, but it fails to identify the correct tactical idea. The subsequent moves (f6, h4) do not recover the main tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "185",
+        "input_position": "Ramon Mateo vs Joseph Ryan, Andratx, 2007",
+        "expected_answer": "Nxe7+ Rxe7 Qxd6",
+        "metadata": {
+          "players": "1r2r1k1/1p2ppqp/p2pb1p1/2nN4/2P5/PP2R1P1/3QPPBP/3R2K1 w - - 1 0"
+        }
+      },
+      "prediction": "h6 a5 Ne7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Nxe7+, initiating the tactical sequence Nxe7+ Rxe7 Qxd6. The model's first move is h6, which does not match the key tactic and shows no connection to the winning idea. The moves are legal chess notation but completely unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "186",
+        "input_position": "Hans-Georg Kleinhenz vs Ramon Mateo, Biel, 2000",
+        "expected_answer": "...Rh4 Qg3 Rg4",
+        "metadata": {
+          "players": "5r1k/pb3Pp1/1p4np/6q1/3r4/P1N4Q/BP3PPP/R4RK1 b - - 0 1"
+        }
+      },
+      "prediction": "Rxe4+ Ra1+ Rd2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Rh4, initiating the tactical idea with a rook lift. The model instead predicts Rxe4+, which does not match the key move and does not reflect the same tactical concept as the solution (...Rh4 Qg3 Rg4). The moves are legal-looking but unrelated to the intended line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "187",
+        "input_position": "Juan Paredes Sanchez vs Ramon Mateo, Andorra, 2002",
+        "expected_answer": "...Be3",
+        "metadata": {
+          "players": "3r2k1/5ppp/1q2p3/p1b1P3/P4P2/1bNB2Q1/1P4PP/2R4K b - - 0 1"
+        }
+      },
+      "prediction": "a5 Ne4 c5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is ...Be3, but the model's first move is a5, which does not match the ground truth and does not indicate the same tactical idea. The sequence 'a5 Ne4 c5' appears unrelated to the solution. Moves are syntactically valid but tactically incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "188",
+        "input_position": "Veselin Georgiev vs Ramon Mateo, Bled, 2002",
+        "expected_answer": "...Rxf4+ gxf4 Ng3+",
+        "metadata": {
+          "players": "6k1/6p1/8/R4n1P/2r2B2/p5P1/1r2R3/5K2 b - - 0 1"
+        }
+      },
+      "prediction": "Ne4 a5 Nf8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxf4+, initiating the tactical sequence Rxf4+ gxf4 Ng3+. The model's first move 'Ne4' does not match the correct move and does not represent the same tactical idea. The subsequent moves ('a5 Nf8') are unrelated to the combination. The moves are not illegal, but they fail to capture the key tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "189",
+        "input_position": "Alexandr Predke vs Boris Ofitserian, Sochi, 2019",
+        "expected_answer": "Bf4 Rg7 Be5",
+        "metadata": {
+          "players": "r5rk/pp2R2p/7B/5b1p/2Bp4/8/P5P1/4K3 w - - 1 0"
+        }
+      },
+      "prediction": "Qe7 Re8 a5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bf4, initiating the tactical sequence Bf4 Rg7 Be5. The model instead predicts Qe7 as the first move, which does not match the key tactical idea and is not an equivalent alternative solution. While the moves are not obviously illegal, the sequence does not reflect the correct tactic from the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "190",
+        "input_position": "Boris Ofitserian vs Rail Makhmutov, Sochi, 2019",
+        "expected_answer": "...Nf3+ Kh1 Bg2+ Kxg2 Ne1+ Kh2 Nxc2",
+        "metadata": {
+          "players": "2B3k1/5p1p/6p1/4n3/8/p3P1Pb/1bQ2P2/6K1 b - - 0 1"
+        }
+      },
+      "prediction": "Nxc5 Kf5 f5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Nf3+, initiating a forcing tactical sequence with checks. The model's first move Nxc5 does not match the key move and does not reflect the same tactical idea. The notation is legal-looking but unrelated to the solution line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "191",
+        "input_position": "Daniil Golikov vs Pavel Toropov, Sochi, 2019",
+        "expected_answer": "...Qc2 Rb1 Rd1",
+        "metadata": {
+          "players": "8/3r1kp1/Q3p1p1/1p2P1p1/8/3q1P2/PP4PP/K1R5 b - - 0 1"
+        }
+      },
+      "prediction": "Qxg7 O-O-O O-O",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qc2, but the model predicts Qxg7. This does not match the correct move and does not reflect the same tactical idea indicated by the ground truth sequence (...Qc2 Rb1 Rd1). The predicted line appears unrelated to the intended tactic, so it receives no probabilistic credit.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "192",
+        "input_position": "Evgenija Ovod vs Dinara Dordzhieva, Sochi, 2019",
+        "expected_answer": "Rxh6+ Qxh6 Qxh6+",
+        "metadata": {
+          "players": "6rk/p5p1/3R3p/2p3q1/2P1b3/1PB3p1/P2Q3P/6K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rxd6 Rh8 R5c7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with the key tactical sacrifice 1. Rxh6+. The model instead predicts 1. Rxd6, which does not match the correct first move and does not reflect the same tactical idea. The subsequent moves also do not align with the Rxh6+ sacrifice sequence. The move is not clearly illegal, but it is unrelated to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "193",
+        "input_position": "Marina Guseva vs Zhanna Shendrik, Sochi, 2019",
+        "expected_answer": "Nb5",
+        "metadata": {
+          "players": "5k2/4rp2/3qb2p/3p1Bp1/3N4/4P2P/1Q3PP1/6K1 w - - 1 0"
+        }
+      },
+      "prediction": "Kg1 Qe3+ Kg2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Nb5, but the model's first move is Kg1, which does not match and does not represent the key tactical idea of the puzzle. The provided sequence also does not align with the known tactic. While the moves are not obviously illegal, the solution is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "194",
+        "input_position": "Thomas Xuan vs  Zong-Yuan Zhao, Sydney, 2015",
+        "expected_answer": "...Be6",
+        "metadata": {
+          "players": "r1r3k1/1p1b1ppp/8/BnP1p3/4P3/PN3P2/3K2PP/2R4R b - - 0 1"
+        }
+      },
+      "prediction": "a4 Rfe1 b3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Be6, but the model's first move is a4, which does not match and does not represent the same tactical idea. The sequence given (a4 Rfe1 b3) is unrelated to the solution. The moves are legal chess notation, so this is not a hallucination, but the prediction is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "195",
+        "input_position": "Endre Steiner vs Miklos Szigeti, Budapest, 1931",
+        "expected_answer": "Qh7+ Kf8 Bc5+",
+        "metadata": {
+          "players": "4r1k1/2pb2p1/5qP1/P2p1p1Q/2p1r3/7P/5BR1/R5K1 w - - 1 0"
+        }
+      },
+      "prediction": "g4 Nh4 Nf4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is Qh7+, initiating the tactical sequence leading to Bc5+. The model's first move is g4, which does not match the required move and does not reflect the same tactical idea. The sequence g4 Nh4 Nf4 shows no relation to the mating attack. The moves are syntactically legal but strategically incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "196",
+        "input_position": "Eugene Meyer vs T Furtado, Pasadena, 1983",
+        "expected_answer": "Nxf6+ Qxf6 d5",
+        "metadata": {
+          "players": "r2qk2r/ppp2pbp/2npbnp1/3Np3/2PP4/4P1P1/PP3PBP/R1BQK1NR w KQkq - 1 0"
+        }
+      },
+      "prediction": "Bxf6 Qd2 Qe2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Nxf6+. The model predicts Bxf6 as the first move, which does not match the key tactical move. While Bxf6 is syntactically legal chess notation and could be a capture on the same square, it does not reflect the knight sacrifice and follow-up idea (Nxf6+ Qxf6 d5). The continuation Qd2 Qe2 also does not relate to the tactical theme. Thus the main idea is missed.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "197",
+        "input_position": "Eugene Meyer vs Cyrus Lakdawala, Pasadena, 1983",
+        "expected_answer": "Bg4 Rf7 Bh5",
+        "metadata": {
+          "players": "r6k/p1pb2bp/1p1p2q1/3Ppr2/2P1Np1n/5B2/PP1B1PPP/3QR1RK w - - 1 0"
+        }
+      },
+      "prediction": "a3 Bd2 cxd5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bg4, but the model predicts a3. This does not match the key tactical idea and appears unrelated to the solution line (Bg4 Rf7 Bh5). The moves are legal but do not reflect the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "198",
+        "input_position": "Helgi Olafsson vs Eugene Meyer, Lone Pine, 1977",
+        "expected_answer": "...Nxg3+ Nxg3 Rh6 Nf1 g3",
+        "metadata": {
+          "players": "2b3k1/1p5p/RPPp1r2/1N1Pp2n/1B2P1p1/5pPq/6nP/1Q3NRK b - - 0 1"
+        }
+      },
+      "prediction": "dxe6+ Rxe6+ Qf7+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Nxg3+, initiating a specific tactical sequence. The model instead predicts dxe6+, which does not match the key move or the tactical idea of the solution. The line provided (dxe6+ Rxe6+ Qf7+) appears unrelated to the intended combination. The notation is legal-looking, so it is not a hallucination, but it fails to identify the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "199",
+        "input_position": "Bernard Zuckerman vs Eugene Meyer, New York, 1979",
+        "expected_answer": "...Rxg2+ Kxg2 Rg8+ Kf2 Bh4+",
+        "metadata": {
+          "players": "1k1b2rr/1b5p/p2p4/1p6/2q1P3/2N1Q2P/PPP3B1/R1B2RK1 b - - 0 1"
+        }
+      },
+      "prediction": "Qxg7+ exf5 Nd4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxg2+, initiating a rook sacrifice attack. The model instead predicts Qxg7+, which does not match the key move or tactical idea of the solution. The sequence given does not resemble the intended rook-sacrifice line (...Rxg2+ Kxg2 Rg8+ Kf2 Bh4+). The notation itself is legal-looking but tactically unrelated to the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "200",
+        "input_position": "Cyrus Lakdawala vs Mike Nietman, USA, 1987",
+        "expected_answer": "Bxf6 Bxf6 Qe4",
+        "metadata": {
+          "players": "r1bq1rk1/p1p1bppp/1p2pn2/6B1/3P4/3B1N2/PPP1QPPP/R3K2R w KQ - 1 0"
+        }
+      },
+      "prediction": "Rf3 Rf4 Qf4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Bxf6, initiating the tactic after ...Bxf6 followed by Qe4. The model instead proposes Rf3, which does not match the key tactical idea and diverges immediately from the solution. The moves are not obviously illegal, but they do not correspond to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "201",
+        "input_position": "Cyrus Lakdawala vs Adrian Keatinge-Clay, San Francisco, 2002",
+        "expected_answer": "Bb8 Nf6 Qb7",
+        "metadata": {
+          "players": "r3n1k1/5pbp/6p1/pQ1P1q2/1p1p1B2/5B1P/PP3PP1/2R3K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rxe3+ Rxe3 Rxe3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with 1. Bb8, initiating a specific tactical idea leading to Qb7. The model instead proposes 1. Rxe3+, which is a completely different move and does not match the key idea of the solution. There is no indication it represents the same tactic or an equivalent winning alternative.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "202",
+        "input_position": "Ulf Andersson vs Anders Backlund, Denmark, 1992",
+        "expected_answer": "Qg3+ Kh8 Qb8+",
+        "metadata": {
+          "players": "6k1/p2b1r1p/5p1B/q2P3P/Pn1p4/1Q6/4KPP1/5B2 w - - 1 0"
+        }
+      },
+      "prediction": "Rf6 R4f7 Re3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Qg3+, initiating a forcing checking sequence. The model instead begins with Rf6, which does not match the key tactical move and does not reflect the same mating/checking idea. The moves given are syntactically legal but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "203",
+        "input_position": "Ulf Andersson vs Ramon Spitzer Isbert, Sanxenxo, 2003",
+        "expected_answer": "Bxe6 Rxe6 d5",
+        "metadata": {
+          "players": "r3r3/1pp3kp/2bpnpp1/p2B4/2PP4/PPN3P1/5P1P/1R1R2K1 w - - 1 0"
+        }
+      },
+      "prediction": "Bb6 Be7 a6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bxe6, initiating a tactical sequence (Bxe6 Rxe6 d5). The model instead predicts Bb6, which is a completely different move and does not reflect the key tactical idea. The moves are legal-looking, so this is not a hallucination, but the solution is entirely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "204",
+        "input_position": "Ulf Andersson vs Bart Von Meijenfeldt, Utrecht, 2013",
+        "expected_answer": "R1h6+ Ke5 Rxe7+ Kd5 Rg7",
+        "metadata": {
+          "players": "2r5/4p2R/p4k2/1p4p1/3p1rP1/1P3PK1/P7/7R w - - 1 0"
+        }
+      },
+      "prediction": "Qb5+ Kxa6 Bc4+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with the key move R1h6+, initiating a rook-based checking sequence (R1h6+ Ke5 Rxe7+ Kd5 Rg7). The model instead proposes Qb5+, which does not match the correct first move and does not reflect the same tactical idea. The moves are legal in notation but unrelated to the intended tactic, so the prediction is simply incorrect rather than a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "205",
+        "input_position": "Jan Smejkal vs Ulf Andersson, Prague, 1970",
+        "expected_answer": "...Rxe1 Rxe1 Qf2+ Kh2 Qxe1",
+        "metadata": {
+          "players": "4rrk1/1p1n2np/p2p4/2pP4/P1P3P1/2P4Q/2q3B1/2B1RRK1 b - - 0 1"
+        }
+      },
+      "prediction": "a3 e3 Bd2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxe1, initiating a tactical sequence (...Rxe1 Rxe1 Qf2+ Kh2 Qxe1). The model instead predicts 'a3 e3 Bd2', which does not match the key first move and shows no relation to the tactical idea of the combination. The moves are generic and unrelated to the position’s tactic, so the prediction is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "206",
+        "input_position": "Fernando Visier Segovia vs Ulf Andersson, Las Palmas, 1972",
+        "expected_answer": "Rd1 Rxd1 Qxd1+ Kh2 Qxb1",
+        "metadata": {
+          "players": "3rr1k1/1Rp2ppb/2n4p/8/p3p1P1/4Q2P/PPq1PPB1/1N2R1K1 b - - 0 1"
+        }
+      },
+      "prediction": "Rg7 Rd7 Re2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Rd1, initiating a rook sacrifice tactic. The model's first move Rg7 does not match this and does not reflect the key tactical idea of the solution. The subsequent moves (Rd7, Re2) also do not align with the known combination. The moves are legal-looking but represent a completely incorrect line.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "207",
+        "input_position": "Joaquin Diaz vs Ulf Andersson, Cienfuegos, 1975",
+        "expected_answer": "...Rxe2",
+        "metadata": {
+          "players": "b1r5/5k1p/p2p1np1/Np3p2/1P3P2/P2P2P1/2r1N2P/2R1R1K1 b - - 0 1"
+        }
+      },
+      "prediction": "h3 Qc2 Nf1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactical move is ...Rxe2. The model's first move is h3, which does not match the correct move and does not represent the same tactical idea. The moves listed are legal-looking but unrelated to the required tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "208",
+        "input_position": "Jesus Hernandez vs Ulf Andersson, Cienfuegos, 1975",
+        "expected_answer": "...Rxd2 Rxd2 c4 Qc2 fxe6",
+        "metadata": {
+          "players": "2rrn1k1/1q2bppp/pp2N3/2p1n1P1/8/1QN1BP2/PP1RP2P/3R2K1 b - - 0 1"
+        }
+      },
+      "prediction": "Ng1 b3 h3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Rxd2, initiating a tactical sequence. The model's first move prediction is Ng1, which does not match the correct move and does not represent the same tactical idea. The predicted sequence (Ng1 b3 h3) is unrelated to the required combination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "209",
+        "input_position": "Guillermo Estevez vs Ulf Andersson, Cienfuegos, 1977",
+        "expected_answer": "...Nxd3+ Qxd3 Qe3+",
+        "metadata": {
+          "players": "2r5/1b3pk1/pqrpp1p1/4P1N1/1p2Pn1P/3B4/PPPQ4/1NKR2R1 b - - 0 1"
+        }
+      },
+      "prediction": "Rd1+ Kf2 Rd2+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected solution begins with ...Nxd3+, a knight sacrifice that opens the line for Qe3+. The model instead predicts Rd1+, which is a completely different first move and does not reflect the key tactical idea of the puzzle. The move is not illegal, but it fails to identify the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "210",
+        "input_position": "Dragoljub Velimirovic vs Ulf Andersson, Bar, 1997",
+        "expected_answer": "...Qh1+",
+        "metadata": {
+          "players": "8/kb3p2/1bq1p3/4P3/2N2P2/1p4Q1/1P2B3/1K6 b - - 0 1"
+        }
+      },
+      "prediction": "d5 h3 Nbd2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qh1+, a specific tactical idea. The model's first move is d5, which does not match the correct move and does not represent the same tactical concept. The subsequent moves (h3, Nbd2) also do not relate to the expected tactic. The moves are legal-looking but completely unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "211",
+        "input_position": "Christian Srienz vs Ulf Andersson, Bad Wiessee, 2011",
+        "expected_answer": "...e5 Rxa2 Qe1+",
+        "metadata": {
+          "players": "6k1/4pp1p/3p2p1/8/2PQ3P/1P4P1/r3qP2/R5K1 b - - 0 1"
+        }
+      },
+      "prediction": "Rxf2+ Qd5+ c5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...e5, but the model predicts Rxf2+. This does not match the key tactical idea of the solution line (...e5 followed by Rxa2 and Qe1+). While Rxf2+ is syntactically valid chess notation, it represents a different plan and does not align with the known tactic, so the prediction is considered incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "212",
+        "input_position": "Alex Vuilleumier vs Ulf Andersson, Geneva, 2012",
+        "expected_answer": "...Bxf3 Bxf3 Ne5",
+        "metadata": {
+          "players": "1r4k1/p2n1pp1/2b1p2p/2p5/2P5/P2RPNP1/4BP1P/6K1 b - - 0 1"
+        }
+      },
+      "prediction": "h3 Qe2 Rad1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Bxf3, but the model predicts h3. This does not match the required first move and does not reflect the tactical idea beginning with ...Bxf3 followed by Bxf3 Ne5. The predicted sequence appears unrelated to the position’s tactic, so it is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "213",
+        "input_position": "Johannes Engel vs Ulf Andersson, Bad Wiessee, 2016",
+        "expected_answer": "...Nxf3+ gxf3 e5",
+        "metadata": {
+          "players": "2r1n1k1/1bq2pp1/p3p2p/4n3/1P1R1Q2/2N2N1P/1P3PP1/1B4K1 b - - 0 1"
+        }
+      },
+      "prediction": "Rxe8+ h3 Qf4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Nxf3+, but the model predicts Rxe8+ as the first move. This does not match the required move and does not reflect the same tactical idea (the Nxf3+ sacrifice followed by gxf3 e5). The sequence given by the model appears unrelated to the correct tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "214",
+        "input_position": "John Peters vs Robert Sulman, Lone Pine, 1981",
+        "expected_answer": "Bg5 Bxf3 gxf3",
+        "metadata": {
+          "players": "r4rk1/ppp2pbp/2np2p1/7n/2BNq1b1/P1P1BN2/1P3PPP/R2QR1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Qc7 b5 Qd8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bg5, while the model predicts Qc7. This does not match the key move and there is no indication it represents an equivalent tactical idea. The moves are legal-looking but unrelated to the solution line, so the prediction is simply incorrect rather than a hallucination.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "215",
+        "input_position": "John Peters vs Tatev  Abrahamyan, Los Angeles, 2003",
+        "expected_answer": "g4",
+        "metadata": {
+          "players": "r1b2rk1/pp4p1/2n1p1pp/3pPqN1/2pP4/P1P1B3/2P1QPPP/R3K2R w KQ - 1 0"
+        }
+      },
+      "prediction": "d4 Be4 Nxe5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is g4, but the model's first move is d4, which does not match and is not indicated as an equivalent winning alternative. The sequence provided (d4 Be4 Nxe5) appears legal but does not reflect the main tactical idea starting with g4.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "216",
+        "input_position": "John Peters vs Ilan Benjamin, Los Angeles, 2005",
+        "expected_answer": "Re3",
+        "metadata": {
+          "players": "1rr2bk1/5ppp/3p2n1/N2Pp1Bn/QP2P3/5qPP/5P2/R3R1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Qh5+ Qxf7+ Re4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is Re3, but the model's first move is Qh5+, which does not match. There is no indication that Qh5+ represents the same tactical idea as Re3 in the known solution. The moves are legal-looking and not nonsensical, so this is not a hallucination, but the main tactical move is missed.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "217",
+        "input_position": "John Peters vs Teddy Coleman, Los Angeles, 2011",
+        "expected_answer": "Nf5+ exf5 Rfe1+ Ne5 Rxe5+ dxe5 Rxd7+",
+        "metadata": {
+          "players": "7r/1b1rkp2/pbnppq2/1p5p/5P1Q/1NP2BN1/PP4PP/3R1R1K w - - 1 0"
+        }
+      },
+      "prediction": "Rae1 f5 Rfe1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Nf5+, initiating a forcing tactical sequence with a knight sacrifice. The model instead predicts Rae1, which does not match the key first move and does not reflect the same tactical idea. The notation is legal, so it is not a hallucination, but it misses the core tactic entirely.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "218",
+        "input_position": "Didier Collas vs Pablo Almagro Llanas, Lisbon, 2001",
+        "expected_answer": "Bxf6 Rxf7 Bd8+",
+        "metadata": {
+          "players": "5r2/ppkn1B1p/2p2n2/6B1/8/5RP1/PP2K1P1/8 w - - 1 0"
+        }
+      },
+      "prediction": "h6 a6 Qe7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key first move is Bxf6, initiating the tactical sequence Bxf6 Rxf7 Bd8+. The model instead begins with h6, which does not match the required move and does not reflect the tactical idea of the solution. The moves listed are legal in general notation but unrelated to the puzzle's tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "219",
+        "input_position": "Thomas Dionisi vs Didier Collas, Saint-Quentin, 2015",
+        "expected_answer": "...Nf4+",
+        "metadata": {
+          "players": "2k4r/2p3p1/5pn1/1RN3p1/2PbP1P1/3QB2P/2q2PK1/8 b - - 0 1"
+        }
+      },
+      "prediction": "e4 c5 a3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected move is ...Nf4+. The model's first move is e4, which does not match the expected move and does not represent the same tactical idea. The sequence 'e4 c5 a3' appears unrelated to the position or tactic and shows no alignment with the correct solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "220",
+        "input_position": "Silvia Collas vs Fiona Steil-Antoni, Drancy, 2016",
+        "expected_answer": "Qxh7+ Kxh7 Rh4#",
+        "metadata": {
+          "players": "3rr2k/2q3pp/3b1p2/p4P2/1p2nPRQ/5R1P/BPP1p1P1/4B1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Nh4 gxh4 gxh4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected solution begins with the key sacrifice 1.Qxh7+ leading to a forced mate with Rh4#. The model instead proposes 1.Nh4 followed by gxh4 gxh4, which does not match the required tactical idea, does not initiate the mating attack, and is unrelated to the queen sacrifice motif. The move is legal but not a winning or equivalent alternative.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "221",
+        "input_position": "Marion Joanovits vs Silvia Collas, France, 2004",
+        "expected_answer": "...Rd8 Bc2 Qc5+",
+        "metadata": {
+          "players": "r4k1r/pp3ppp/2b1p3/3qP3/8/2PB1P2/P5PP/R2Q1RK1 b - - 0 1"
+        }
+      },
+      "prediction": "g3+ Kh3 Bf1#",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is ...Rd8, initiating the tactical sequence Rd8 Bc2 Qc5+. The model instead predicts g3+, which does not match the key first move and does not reflect the same tactical idea. While the notation itself is legal-looking, it represents a completely different line and does not correspond to the known solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "222",
+        "input_position": "Josep Segura Riba vs Silvia Collas, Salou, 2005",
+        "expected_answer": "...Nd4",
+        "metadata": {
+          "players": "r3k2r/1bqp1ppp/p1n1p3/1pb5/4P1n1/P1NB1N1P/1PP1QPP1/R1B2RK1 b kq - 0 1"
+        }
+      },
+      "prediction": "cxd5 Qb3 Ne1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is ...Nd4, but the model's first move is cxd5, which does not match the tactical solution. While the moves listed are syntactically valid chess notation and not obviously illegal, they do not reflect the main tactical idea of the puzzle. Therefore the first move is incorrect and shows minimal alignment with the intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "223",
+        "input_position": "Francesc Farran Martos vs Silvia Collas, Salou, 2005",
+        "expected_answer": "...Qxd4+ Qxd4 Bxc5",
+        "metadata": {
+          "players": "r1b2rk1/1p1nbppp/p3p3/2N1P3/1q1B4/5B2/P1P3PP/1R1Q1RK1 b - - 0 1"
+        }
+      },
+      "prediction": "d5 e5 Nxd3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is ...Qxd4+, initiating a tactical sequence. The model instead predicts d5, which does not match the key move and does not reflect the same tactical idea. The remaining moves (e5, Nxd3) also do not correspond to the expected combination. The moves are legal-looking but unrelated to the solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "224",
+        "input_position": "Robert Kempinski vs Marek Vokac, Ceske Budejovice, 1992",
+        "expected_answer": "Nb3 Qb4 a3",
+        "metadata": {
+          "players": "2brr1k1/pp1n1pbp/1np3p1/q1p1P3/8/2N1B1PP/PP1N1P2/1R1QRBK1 w - - 1 0"
+        }
+      },
+      "prediction": "a3 Be2 Rc1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key first move is Nb3, but the model predicts a3. While a3 appears in the ground-truth continuation (Nb3 Qb4 a3), playing it first does not represent the same tactical idea and likely misses the point of the puzzle. The moves are legal and not nonsensical, but the core tactic starting with Nb3 is not identified.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "225",
+        "input_position": "Robert Kempinski vs Aleksander Hnydiuk, Plock, 2000",
+        "expected_answer": "Bxe6+ Kh8 Ra2",
+        "metadata": {
+          "players": "3r1rk1/pb2b1pp/1pn1pn2/8/P2P4/5N2/Bq1B1PPP/R2QR1K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rbe1 Rde1 Qd2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is Bxe6+, initiating the tactical sequence. The model instead proposes Rbe1 as the first move, which does not match the critical tactic and does not reflect the same idea. The moves given are legal chess notation, so it is not a hallucination, but the solution misses the core tactic entirely.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "226",
+        "input_position": "Robert Kempinski vs Piotr Dobrowolski, Dzwirzyno, 2004",
+        "expected_answer": "e5 Rxe5 Qa8 Rg5 hxg5",
+        "metadata": {
+          "players": "8/p3qp1k/4pp2/1r5p/4P2P/5QR1/5PP1/6K1 w - - 1 0"
+        }
+      },
+      "prediction": "Bxh2+ Kh8 a5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected line begins with 1. e5, but the model predicts 1. Bxh2+. This does not match the key first move or the tactical idea of the solution (central pawn thrust leading to Rxe5, Qa8, etc.). While Bxh2+ is a syntactically legal chess move in many positions, it does not correspond to the puzzle’s main tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "227",
+        "input_position": "Robert Kempinski vs Bogdan Grabarczyk, Opole, 2007",
+        "expected_answer": "Rxc8",
+        "metadata": {
+          "players": "2bR1rk1/p6p/p5p1/8/N5P1/3R3P/1P3r2/6K1 w - - 1 0"
+        }
+      },
+      "prediction": "Be7 h6 Bd8",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is Rxc8, but the model's first move is Be7, which does not match the solution and does not reflect the main tactical idea. The subsequent moves (Be7 h6 Bd8) also do not correspond to the known tactic. The moves are syntactically legal chess notation, so this is not a hallucination, but the prediction is completely incorrect.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "228",
+        "input_position": "Hannes Stefansson vs Hilmar Karlsson, Reykjavik, 1986",
+        "expected_answer": "Ng5+ hxg5 Qh3+ Kg7 Qh8#",
+        "metadata": {
+          "players": "r1b1R3/1p1n1q1k/2p3pp/p7/P2p4/3Q1N2/1PP2PPP/6K1 w - - 1 0"
+        }
+      },
+      "prediction": "Rxd8+ Rxd8 Nf6+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Ng5+, initiating a forced mating attack. The model instead proposes Rxd8+, which is a completely different idea and does not match the tactical theme of the puzzle. The sequence given (Rxd8+ Rxd8 Nf6+) does not correspond to the mating pattern and shows no alignment with the intended solution.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "229",
+        "input_position": "Hannes Stefansson vs Rodrigo Vasquez, Innsbruck, 1987",
+        "expected_answer": "Be5+ Ke8 Nc7+",
+        "metadata": {
+          "players": "2r5/3kbp1p/b3p1p1/1N4P1/P2B1P2/1K6/7P/3R4 w - - 1 0"
+        }
+      },
+      "prediction": "Qe1 Ne2 Bg2",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Be5+, initiating the tactical sequence leading to Nc7+. The model instead proposes Qe1 as the first move, which does not match the key tactical idea of the puzzle and is not a recognized alternative winning move in this position. The subsequent moves (Ne2, Bg2) also do not relate to the intended tactic.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "230",
+        "input_position": "Hannes Stefansson vs Theodoros Haritakis, Komotini, 1993",
+        "expected_answer": "Qxe6 fxe6 Bh7+",
+        "metadata": {
+          "players": "3rbrk1/1p3pp1/p3qn1p/8/2N5/2PB4/PP2Q1PP/3R1R1K w - - 1 0"
+        }
+      },
+      "prediction": "Nxe5 f4 a4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Qxe6, initiating the tactical sequence Qxe6 fxe6 Bh7+. The model instead proposes Nxe5, which does not match the key tactical idea and diverges from the known solution. While Nxe5 is not obviously illegal from the information given, it does not reflect the intended combination or sacrificial theme of the puzzle.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "231",
+        "input_position": "Hannes Stefansson vs Laurent Bruneau, Oviedo, 1993",
+        "expected_answer": "Ne7+ Kf8 Nc6",
+        "metadata": {
+          "players": "1r1rn1k1/p4pp1/1p5p/3NR3/5P2/5B1P/PPb3P1/5RK1 w - - 1 0"
+        }
+      },
+      "prediction": "Nf8 Kg8 f5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Ne7+, while the model predicts Nf8. This does not match the key move of the solution and does not represent the same tactical idea. The move Nf8 is legal in many contexts but does not correspond to the known winning line starting with Ne7+. Therefore the first move is incorrect, though not illegal.",
+      "predictor_model": "gemini:gemini-2.5-pro"
+    }
+  ]
+}

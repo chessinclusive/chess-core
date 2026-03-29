@@ -1,0 +1,1229 @@
+{
+  "metadata": {
+    "source_pdf": "/Users/rooster-snake/Documents/kaurai/chess-core/data/puzzle_book/The Complete Chess Workout - Train your brain with 1200 puzzles!.pdf",
+    "page_range": "193-212",
+    "total_pages": 20,
+    "total_positions": 120,
+    "expected_positions": 120
+  },
+  "positions": [
+    {
+      "game_number": "1093",
+      "position": "2r1r1k1/1p3ppp/6p1/p1qp2B1/P1P5/3Q1PPP/5PPP/R2R2K1 b - - 0 1",
+      "white_player": "L. Aronian",
+      "black_player": "P. Svidler",
+      "tournament_year": "Moscow 2006",
+      "play": "black",
+      "source_page": 195,
+      "position_index": 1
+    },
+    {
+      "game_number": "1096",
+      "position": "3r2k1/pp3ppp/4p3/2Rn2Q1/2q4r/P1P2PPP/6P1/5RK1 b - - 0 1",
+      "white_player": "S. Levitsky",
+      "black_player": "F. Marshall",
+      "tournament_year": "Breslau 1912",
+      "play": "black",
+      "source_page": 195,
+      "position_index": 2
+    },
+    {
+      "game_number": "1094",
+      "position": "r1b1kn1r/1pp2p1p/p1np2q1/1B1N4/4pp1P/5Q2/PPPP2P1/R1B1K2R b - - 0 1",
+      "white_player": "P. Bielby",
+      "black_player": "S. Smith",
+      "tournament_year": "correspondence 2000",
+      "play": "black",
+      "source_page": 195,
+      "position_index": 3
+    },
+    {
+      "game_number": "1097",
+      "position": "1r6/1pqn1ppk/p2pbb1B/2r1p2p/1nn2p2/pppq4/2k3rr/8 w - - 0 1",
+      "white_player": "A. Adorjan",
+      "black_player": "Z. Ribli",
+      "tournament_year": "Budapest 1979",
+      "play": "white",
+      "source_page": 195,
+      "position_index": 4
+    },
+    {
+      "game_number": "1095",
+      "position": "3r1rk1/p4pp1/1p1b3p/3k4/PP1B3P/8/4PPP1/RQ3NK1 b - - 0 1",
+      "white_player": "J. Parkin",
+      "black_player": "R. Palliser",
+      "tournament_year": "London 1993",
+      "play": "black",
+      "source_page": 195,
+      "position_index": 5
+    },
+    {
+      "game_number": "1098",
+      "position": "2kr4/p4ppp/ppn1p3/4pp2/5pp1/2r3bp/1qr3b1/3rq1bk w - - 0 1",
+      "white_player": "D.B. Lund",
+      "black_player": "J. Rowson",
+      "tournament_year": "British League 1999",
+      "play": "white",
+      "source_page": 195,
+      "position_index": 6
+    },
+    {
+      "game_number": "1081",
+      "position": "r3kb1r/pp3ppp/2N1pn2/q2P4/2N4P/PPN1pRP1/PB1Q1P2/R1B2RK1 b",
+      "white_player": "D.Rodriguez",
+      "black_player": "S.Polgar",
+      "tournament_year": "Tunja 1989",
+      "play": "black",
+      "source_page": 193,
+      "position_index": 1
+    },
+    {
+      "game_number": "1084",
+      "position": "2r2k2/p2BR3/1p6/P1p3p1/2P3P1/5N2/5P2/5K2 w",
+      "white_player": "A.Baburin",
+      "black_player": "R.Palliser",
+      "tournament_year": "British League 2004",
+      "play": "white",
+      "source_page": 193,
+      "position_index": 2
+    },
+    {
+      "game_number": "1082",
+      "position": "1rRnr2k/2R2ppp/p3qN2/1p6/P4QP1/5P1P/8/6K1 w",
+      "white_player": "D.Bronstein",
+      "black_player": "G.Ilivitzki",
+      "tournament_year": "Moscow 1948",
+      "play": "white",
+      "source_page": 193,
+      "position_index": 3
+    },
+    {
+      "game_number": "1085",
+      "position": "r3r1k1/pp2bppp/n1p3b1/q2pP2P/1P2nP2/P1P2N2/2P2PB1/1K1R1Q1R b",
+      "white_player": "R.Palliser",
+      "black_player": "D.Hotham",
+      "tournament_year": "Hull 1994",
+      "play": "black",
+      "source_page": 193,
+      "position_index": 4
+    },
+    {
+      "game_number": "1083",
+      "position": "2r3k1/pp2bppp/1q2p3/4P3/P1N5/1P6/3QPPPP/3R2K1 b",
+      "white_player": "D.Adams",
+      "black_player": "R.Palliser",
+      "tournament_year": "York 1999",
+      "play": "black",
+      "source_page": 193,
+      "position_index": 5
+    },
+    {
+      "game_number": "1086",
+      "position": "r5qk/1pp3rp/p2p1n2/2nPp3/2P2p2/P1N2B2/1PQ2PPP/R3NRK1 b",
+      "white_player": "P.Gower",
+      "black_player": "P.Hopwood",
+      "tournament_year": "York 2001",
+      "play": "black",
+      "source_page": 193,
+      "position_index": 6
+    },
+    {
+      "game_number": "1087",
+      "position": "2q3k1/p3r2p/3pP1pB/1rn1B3/2Q2NP1/P2p3P/4R1K1/8 w - - 0 1",
+      "white_player": "C. McNab",
+      "black_player": "J. Sherwin",
+      "tournament_year": "British League 2003",
+      "play": "white",
+      "source_page": 194,
+      "position_index": 1
+    },
+    {
+      "game_number": "1090",
+      "position": "r3rk2/1pp2pp1/p1n1q2p/PPPpb3/1Q5P/2NPBPP1/R4RK1/8 b - - 0 1",
+      "white_player": "S. Schulz",
+      "black_player": "E. Kulovana",
+      "tournament_year": "Dresden 2007",
+      "play": "black",
+      "source_page": 194,
+      "position_index": 2
+    },
+    {
+      "game_number": "1088",
+      "position": "2r5/k2bpp2/1q1pp3/3P4/2N2P1p/p2K4/P6P/KNR1B3 b - - 0 1",
+      "white_player": "R. Ziatdinov",
+      "black_player": "V. Kotronias",
+      "tournament_year": "Cork 2005",
+      "play": "black",
+      "source_page": 194,
+      "position_index": 3
+    },
+    {
+      "game_number": "1091",
+      "position": "rnbqrnk1/4bppp/p3p2Q/1p1Npp2/3B1R2/pp1B2pp/R6K/8 w - - 0 1",
+      "white_player": "I. Zakharevich",
+      "black_player": "E. Ovod",
+      "tournament_year": "St Petersburg 2002",
+      "play": "white",
+      "source_page": 194,
+      "position_index": 4
+    },
+    {
+      "game_number": "1089",
+      "position": "4r1k1/1p1b1pBp/1P1b4/3p4/q7/P1B2Q1P/5RPP/2B3K1 w - - 0 1",
+      "white_player": "I. Berzina",
+      "black_player": "D. Ciuksyte",
+      "tournament_year": "Tallinn (rapid) 2006",
+      "play": "white",
+      "source_page": 194,
+      "position_index": 5
+    },
+    {
+      "game_number": "1092",
+      "position": "5r1k/3Np1b1/2Q2ppp/4p3/2B5/4P1PP/2qn1PK1/5R2 w - - 0 1",
+      "white_player": "J. Cox",
+      "black_player": "L. Trent",
+      "tournament_year": "Southend 2007",
+      "play": "white",
+      "source_page": 194,
+      "position_index": 6
+    },
+    {
+      "game_number": "1099",
+      "position": "r1bq2kr/1p3pbp/p4np1/1N1B4/3p4/PPPP1PPP/8/R1B1R1K1 w - - 0 1",
+      "white_player": "T. Abergel",
+      "black_player": "D. Tebb",
+      "tournament_year": "British League 2003",
+      "play": "white",
+      "source_page": 196,
+      "position_index": 1
+    },
+    {
+      "game_number": "1102",
+      "position": "3r1k2/4qpbQ/4b1p1/p1p1p1B1/1p1b1p2/pbp5/1k5r/8 w - - 0 1",
+      "white_player": "A. Slinger",
+      "black_player": "P. Rooney",
+      "tournament_year": "Bradford 2006",
+      "play": "white",
+      "source_page": 196,
+      "position_index": 2
+    },
+    {
+      "game_number": "1100",
+      "position": "3n2k1/6pp/Q2p4/3ppq2/1p6/4p2p/2r3b1/4rk2 b - - 0 1",
+      "white_player": "C. Frostick",
+      "black_player": "N. Miller",
+      "tournament_year": "British League 2004",
+      "play": "black",
+      "source_page": 196,
+      "position_index": 3
+    },
+    {
+      "game_number": "1103",
+      "position": "4r1k1/5r2/p2q2p1/1pnnp1np/p1pq2n1/1p4pp/7k/8 w - - 0 1",
+      "white_player": "Z. Zhao",
+      "black_player": "J. Markos",
+      "tournament_year": "Athens 2001",
+      "play": "white",
+      "source_page": 196,
+      "position_index": 4
+    },
+    {
+      "game_number": "1101",
+      "position": "Q7/p3k1p1/1p3qp1/2n5/p1bb4/b2r1ppp/6kr/8 b - - 0 1",
+      "white_player": "A. Cullen",
+      "black_player": "L. Varnam",
+      "tournament_year": "British League 2005",
+      "play": "black",
+      "source_page": 196,
+      "position_index": 5
+    },
+    {
+      "game_number": "1104",
+      "position": "r2r2k1/p2nppbn/1p2p2q/3pbq2/2p5/p3r1pp/r4pb1/4r1k1 w - - 0 1",
+      "white_player": "C. Cooley",
+      "black_player": "N. Noden",
+      "tournament_year": "British League 2007",
+      "play": "white",
+      "source_page": 196,
+      "position_index": 6
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 197,
+      "position_index": 1
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 197,
+      "position_index": 2
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 197,
+      "position_index": 3
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 197,
+      "position_index": 4
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 197,
+      "position_index": 5
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 197,
+      "position_index": 6
+    },
+    {
+      "game_number": "1111",
+      "position": "",
+      "white_player": "M. Turner",
+      "black_player": "J. Mestel",
+      "tournament_year": "British League 2000",
+      "play": "black",
+      "source_page": 198,
+      "position_index": 1
+    },
+    {
+      "game_number": "1114",
+      "position": "",
+      "white_player": "A. Jones",
+      "black_player": "J. Gallagher",
+      "tournament_year": "Lugano 2007",
+      "play": "black",
+      "source_page": 198,
+      "position_index": 2
+    },
+    {
+      "game_number": "1112",
+      "position": "",
+      "white_player": "P. Sowray",
+      "black_player": "R. Palliser",
+      "tournament_year": "Oxford 2003",
+      "play": "black",
+      "source_page": 198,
+      "position_index": 3
+    },
+    {
+      "game_number": "1115",
+      "position": "",
+      "white_player": "V. Anand",
+      "black_player": "L. Van Wely",
+      "tournament_year": "Monaco (blindfold) 2007",
+      "play": "white",
+      "source_page": 198,
+      "position_index": 4
+    },
+    {
+      "game_number": "1113",
+      "position": "",
+      "white_player": "A. Potts",
+      "black_player": "T. Rendle",
+      "tournament_year": "British League 2004",
+      "play": "white",
+      "source_page": 198,
+      "position_index": 5
+    },
+    {
+      "game_number": "1116",
+      "position": "",
+      "white_player": "L. Aronian",
+      "black_player": "G. Papp",
+      "tournament_year": "Athens 2001",
+      "play": "white",
+      "source_page": 198,
+      "position_index": 6
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 199,
+      "position_index": 1
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 199,
+      "position_index": 2
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 199,
+      "position_index": 3
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 199,
+      "position_index": 4
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 199,
+      "position_index": 5
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 199,
+      "position_index": 6
+    },
+    {
+      "game_number": "1123",
+      "position": "",
+      "white_player": "E. Grivas",
+      "black_player": "A. Hrisostomidouis",
+      "tournament_year": "Halkidiki 2007",
+      "play": "white",
+      "source_page": 200,
+      "position_index": 1
+    },
+    {
+      "game_number": "1126",
+      "position": "",
+      "white_player": "S. Pucher",
+      "black_player": "N. Gerard",
+      "tournament_year": "Nancy 2007",
+      "play": "black",
+      "source_page": 200,
+      "position_index": 2
+    },
+    {
+      "game_number": "1124",
+      "position": "",
+      "white_player": "G. Pilt",
+      "black_player": "B. Savchenko",
+      "tournament_year": "Dresden 2007",
+      "play": "black",
+      "source_page": 200,
+      "position_index": 3
+    },
+    {
+      "game_number": "1127",
+      "position": "",
+      "white_player": "R. Palliser",
+      "black_player": "J. Burnett",
+      "tournament_year": "Doncaster 2006",
+      "play": "white",
+      "source_page": 200,
+      "position_index": 4
+    },
+    {
+      "game_number": "1125",
+      "position": "",
+      "white_player": "I. Sokolov",
+      "black_player": "I. Saric",
+      "tournament_year": "Bosnian Team Championship 2007",
+      "play": "white",
+      "source_page": 200,
+      "position_index": 5
+    },
+    {
+      "game_number": "1128",
+      "position": "",
+      "white_player": "M. Euwe",
+      "black_player": "R. Reti",
+      "tournament_year": "Amsterdam 1920",
+      "play": "black",
+      "source_page": 200,
+      "position_index": 6
+    },
+    {
+      "game_number": "1129",
+      "position": "r1b1kb1r/1p1n1p1p/pk2p3/5p2/4N3/1N4P1/PP1QPPBP/1R3RK1 w",
+      "white_player": "U. Von Herman",
+      "black_player": "H. Tabatt",
+      "tournament_year": "Koenigshofen 2007",
+      "play": "white",
+      "source_page": 201,
+      "position_index": 1
+    },
+    {
+      "game_number": "1132",
+      "position": "1b2n2k/p1r1r1pp/1ppq1n1N/3p1p1P/2BppN1P/PP3QR1/6RK/8 w",
+      "white_player": "H. Stadt",
+      "black_player": "K. Roehrl",
+      "tournament_year": "Hockenheim 2007",
+      "play": "white",
+      "source_page": 201,
+      "position_index": 2
+    },
+    {
+      "game_number": "1130",
+      "position": "rn1qk2r/pbb2ppp/1p1pp3/2pp1Q2/6p1/1pN1pNBp/p3Kpp1/r6r w",
+      "white_player": "A. Pomar Salamanca",
+      "black_player": "L. Liljedahl",
+      "tournament_year": "Gothenburg 1971",
+      "play": "white",
+      "source_page": 201,
+      "position_index": 3
+    },
+    {
+      "game_number": "1133",
+      "position": "rnk5/1p4pp/pp3pq1/1B1r4/p7/3r2pp/5RKQ/8 w",
+      "white_player": "A. Alekhine",
+      "black_player": "S. Reshevsky",
+      "tournament_year": "Kemeri 1937",
+      "play": "white",
+      "source_page": 201,
+      "position_index": 4
+    },
+    {
+      "game_number": "1131",
+      "position": "2rr2k1/1p2ppp1/3b1np1/p1p4q/4p3/pp1p2Rp/1BB2Qp1/5R1K w",
+      "white_player": "M. Ferguson",
+      "black_player": "P. Wallace",
+      "tournament_year": "British League 2005",
+      "play": "white",
+      "source_page": 201,
+      "position_index": 5
+    },
+    {
+      "game_number": "1134",
+      "position": "1k3rr1/pb6/4N3/4p3/2P1P1p1/PP2p1P1/PP5P/R4RK1 b",
+      "white_player": "C. Morrison",
+      "black_player": "M. Basman",
+      "tournament_year": "Manchester 1981",
+      "play": "black",
+      "source_page": 201,
+      "position_index": 6
+    },
+    {
+      "game_number": "1135",
+      "position": "1k1nb2r/ppp2q1n/8/1PNp1N1p/B3B1p1/2Q1BPP1/2R3K1/8",
+      "white_player": "M. Cebalo",
+      "black_player": "R. Aleksic",
+      "tournament_year": "Bizovac 2007",
+      "play": "white",
+      "source_page": 202,
+      "position_index": 1
+    },
+    {
+      "game_number": "1138",
+      "position": "5rnk/6Qp/rp2p3/5q2/7R/5PPP/5RK1/8",
+      "white_player": "W. Cnossen",
+      "black_player": "G. Regniers",
+      "tournament_year": "Belgian League 2006",
+      "play": "black",
+      "source_page": 202,
+      "position_index": 2
+    },
+    {
+      "game_number": "1136",
+      "position": "1kr4r/pp2q1p1/pn2p2p/B1Np3/2N2P2/1P2R1P1/2PQ3P/R5K1",
+      "white_player": "K. Spraggett",
+      "black_player": "M. Hernandez Garcia",
+      "tournament_year": "Seville 2007",
+      "play": "white",
+      "source_page": 202,
+      "position_index": 3
+    },
+    {
+      "game_number": "1139",
+      "position": "2rq1rk1/2n2ppp/p2p1b2/1pP5/2B5/2P3PP/PP2QRB1/5RK1",
+      "white_player": "F. N. Stephenson",
+      "black_player": "K. Neat",
+      "tournament_year": "Middlesbrough 1972",
+      "play": "white",
+      "source_page": 202,
+      "position_index": 4
+    },
+    {
+      "game_number": "1137",
+      "position": "3r2k1/RR3bp1/2Nn1p2/1PN5/3Pp1r1/7K/8/8",
+      "white_player": "P. Svidler",
+      "black_player": "S. Tiviakov",
+      "tournament_year": "Wijk aan Zee 2007",
+      "play": "white",
+      "source_page": 202,
+      "position_index": 5
+    },
+    {
+      "game_number": "1140",
+      "position": "q3rn1k/2QR4/pp2pp2/P1P5/1P6/5N2/6n1/6K1",
+      "white_player": "A. Karpov",
+      "black_player": "I. Csom",
+      "tournament_year": "Bad Lauterberg 1977",
+      "play": "white",
+      "source_page": 202,
+      "position_index": 6
+    },
+    {
+      "game_number": "1141",
+      "position": "5rk1/pp1bpp1p/2q1ppp1/1P1rP3/P1NR2Q1/1P2PPPP/3R2K1/8 b",
+      "white_player": "M. Vanderheeken",
+      "black_player": "C. Flear",
+      "tournament_year": "Cannes 2007",
+      "play": "black",
+      "source_page": 203,
+      "position_index": 1
+    },
+    {
+      "game_number": "1144",
+      "position": "r1b1kb1r/pppp1ppp/q4P2/3Q4/8/PPP1PPPP/R3KBN1/8 w",
+      "white_player": "G. Morris",
+      "black_player": "R. Burton",
+      "tournament_year": "Guernsey 2002",
+      "play": "white",
+      "source_page": 203,
+      "position_index": 2
+    },
+    {
+      "game_number": "1142",
+      "position": "2k2r2/pp1n1Qn1/2p1q1p1/3pPN2/8/PP6/K4R1R/8 w",
+      "white_player": "R. Palliser",
+      "black_player": "R. Westra",
+      "tournament_year": "Doncaster 2006",
+      "play": "white",
+      "source_page": 203,
+      "position_index": 3
+    },
+    {
+      "game_number": "1145",
+      "position": "5k2/1p5p/P2N2p1/2npp3/4P3/6pp/6k1/8 w",
+      "white_player": "C. Gibson",
+      "black_player": "D. Cork",
+      "tournament_year": "British League 2006",
+      "play": "white",
+      "source_page": 203,
+      "position_index": 4
+    },
+    {
+      "game_number": "1143",
+      "position": "k1r4r/1pq1pp2/p2bpn1p/2p1N2P/2B3p1/pp2qp2/1K1R1P2/7R w",
+      "white_player": "D. Dvirnyy",
+      "black_player": "A. Pomaro",
+      "tournament_year": "Verona 2007",
+      "play": "white",
+      "source_page": 203,
+      "position_index": 5
+    },
+    {
+      "game_number": "1146",
+      "position": "r1b3k1/1p4pp/p2p1r1q/P2Ppp1n/R3P3/2n2p2/1p3qpp/5BRK b",
+      "white_player": "S. Narayanan",
+      "black_player": "V. Ikonnikov",
+      "tournament_year": "Hastings 2006",
+      "play": "black",
+      "source_page": 203,
+      "position_index": 6
+    },
+    {
+      "game_number": "1147",
+      "position": "r5k1/1R3p1p/p3b1pb/1Q1pN3/P2P1B2/2rk1PPP/4R1K1/8 b",
+      "white_player": "P. Szakolczai",
+      "black_player": "A. Okara",
+      "tournament_year": "Budapest 2006",
+      "play": "black",
+      "source_page": 204,
+      "position_index": 1
+    },
+    {
+      "game_number": "1150",
+      "position": "2r2r1k/1p5p/p1p1q1b1/2R1Kp2/1N1n2P1/PP3P1P/2R1B1K1/3R4 b",
+      "white_player": "V. Sareen",
+      "black_player": "R. Palliser",
+      "tournament_year": "Isle of Man 2005",
+      "play": "black",
+      "source_page": 204,
+      "position_index": 2
+    },
+    {
+      "game_number": "1148",
+      "position": "r3q1k1/pp1r1p2/1n2ppp1/2pN2p1/1p2Q1p1/p4pk1/5p1r/3r4 w",
+      "white_player": "D. Bronstein",
+      "black_player": "B. Ratner",
+      "tournament_year": "Moscow 1945",
+      "play": "white",
+      "source_page": 204,
+      "position_index": 3
+    },
+    {
+      "game_number": "1151",
+      "position": "rb1r2k1/pp3p1p/3p1Bp1/q1pp4/p1p3Qr/2pk1pp1/r7/8 w",
+      "white_player": "V. Bologan",
+      "black_player": "R. Vaganian",
+      "tournament_year": "Fuegen 2006",
+      "play": "white",
+      "source_page": 204,
+      "position_index": 4
+    },
+    {
+      "game_number": "1149",
+      "position": "2r2rk1/pp1b2pp/8/3pB3/1p3p2/2b1p1r1/pK6/7r w",
+      "white_player": "C. McNab",
+      "black_player": "P. Gayson",
+      "tournament_year": "British League 2002",
+      "play": "white",
+      "source_page": 204,
+      "position_index": 5
+    },
+    {
+      "game_number": "1152",
+      "position": "n3kb1r/b2r1p1p/p3ppp1/1p4N1/q2n4/3q2pp/p1r1brk1/8 w",
+      "white_player": "P. Negi",
+      "black_player": "E. Hermansson",
+      "tournament_year": "Malmo 2007",
+      "play": "white",
+      "source_page": 204,
+      "position_index": 6
+    },
+    {
+      "game_number": "1153",
+      "position": "r1bqkb1r/pp3pp1/2p2n1p/2B1p3/4p3/2n1B3/pppp1ppp/r2qk1r1 w",
+      "white_player": "K.Berbatov",
+      "black_player": "P.Suronen",
+      "tournament_year": "Campillos 2007",
+      "play": "white",
+      "source_page": 205,
+      "position_index": 1
+    },
+    {
+      "game_number": "1156",
+      "position": "6k1/2p3p1/1p2n2p/3qp3/7p/3r1BPK/R3Q3/8 b",
+      "white_player": "A.Lukovnikov",
+      "black_player": "S.Bezgodova",
+      "tournament_year": "Voronezh 2007",
+      "play": "black",
+      "source_page": 205,
+      "position_index": 2
+    },
+    {
+      "game_number": "1154",
+      "position": "r2qrb1r/pp1bb1pp/1nn1p3/2ppBpn1/1p3p1Q/p1ppB2p/1N3Kp1/R6R w",
+      "white_player": "E.Repkova",
+      "black_player": "P.Vlkovic",
+      "tournament_year": "Triesen 2007",
+      "play": "white",
+      "source_page": 205,
+      "position_index": 3
+    },
+    {
+      "game_number": "1157",
+      "position": "rn2kb1r/pp2pppp/2p2n2/2p5/2p5/1p2pNpp/1B2KB2/rb5r w",
+      "white_player": "J.Ehlvest",
+      "black_player": "M.Illesas Cordoba",
+      "tournament_year": "Logrono 1991",
+      "play": "white",
+      "source_page": 205,
+      "position_index": 4
+    },
+    {
+      "game_number": "1155",
+      "position": "1r6/3k1ppp/r2p1b2/3p4/n2n1p2/3r4/pp4pp/r1b3k1 b",
+      "white_player": "E.Akatova",
+      "black_player": "V.Nebolsina",
+      "tournament_year": "Sochi 2007",
+      "play": "black",
+      "source_page": 205,
+      "position_index": 5
+    },
+    {
+      "game_number": "1158",
+      "position": "5rk1/5ppp/p1r1pn2/1p1q4/4Bp2/4p3/pp3ppp/2rq1rk1 w",
+      "white_player": "A.Brown",
+      "black_player": "M.Hardman",
+      "tournament_year": "British League 2007",
+      "play": "white",
+      "source_page": 205,
+      "position_index": 6
+    },
+    {
+      "game_number": "1159",
+      "position": "r1bq1rnk/ppp3bn/3p2p1/1PPpp1Pp/2NNPp2/P2BB1K1/3Q1R2/R3R3 b - - 0 1",
+      "white_player": "L. Debbage",
+      "black_player": "R. Palliser",
+      "tournament_year": "Stoke on Trent 1994",
+      "play": "black",
+      "source_page": 206,
+      "position_index": 1
+    },
+    {
+      "game_number": "1162",
+      "position": "2rr2k1/1b2pppp/pb2p3/1p2P1nq/P1N1BPPP/1B2Q2P/R4R1K/8 b - - 0 1",
+      "white_player": "G. Rotlewi",
+      "black_player": "A. Rubinstein",
+      "tournament_year": "Lodz 1907",
+      "play": "black",
+      "source_page": 206,
+      "position_index": 2
+    },
+    {
+      "game_number": "1160",
+      "position": "r1bq1rkb/pp1npp1p/2p1p2B/2ppP1p1/5PP1/3B1P2/PPPQ4/RN2K2R w - - 0 1",
+      "white_player": "J. L. Weller",
+      "black_player": "B. Clarke",
+      "tournament_year": "Halifax (rapid) 2006",
+      "play": "white",
+      "source_page": 206,
+      "position_index": 3
+    },
+    {
+      "game_number": "1163",
+      "position": "2r4k/4pp2/Q6p/3qn3/2R5/pp3rpp/3R2K1/8 b - - 0 1",
+      "white_player": "L. Evans",
+      "black_player": "B. Larsen",
+      "tournament_year": "Dallas 1957",
+      "play": "black",
+      "source_page": 206,
+      "position_index": 4
+    },
+    {
+      "game_number": "1161",
+      "position": "5r2/pp2b2k/3pp2p/2pp3P/3n3q/pp2Q1Np/5R1K/8 b - - 0 1",
+      "white_player": "V. Cmilyte",
+      "black_player": "E. Atalik",
+      "tournament_year": "Dresden 2007",
+      "play": "black",
+      "source_page": 206,
+      "position_index": 5
+    },
+    {
+      "game_number": "1164",
+      "position": "4r1k1/pb2qppp/3rbn2/1n1p4/1p1b4/pb1q1ppp/2rr2k1/8 b - - 0 1",
+      "white_player": "B. Spassky",
+      "black_player": "M. Tal",
+      "tournament_year": "Montreal 1979",
+      "play": "black",
+      "source_page": 206,
+      "position_index": 6
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 207,
+      "position_index": 1
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 207,
+      "position_index": 2
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 207,
+      "position_index": 3
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 207,
+      "position_index": 4
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 207,
+      "position_index": 5
+    },
+    {
+      "game_number": "",
+      "position": "",
+      "white_player": "",
+      "black_player": "",
+      "tournament_year": "",
+      "play": "",
+      "extraction_failed": true,
+      "source_page": 207,
+      "position_index": 6
+    },
+    {
+      "game_number": "1171",
+      "position": "4r1k1/1p2pbpp/1n6/pP1p4/2pP4/Q1N1rN1P/P5P1/3R1RK1 b - - 0 1",
+      "white_player": "R. Palliser",
+      "black_player": "D. Howell",
+      "tournament_year": "Cork 2005",
+      "play": "black",
+      "source_page": 208,
+      "position_index": 1
+    },
+    {
+      "game_number": "1174",
+      "position": "8/2p3p1/2Pp4/2rPpK2/Bq4p1/1P6/2Q1R1K1/8 b - - 0 1",
+      "white_player": "A. Hunt",
+      "black_player": "D. Howell",
+      "tournament_year": "British League 2005",
+      "play": "black",
+      "source_page": 208,
+      "position_index": 2
+    },
+    {
+      "game_number": "1172",
+      "position": "r3r3/1b1N2kp/p3p1p1/1p1p4/1P1b1P1Q/P1P1n1PP/8/3R1R1K w - - 0 1",
+      "white_player": "J. Valmana Canto",
+      "black_player": "T. Eggleston",
+      "tournament_year": "Swansea 2006",
+      "play": "white",
+      "source_page": 208,
+      "position_index": 3
+    },
+    {
+      "game_number": "1175",
+      "position": "r4r1k/1ppq2bp/1npcb1pp/p1N1p2n/1P5N/PP1PP1P1/1B1Q1RBP/1R3R1K w - - 0 1",
+      "white_player": "K. Spraggett",
+      "black_player": "P. Llaneza Vega",
+      "tournament_year": "San Sebastian 2007",
+      "play": "white",
+      "source_page": 208,
+      "position_index": 4
+    },
+    {
+      "game_number": "1173",
+      "position": "1r3r1k/p1qp2bp/3Npp2/2b5/P2P4/1PQ1PPP1/1K1R1R1P/8 b - - 0 1",
+      "white_player": "V. Zheleznov",
+      "black_player": "A. Vovk",
+      "tournament_year": "Ukrainian Team Championship 2007",
+      "play": "black",
+      "source_page": 208,
+      "position_index": 5
+    },
+    {
+      "game_number": "1176",
+      "position": "r1q4k/2n1Q1pp/1B2p3/1p2p3/3P4/1pN2P2/P1P4P/1K1R4 b - - 0 1",
+      "white_player": "J. Smeets",
+      "black_player": "Bu Xiangzhi",
+      "tournament_year": "Wijk aan Zee 2007",
+      "play": "black",
+      "source_page": 208,
+      "position_index": 6
+    },
+    {
+      "game_number": "1177",
+      "position": "3r2k1/p4ppp/1q6/8/2R1P3/P2QBPPP/6K1/8 b - - 0 1",
+      "white_player": "O. Bernstein",
+      "black_player": "J. Capablanca",
+      "tournament_year": "Moscow 1914",
+      "play": "black",
+      "source_page": 209,
+      "position_index": 1
+    },
+    {
+      "game_number": "1180",
+      "position": "r1b1k1nr/pp2pppp/bn1qp3/1N6/3P1N2/2PBP1PP/P2P2PP/R1BQKB1R w KQkq - 0 1",
+      "white_player": "G. Cooper",
+      "black_player": "J. Smith",
+      "tournament_year": "British League 2006",
+      "play": "white",
+      "source_page": 209,
+      "position_index": 2
+    },
+    {
+      "game_number": "1178",
+      "position": "3rr3/p4kpp/2p2p2/1N6/1N1P2b1/P3P2b/1P1R1RP1/2K5 w - - 0 1",
+      "white_player": "K. Smallbone",
+      "black_player": "J. Cliffe",
+      "tournament_year": "Wantage 2000",
+      "play": "white",
+      "source_page": 209,
+      "position_index": 3
+    },
+    {
+      "game_number": "1181",
+      "position": "2r3k1/1Qq2p1p/1n4p1/1P4N1/7P/6P1/4R1K1/8 w - - 0 1",
+      "white_player": "V. Ivanchuk",
+      "black_player": "L. Van Wely",
+      "tournament_year": "Monaco (rapid) 2007",
+      "play": "white",
+      "source_page": 209,
+      "position_index": 4
+    },
+    {
+      "game_number": "1179",
+      "position": "r3kb1r/1pp2pp1/p1p2q2/3PP1p1/8/PPPN1PKN/R1BQ1R2/8 b - - 0 1",
+      "white_player": "R. Donner",
+      "black_player": "F. N. Stephenson",
+      "tournament_year": "Gisborough 2001",
+      "play": "black",
+      "source_page": 209,
+      "position_index": 5
+    },
+    {
+      "game_number": "1182",
+      "position": "4r1k1/pp6/2p1r3/1n6/1P1NpP2/1P6/P2R1K2/3R4 w - - 0 1",
+      "white_player": "H. Lehtinen",
+      "black_player": "K. Kaiju",
+      "tournament_year": "Finnish League 2007",
+      "play": "white",
+      "source_page": 209,
+      "position_index": 6
+    },
+    {
+      "game_number": "1183",
+      "position": "",
+      "white_player": "V. Kramnik",
+      "black_player": "P. Svidler",
+      "tournament_year": "Dortmund 1998",
+      "play": "white",
+      "source_page": 210,
+      "position_index": 1
+    },
+    {
+      "game_number": "1186",
+      "position": "",
+      "white_player": "T. Taylor",
+      "black_player": "T. Mirabile",
+      "tournament_year": "Foxwoods 2007",
+      "play": "white",
+      "source_page": 210,
+      "position_index": 2
+    },
+    {
+      "game_number": "1184",
+      "position": "",
+      "white_player": "V. Onischuk",
+      "black_player": "M. Kravtsiv",
+      "tournament_year": "Lviv 2007",
+      "play": "white",
+      "source_page": 210,
+      "position_index": 3
+    },
+    {
+      "game_number": "1187",
+      "position": "",
+      "white_player": "G. Lisitsin",
+      "black_player": "V. Ragozin",
+      "tournament_year": "Leningrad 1934",
+      "play": "white",
+      "source_page": 210,
+      "position_index": 4
+    },
+    {
+      "game_number": "1185",
+      "position": "",
+      "white_player": "M. Coleman",
+      "black_player": "G. Simms",
+      "tournament_year": "Tulsa 2007",
+      "play": "white",
+      "source_page": 210,
+      "position_index": 5
+    },
+    {
+      "game_number": "1188",
+      "position": "",
+      "white_player": "A. Alekhine",
+      "black_player": "M. Prat",
+      "tournament_year": "Paris simul 1913",
+      "play": "white",
+      "source_page": 210,
+      "position_index": 6
+    },
+    {
+      "game_number": "1189",
+      "position": "",
+      "white_player": "R. Palliser",
+      "black_player": "P. Davies",
+      "tournament_year": "Doncaster 1998",
+      "play": "white",
+      "source_page": 211,
+      "position_index": 1
+    },
+    {
+      "game_number": "1192",
+      "position": "",
+      "white_player": "N. Katte",
+      "black_player": "E. Zweschper",
+      "tournament_year": "Dresden 2007",
+      "play": "black",
+      "source_page": 211,
+      "position_index": 2
+    },
+    {
+      "game_number": "1190",
+      "position": "",
+      "white_player": "J. Bonilla Guzman",
+      "black_player": "R. Michelmann",
+      "tournament_year": "Bad Homburg 2005",
+      "play": "black",
+      "source_page": 211,
+      "position_index": 3
+    },
+    {
+      "game_number": "1193",
+      "position": "",
+      "white_player": "M. Granados Gomez",
+      "black_player": "D. Larino Nieto",
+      "tournament_year": "Torrelavega 2007",
+      "play": "white",
+      "source_page": 211,
+      "position_index": 4
+    },
+    {
+      "game_number": "1191",
+      "position": "",
+      "white_player": "W. Arluck",
+      "black_player": "J. Benjamin",
+      "tournament_year": "Parsippany 2007",
+      "play": "black",
+      "source_page": 211,
+      "position_index": 5
+    },
+    {
+      "game_number": "1194",
+      "position": "",
+      "white_player": "D. Navara",
+      "black_player": "R. Ponomariov",
+      "tournament_year": "Wijk aan Zee 2007",
+      "play": "white",
+      "source_page": 211,
+      "position_index": 6
+    },
+    {
+      "game_number": "1195",
+      "position": "",
+      "white_player": "L. Milman",
+      "black_player": "J. Rukavina",
+      "tournament_year": "Pula 2007",
+      "play": "white",
+      "source_page": 212,
+      "position_index": 1
+    },
+    {
+      "game_number": "1198",
+      "position": "",
+      "white_player": "L. Portisch",
+      "black_player": "B. Berger",
+      "tournament_year": "Amsterdam 1964",
+      "play": "white",
+      "source_page": 212,
+      "position_index": 2
+    },
+    {
+      "game_number": "1196",
+      "position": "",
+      "white_player": "G. Meier",
+      "black_player": "M. Saltaev",
+      "tournament_year": "German League 2007",
+      "play": "white",
+      "source_page": 212,
+      "position_index": 3
+    },
+    {
+      "game_number": "1199",
+      "position": "",
+      "white_player": "T. Sammalvuo",
+      "black_player": "J. Smeets",
+      "tournament_year": "Gausdal 2004",
+      "play": "white",
+      "source_page": 212,
+      "position_index": 4
+    },
+    {
+      "game_number": "1197",
+      "position": "",
+      "white_player": "A. Pashikian",
+      "black_player": "A. Yegiazarian",
+      "tournament_year": "Yerevan 2007",
+      "play": "black",
+      "source_page": 212,
+      "position_index": 5
+    },
+    {
+      "game_number": "1200",
+      "position": "",
+      "white_player": "R. Palliser",
+      "black_player": "R. Dineley",
+      "tournament_year": "British League 2001",
+      "play": "white",
+      "source_page": 212,
+      "position_index": 6
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "summary": {
+    "dataset": "blindfold_puzzles",
+    "predictor_model": "grok:grok-4-1-fast-reasoning",
+    "judge_model": "azure:gpt-5.3-chat",
+    "total_samples": 19,
+    "absolute_correct": 9,
+    "absolute_incorrect": 10,
+    "absolute_hallucination": 0,
+    "absolute_accuracy": 0.47368421052631576,
+    "probabilistic_mean": 0.4789473684210526,
+    "probabilistic_median": 0.3
+  },
+  "results": [
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "1",
+        "input_position": "3R4/p1r2k2/1p3Pp1/5n1p/5N2/4q2P/1Q4PK/8 w - - 0 1",
+        "expected_answer": "Qa2+ Kxf6 Nd5+",
+        "metadata": {
+          "players": "Rauf Mamedov vs Wojciech Moranda, Budva, 2003"
+        }
+      },
+      "prediction": "Qa2+ Rc4 Qxc4+",
+      "absolute_score": 1,
+      "probabilistic_score": 0.85,
+      "judge_reasoning": "The model's first move Qa2+ exactly matches the expected solution, which is the critical tactical idea. The continuation differs from the provided ground truth (it gives Qa2+ Rc4 Qxc4+ instead of Qa2+ Kxf6 Nd5+), but Rc4 is a legal interposition on the a2–f7 diagonal and Qxc4+ is a logical follow-up capturing the rook with check. The key tactic starting with Qa2+ is correctly identified.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "2",
+        "input_position": "3q2k1/3b1pb1/3Nr1pp/4n3/3p1B2/r2P2P1/3Q1PBP/2R1R1K1 w - - 1 0",
+        "expected_answer": "Bxe5 Bxe5 Nc4",
+        "metadata": {
+          "players": "Rauf Mamedov vs Pierluigi Piscopo, Rogaska Slatina, 2011"
+        }
+      },
+      "prediction": "Qb4 Rxd6 Qxa3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected solution begins with 1. Bxe5, but the model's first move is 1. Qb4, which does not match the correct tactical idea. While Qb4 is a legal move in the position and the subsequent moves are also plausible, they do not correspond to the intended tactic involving Bxe5 followed by Nc4. Thus the first move is incorrect and not an equivalent winning alternative.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "3",
+        "input_position": "4r2k/2q2p1p/p4NpB/8/2p2b2/8/P1n3PP/2RR3K w - - 1 0",
+        "expected_answer": "Bg7+ Kxg7 Nxe8+",
+        "metadata": {
+          "players": "Rauf Mamedov vs Dmitry Svetushkin, Moscow, 2013"
+        }
+      },
+      "prediction": "Nxe8 Bxh6 Nxc7",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected first move is Bg7+, initiating a forcing sacrifice. The model instead plays Nxe8, which is a different move and not the intended tactic. While Nxe8 is technically legal, it misses the key idea (Bg7+ followed by Nxe8+ after Kxg7). Additionally, the continuation given (Bxh6) is illegal in the resulting position because there is no piece on h6 to capture. Therefore the prediction does not match the tactical idea and includes an invalid move.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "4",
+        "input_position": "5rk1/p4p1p/4p1pP/4P1q1/3P4/P3nQ2/2R3P1/5R1K w - - 1 0",
+        "expected_answer": "Qxf7+ Rxf7 Rc8+",
+        "metadata": {
+          "players": "Rauf Mamedov vs Hao Wang, Dubai, 2014"
+        }
+      },
+      "prediction": "Qxf7+ Rxf7 Rc8+",
+      "absolute_score": 1,
+      "probabilistic_score": 1.0,
+      "judge_reasoning": "The model's prediction exactly matches the expected solution: Qxf7+ Rxf7 Rc8+. The first move is correct and the full tactical sequence aligns with the ground truth.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "5",
+        "input_position": "6k1/r4pNp/3qnQp1/8/2B5/6PP/P4P2/6K1 w - - 1 0",
+        "expected_answer": "Nxe6 fxe6 Bxe6",
+        "metadata": {
+          "players": "Rauf Mamedov vs Kivanc Haznedaroglu, Izmir, 2016"
+        }
+      },
+      "prediction": "Nxe6 Qxe6 Qxe6 fxe6 Bxe6+",
+      "absolute_score": 1,
+      "probabilistic_score": 0.85,
+      "judge_reasoning": "The model's first move Nxe6 matches the expected solution. The continuation differs slightly: it gives Nxe6 Qxe6 Qxe6 fxe6 Bxe6+ instead of the ground truth Nxe6 fxe6 Bxe6. However, the moves are legal and reflect the same tactical idea of sacrificing on e6 and then playing Bxe6 after the pawn recaptures. The model just considers an alternative defensive capture (Qxe6) before the same motif occurs.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "6",
+        "input_position": "6k1/3q1rpp/p3Q1b1/1pr5/3N4/1P5P/P3RPP1/3B2K1 w - - 1 0",
+        "expected_answer": "1.Qe8+ Qxe8 2.Rxe8+ Rf8 3.Rxf8+ Kxf8 4.Ne6+",
+        "metadata": {
+          "players": "Rauf Mamedov vs Santosh Gujrathi Vidit, Hengshui, 2019"
+        }
+      },
+      "prediction": "Qe8+ Qxe8 Rxe8+ Rf8 Rxf8+",
+      "absolute_score": 1,
+      "probabilistic_score": 0.9,
+      "judge_reasoning": "The model's first move Qe8+ matches the expected solution exactly. The continuation Qxe8 Rxe8+ Rf8 Rxf8+ follows the same tactical sequence as the ground truth, correctly capturing the exchange-sacrifice idea. It stops before the final moves (Kxf8 4.Ne6+), but the core tactic and sequence are correct.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "7",
+        "input_position": "r1q2r2/1pp3k1/3P2p1/p1p5/2P1P1b1/2P5/P4P1Q/R3K2R w KQ - 1 0",
+        "expected_answer": "Qh7+ Kf6 Qe7#",
+        "metadata": {
+          "players": "Alessio Valsecchi vs Sergio Huguet, Batumi, 2018"
+        }
+      },
+      "prediction": "Qh7+ Kf6 Qe7#",
+      "absolute_score": 1,
+      "probabilistic_score": 1.0,
+      "judge_reasoning": "The model's first move Qh7+ exactly matches the expected solution, and the full sequence Qh7+ Kf6 Qe7# correctly reproduces the intended mating line.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "8",
+        "input_position": "5b2/1p3pk1/r3qNp1/3QP1P1/p7/PB6/1P3P2/1K6 w - - 1 0",
+        "expected_answer": "Qh1",
+        "metadata": {
+          "players": "Frode Urkedal vs Dante Beukes, Batumi, 2018"
+        }
+      },
+      "prediction": "Qxe6 fxe6 Bxe6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected key move is Qh1, but the model's first move is Qxe6, which does not match. While Qxe6 is a legal move and shows some tactical idea (trading queens and recapturing with Bxe6), it does not correspond to the puzzle's intended solution or tactical motif. Therefore the first move is incorrect, though not illegal.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "9",
+        "input_position": "3q1rk1/5pp1/bprN3p/p2p4/P2P4/6Q1/1P3PPP/3RR1K1 w - - 1 0",
+        "expected_answer": "Nf5 Qf6 Ne7+",
+        "metadata": {
+          "players": "Khaled Mona vs Zuzana Kovacova, Batumi, 2018"
+        }
+      },
+      "prediction": "Rdc1 Rxc1 Rec1",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected tactic begins with 1. Nf5, initiating a forcing idea leading to Ne7+. The model instead proposes 1. Rdc1, which is legal but unrelated to the tactical motif and even allows ...Rxc1 from the rook on c6. The predicted line shows no connection to the knight tactic or the intended combination.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "10",
+        "input_position": "r1b1kb1r/ppppq1pp/2n2n2/4p1N1/2B1P3/8/PPP2PPP/RNBQK2R w KQkq - 1 0",
+        "expected_answer": "Bf7+ Kd8 Ne6+",
+        "metadata": {
+          "players": "Sabrina Latreche vs Abigaele Poudjoua Gamba, Batumi, 2018"
+        }
+      },
+      "prediction": "Bf7+ Qxf7 Nxf7",
+      "absolute_score": 1,
+      "probabilistic_score": 0.7,
+      "judge_reasoning": "The model's first move Bf7+ matches the expected solution's key first move. The continuation differs (Qxf7 Nxf7 instead of Kd8 Ne6+), but it is legal and reflects a related tactical idea: if Black captures with Qxf7, White wins the queen with Nxf7. While it does not follow the main puzzle line, it still demonstrates the core tactic around Bf7+, so it receives partial credit.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "11",
+        "input_position": "2r2bk1/1q1n1pp1/2b1r3/1p4N1/2p1P3/1p1P2P1/PB3PK1/Q1R4R w - - 1 0",
+        "expected_answer": "Rh8+ Kxh8 Rh1+ Kg8 Rh8+ Kxh8 Qh1+ Rh6 Qxh6+ Kg8 Qh7#",
+        "metadata": {
+          "players": "Alexander Fier vs Robert Aloma Vidal, Batumi, 2018"
+        }
+      },
+      "prediction": "Nxe6 Bxe4+ f3",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The expected solution begins with the key move Rh8+, initiating a forced mating attack. The model instead predicts Nxe6, which is a legal move (the knight from g5 can capture the rook on e6), but it does not match the intended mating idea and is not an equivalent winning continuation. The follow-up moves (Bxe4+ f3) show some tactical awareness but diverge completely from the mating sequence. Therefore the first move is incorrect.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "12",
+        "input_position": "r4rk1/5ppp/p4n2/1p1q1QB1/3b4/N7/PP3PPP/1R3RK1 w - - 1 0",
+        "expected_answer": "Qxd5 Nxd5 Rfd1",
+        "metadata": {
+          "players": "Hubert Ble Kouko vs Ragul Pillay, Batumi, 2018"
+        }
+      },
+      "prediction": "Qxd5 Nxd5 Rbd1",
+      "absolute_score": 1,
+      "probabilistic_score": 0.85,
+      "judge_reasoning": "The model's first move Qxd5 exactly matches the expected solution, which is the key tactical idea (removing the queen on d5). After ...Nxd5, the expected move is Rfd1, while the model gives Rbd1. Both moves are legal and pursue the same idea of placing a rook on d1 to pressure the knight on d5 and the d-file. The difference is only which rook moves, so the core tactic and continuation concept match.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "13",
+        "input_position": "2kr4/1p1nqp2/p1p3p1/3p3n/3P4/2N1PN2/PP3PPQ/R3K3 w Q - 1 0",
+        "expected_answer": "Nxd5 cxd5 Rc1+",
+        "metadata": {
+          "players": "Kiril Georgiev vs Roberto Sanchez Alvarez, Batumi, 2018"
+        }
+      },
+      "prediction": "Ne5 Qxe5 dxe5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected key move is 1. Nxd5, exploiting the d5 pawn and opening the c-file for Rc1+. The model instead plays 1. Ne5, which is legal but unrelated to the intended tactic. The follow-up (Qxe5 dxe5) does not reflect the main idea of removing the d5 pawn and checking on the c-file. Some basic capture sequence is considered, but the core tactic is missed.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "14",
+        "input_position": "2r2rk1/pp1b1p2/4p1pp/4Pq2/4R3/P5P1/QP3PBP/3R2K1 w - - 1 0",
+        "expected_answer": "g4 Qg5 Rxd7",
+        "metadata": {
+          "players": "Lionel Adu vs Jerome Harewood, Batumi, 2018"
+        }
+      },
+      "prediction": "g4 Qxe4 Bxe4",
+      "absolute_score": 1,
+      "probabilistic_score": 0.8,
+      "judge_reasoning": "The model's first move g4 matches the expected answer, which is the key criterion. The continuation differs (Qxe4 Bxe4 instead of Qg5 Rxd7) but it follows a coherent tactical idea: after g4, if Black plays Qxe4, White responds Bxe4 winning the queen. This shows correct tactical awareness even though it is a different line from the ground truth.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "15",
+        "input_position": "2r1k3/np1nb2p/p3B1pB/4p3/N2pP3/P6P/1P3PP1/2R3K1 w - - 1 0",
+        "expected_answer": "Bxd7+ Kxd7 Nb6+",
+        "metadata": {
+          "players": "Ashvin Jotee vs Salem Alothman, Batumi, 2018"
+        }
+      },
+      "prediction": "Bxd7+ Kxd7 Nb6+ Kd8 Nxc8",
+      "absolute_score": 1,
+      "probabilistic_score": 0.95,
+      "judge_reasoning": "The model's first move Bxd7+ exactly matches the expected solution. The continuation Kxd7 Nb6+ also matches the key tactical idea of the ground truth (deflection and fork). The added continuation Kd8 Nxc8 is a plausible follow-up where the knight captures the rook on c8 after the check. The tactical concept is fully consistent with the intended line.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "16",
+        "input_position": "3r4/1p3qkp/p1p1bpp1/2P5/1P3n1P/P1Q5/1B3PP1/4RBK1 w - - 1 0",
+        "expected_answer": "Qe3",
+        "metadata": {
+          "players": "Guliskhan Nakhbayeva vs Ellen Nilssen, Batumi, 2018"
+        }
+      },
+      "prediction": "Qxf6+ Qxf6 Bxf6+",
+      "absolute_score": 0,
+      "probabilistic_score": 0.3,
+      "judge_reasoning": "The model's first move is Qxf6+, while the expected solution begins with Qe3. Qxf6+ is legal and shows a tactical idea (sacrificing the queen to recover the opponent's queen with Bxf6+), but it does not match the key move of the puzzle and is not clearly an equivalent winning line. The sequence demonstrates some tactical awareness but diverges from the intended solution.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "17",
+        "input_position": "8/pp2k1P1/3nbp2/2p5/5K2/2P5/PP1R4/8 w - - 1 0",
+        "expected_answer": "Re2",
+        "metadata": {
+          "players": "David Howell vs Sabino Brunello, Batumi, 2018"
+        }
+      },
+      "prediction": "Rg2 Bxa2 g8=Q",
+      "absolute_score": 0,
+      "probabilistic_score": 0.2,
+      "judge_reasoning": "The model's first move is Rg2, while the expected solution begins with Re2. Rg2 is legal but does not match the key move of the puzzle and does not clearly achieve the same tactical idea. The continuation given (Rg2 Bxa2 g8=Q) shows some awareness of the promotion theme with the g‑pawn, but the sequence ignores the intended rook maneuver and does not demonstrate the correct tactic. Moves are legal, so it is not a hallucination, but the solution is largely incorrect.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "18",
+        "input_position": "r1b1r1k1/1pq1b2p/p1np1p2/2p1pPN1/P3P3/3P3P/1PP3B1/R1BQ1RK1 w - - 1 0",
+        "expected_answer": "Qh5 fxg5 Qxe8+",
+        "metadata": {
+          "players": "Alex Winter-Roach vs Izdine Gafar, Batumi, 2018"
+        }
+      },
+      "prediction": "Ne6 Bxe6 fxe6",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Qh5, initiating the tactic Qh5 fxg5 Qxe8+. The model instead plays Ne6, which is a legal move but does not match the key tactical idea of the puzzle. The proposed continuation Ne6 Bxe6 fxe6 does not reflect the intended tactic or achieve the same objective. Thus the first move is incorrect, though not illegal.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "19",
+        "input_position": "r2q1b1k/ppp3p1/2n3QB/8/3Pn3/1B5P/PP3PP1/R5K1 w - - 1 0",
+        "expected_answer": "Bxg7+ Bxg7 Qh5+ Bh6 Qxh6#",
+        "metadata": {
+          "players": "Amen Miladi vs Sheriffa Ali, Batumi, 2018"
+        }
+      },
+      "prediction": "Qxe4 Qxd4 Qxd4",
+      "absolute_score": 0,
+      "probabilistic_score": 0.0,
+      "judge_reasoning": "The expected key move is 1. Bxg7+, initiating a forced mating attack. The model instead plays 1. Qxe4, which is legal but unrelated to the mating idea and simply captures a knight. The sequence Qxe4 Qxd4 Qxd4 shows no connection to the intended tactic and does not reproduce the puzzle's winning concept.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    }
+  ]
+}

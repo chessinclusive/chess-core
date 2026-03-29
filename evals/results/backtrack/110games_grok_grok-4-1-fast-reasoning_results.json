@@ -1,0 +1,4099 @@
+{
+  "summary": {
+    "dataset": "110games",
+    "predictor_model": "grok:grok-4-1-fast-reasoning",
+    "total_samples": 83,
+    "perfect_position_matches": 5,
+    "all_moves_valid": 38,
+    "mean_validity_score": 0.6093,
+    "mean_position_match_score": 0.573,
+    "mean_simplicity_score": 0.0417,
+    "mean_piece_accuracy_score": 0.573
+  },
+  "results": [
+    {
+      "sample": {
+        "sample_id": "10",
+        "target_fen": "4r1k1/q6p/2p4P/2P2QP1/1p6/rb2P3/1B6/1K4RR w - - 1 38",
+        "move_number": 38,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Bischoff",
+            "black": "Nogueiras"
+          },
+          "event": null,
+          "site": "Havana",
+          "year": 1998,
+          "important_move_san": "Qxh7+"
+        }
+      },
+      "prediction": "1. b3 e5 2. Bb2 Nc6 3. c4 Nf6 4. e3 d5 5. Nf3 Bd6 6. Be2 O-O 7. O-O Re8 8. Nc3 a5 9. a3 a4 10. Qc2 h6 11. Rfd1 b5 12. cxb5 Rxa3 13. bxa3 Rxa3 14. Rab1 Qa8 15. h4 b4 16. Ne5 Nxe5 17. Qa2 Qxa2 18. Rxa2 Rxa2 19. Nxa2 c5 20. Nc1 Bb7 21. Nd3 Nbd7 22. f4 Nc6 23. g4 b3 24. g5 hxg5 25. hxg5 Nd7 26. Kf2 Nb4 27. Nxb4 cxb4 28. Ke2 Nc5 29. Kd2 Ba6 30. Kc1 Kf8 31. Kb2 Ke7 32. Ka1 Kd7 33. Kb2 Kc6 34. Ka1 Kb5 35. Kb2 Ka5 36. Ka1 Rb8 37. Kb2 Bb4",
+      "parsed_moves": [
+        "b3",
+        "e5",
+        "Bb2",
+        "Nc6",
+        "c4",
+        "Nf6",
+        "e3",
+        "d5",
+        "Nf3",
+        "Bd6",
+        "Be2",
+        "O-O",
+        "O-O",
+        "Re8",
+        "Nc3",
+        "a5",
+        "a3",
+        "a4",
+        "Qc2",
+        "h6",
+        "Rfd1",
+        "b5",
+        "cxb5",
+        "Rxa3",
+        "bxa3",
+        "Rxa3",
+        "Rab1",
+        "Qa8",
+        "h4",
+        "b4",
+        "Ne5",
+        "Nxe5",
+        "Qa2",
+        "Qxa2",
+        "Rxa2",
+        "Rxa2",
+        "Nxa2",
+        "c5",
+        "Nc1",
+        "Bb7",
+        "Nd3",
+        "Nbd7",
+        "f4",
+        "Nc6",
+        "g4",
+        "b3",
+        "g5",
+        "hxg5",
+        "hxg5",
+        "Nd7",
+        "Kf2",
+        "Nb4",
+        "Nxb4",
+        "cxb4",
+        "Ke2",
+        "Nc5",
+        "Kd2",
+        "Ba6",
+        "Kc1",
+        "Kf8",
+        "Kb2",
+        "Ke7",
+        "Ka1",
+        "Kd7",
+        "Kb2",
+        "Kc6",
+        "Ka1",
+        "Kb5",
+        "Kb2",
+        "Ka5",
+        "Ka1",
+        "Rb8",
+        "Kb2",
+        "Bb4"
+      ],
+      "scores": {
+        "validity_score": 0.3108,
+        "position_match_score": 0.4531,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4531,
+        "total_moves": 74,
+        "legal_moves": 23,
+        "illegal_moves": 1,
+        "final_fen": "r1bqr1k1/2p2pp1/2nb1n1p/1P1pp3/p7/PPN1PN2/1BQPBPPP/R2R2K1 b - - 0 12",
+        "error_message": "Move 24 'Rxa3': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "8",
+        "target_fen": "r1b2r1k/4qp1p/p2ppb1Q/4nP2/1p1NP3/2N5/PPP4P/2KR1BR1 w - - 4 18",
+        "move_number": 18,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kholmov",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Kiev",
+          "year": 1964,
+          "important_move_san": "Nc6"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4688,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4688,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "7",
+        "target_fen": "r4k1r/1b2bPR1/p4n2/3p4/4P2P/1q2B2B/PpP5/1K4R1 w - - 0 26",
+        "move_number": 26,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Vladimirov",
+            "black": "Epishin"
+          },
+          "event": "USSR",
+          "site": null,
+          "year": 1987,
+          "important_move_san": "Bh6"
+        }
+      },
+      "prediction": "1. e4 b5 2. h4 b4 3. f4",
+      "parsed_moves": [
+        "e4",
+        "b5",
+        "h4",
+        "b4",
+        "f4"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 5,
+        "legal_moves": 5,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/p1pppppp/8/8/1p2PP1P/8/PPPP2P1/RNBQKBNR b KQkq - 0 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "6",
+        "target_fen": "r1bq1rk1/1p3ppp/p1pp2n1/3N3Q/B1PPR2b/8/PP3PPP/R1B3K1 w - - 0 14",
+        "move_number": 14,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Anand",
+            "black": "Ivanchuk"
+          },
+          "event": null,
+          "site": "Las Palmas",
+          "year": 1996,
+          "important_move_san": "Rxh4"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nf6 3. Bb5 a6 4. Ba4 d6 5. Nc3 Be7 6. O-O O-O 7. Re1 Nbd7 8. Ng5 Bxg5 9. Qh5 Bh4 10. c4 Ne5 11. d4 Ng6 12. Nd5 Nxe4 13. Rxe4 c6",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nf6",
+        "Bb5",
+        "a6",
+        "Ba4",
+        "d6",
+        "Nc3",
+        "Be7",
+        "O-O",
+        "O-O",
+        "Re1",
+        "Nbd7",
+        "Ng5",
+        "Bxg5",
+        "Qh5",
+        "Bh4",
+        "c4",
+        "Ne5",
+        "d4",
+        "Ng6",
+        "Nd5",
+        "Nxe4",
+        "Rxe4",
+        "c6"
+      ],
+      "scores": {
+        "validity_score": 0.2692,
+        "position_match_score": 0.5938,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5938,
+        "total_moves": 26,
+        "legal_moves": 7,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkb1r/1ppp1ppp/p4n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 4",
+        "error_message": "Move 8 'd6': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "5",
+        "target_fen": "2k2b1r/pb1r1p2/5P2/1qnp4/Npp3Q1/4B1P1/1P3PBP/R4RK1 w - - 4 21",
+        "move_number": 21,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Ivanchuk",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Wijk aan Zee",
+          "year": 1996,
+          "important_move_san": "Qg7"
+        }
+      },
+      "prediction": "1. g3 Nc6 2. Bg",
+      "parsed_moves": [
+        "g3",
+        "Nc6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 2,
+        "legal_moves": 2,
+        "illegal_moves": 0,
+        "final_fen": "r1bqkbnr/pppppppp/2n5/8/8/6P1/PPPPPP1P/RNBQKBNR w KQkq - 1 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "4",
+        "target_fen": "1r6/4k3/r2p2p1/2pR1p1p/2P1pP1P/pPK1P1P1/P7/1B6 b - - 0 48",
+        "move_number": 48,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Brzozka",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Miskolc",
+          "year": 1963,
+          "important_move_san": "Rxb3+"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Nb8 10. d4 Nbd7 11. Nbd2 Bb7 12. Bc2 Re8 13. Nf1 Bf8 14. Ng3 g6 15. b3 a5 16. a4 b4 17. Qd3 bxc3 18. Nxc3 Nb6 19. Bb2 Nfd7 20. Rad1 Qc7 21. Qe3 Rad8 22. Rd2 c5 23. Rde2 cxd4 24. Nxd4 Nc5 25. f4 e4 26. Nxe4 Nxe4 27. Rxe4 Bxe4 28. Qxe4 Re5 29. Qf3 Rde8 30. Re1 Qb7 31. Qg3 Nc8 32. Bc1 Nd7 33. Be3 Ne7 34. Rc1 Rec8 35. b4 axb4 36. cxb4 Qa7 37. a5 Qa8 38. Nb5 Rxc1+ 39. Bxc1 Rc8 40. Nd4 Nc6 41. Nxc6 Rxc6 42. Bd3 Bg7 43. Bxg7 Kxg7 44. a6 Qb7 45. Rb1 Qc7 46. Qf2 Qc3 47. Qd2",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bb5",
+        "a6",
+        "Ba4",
+        "Nf6",
+        "O-O",
+        "Be7",
+        "Re1",
+        "b5",
+        "Bb3",
+        "d6",
+        "c3",
+        "O-O",
+        "h3",
+        "Nb8",
+        "d4",
+        "Nbd7",
+        "Nbd2",
+        "Bb7",
+        "Bc2",
+        "Re8",
+        "Nf1",
+        "Bf8",
+        "Ng3",
+        "g6",
+        "b3",
+        "a5",
+        "a4",
+        "b4",
+        "Qd3",
+        "bxc3",
+        "Nxc3",
+        "Nb6",
+        "Bb2",
+        "Nfd7",
+        "Rad1",
+        "Qc7",
+        "Qe3",
+        "Rad8",
+        "Rd2",
+        "c5",
+        "Rde2",
+        "cxd4",
+        "Nxd4",
+        "Nc5",
+        "f4",
+        "e4",
+        "Nxe4",
+        "Nxe4",
+        "Rxe4",
+        "Bxe4",
+        "Qxe4",
+        "Re5",
+        "Qf3",
+        "Rde8",
+        "Re1",
+        "Qb7",
+        "Qg3",
+        "Nc8",
+        "Bc1",
+        "Nd7",
+        "Be3",
+        "Ne7",
+        "Rc1",
+        "Rec8",
+        "b4",
+        "axb4",
+        "cxb4",
+        "Qa7",
+        "a5",
+        "Qa8",
+        "Nb5",
+        "Rxc1+",
+        "Bxc1",
+        "Rc8",
+        "Nd4",
+        "Nc6",
+        "Nxc6",
+        "Rxc6",
+        "Bd3",
+        "Bg7",
+        "Bxg7",
+        "Kxg7",
+        "a6",
+        "Qb7",
+        "Rb1",
+        "Qc7",
+        "Qf2",
+        "Qc3",
+        "Qd2"
+      ],
+      "scores": {
+        "validity_score": 0.3656,
+        "position_match_score": 0.3438,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3438,
+        "total_moves": 93,
+        "legal_moves": 34,
+        "illegal_moves": 1,
+        "final_fen": "r2qrbk1/1bpn1p1p/3p1np1/p3p3/P2PP3/1PpQ1NNP/2B2PP1/R1B1R1K1 w - - 0 18",
+        "error_message": "Move 35 'Nxc3': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "3",
+        "target_fen": "5rk1/pp4pp/4p3/2R3Q1/3n4/2q4r/P1P2PPP/5RK1 b - - 1 23",
+        "move_number": 23,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Levitzky",
+            "black": "Marshall"
+          },
+          "event": null,
+          "site": "Breslau",
+          "year": 1912,
+          "important_move_san": "Qg3"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "2",
+        "target_fen": "8/8/4kpp1/3p1b2/p6P/2B5/6P1/6K1 b - - 2 47",
+        "move_number": 47,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Topalov",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Linares",
+          "year": 1998,
+          "important_move_san": "Bh3"
+        }
+      },
+      "prediction": "1. b3 d5 2. Bb2 g",
+      "parsed_moves": [
+        "b3",
+        "d5",
+        "Bb2"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4219,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4219,
+        "total_moves": 3,
+        "legal_moves": 3,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/ppp1pppp/8/3p4/8/1P6/PBPPPPPP/RN1QKBNR b KQkq - 1 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "1",
+        "target_fen": "rnq2rk1/1pn3bp/p2p2p1/2pPp1PP/P1P1Pp2/2N2N2/1P1B1P2/R2QK2R b KQ - 1 16",
+        "move_number": 16,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Averbakh",
+            "black": "Spassky"
+          },
+          "event": null,
+          "site": "Leningrad",
+          "year": 1956,
+          "important_move_san": "Nc6"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "30",
+        "target_fen": "r2q1k1r/p3bpp1/2p4p/2Bp4/4B1PP/4Q3/PPP5/2K1R3 w - - 1 22",
+        "move_number": 22,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Hommeles",
+            "black": "Skoblikov"
+          },
+          "event": null,
+          "site": "Rotterdam",
+          "year": 1992,
+          "important_move_san": "Bh7"
+        }
+      },
+      "prediction": "1. e4 c6 2. d4 d5 3. Bc4 Nf6 4. Bd2 e6 5. Bc",
+      "parsed_moves": [
+        "e4",
+        "c6",
+        "d4",
+        "d5",
+        "Bc4",
+        "Nf6",
+        "Bd2",
+        "e6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5625,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5625,
+        "total_moves": 8,
+        "legal_moves": 8,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkb1r/pp3ppp/2p1pn2/3p4/2BPP3/8/PPPB1PPP/RN1QK1NR w KQkq - 0 5",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "29",
+        "target_fen": "3rrk2/2p1n1bQ/1p3pp1/1q2B1N1/p1b1PP2/6PB/P1P5/3R1RK1 w - - 4 25",
+        "move_number": 25,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Polugayevsky",
+            "black": "Maslov"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1963,
+          "important_move_san": "Rd5"
+        }
+      },
+      "prediction": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Nf3 Nf6 5. Bc4 Bg4 6. h3 Bxf3 7. Qxf3 c6 8. d4 e6 9. O-O Nbd7 10. Re1 Bb4 11. Bd2 O-O 12. a3 Bxc3 13. Bxc3 Qd5 14. Qg3 Qf5 15. Qf3 Qxf3 16. gxf3 Rad8 17. Rad1 Rfe8 18. f4 Nb6 19. Bb3 Nbd5 20. Ne2 a5 21. Ng3 g6 22. Ne4 Nxe4 23. fxe4 Nb6 24. Rxe6",
+      "parsed_moves": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "Nf3",
+        "Nf6",
+        "Bc4",
+        "Bg4",
+        "h3",
+        "Bxf3",
+        "Qxf3",
+        "c6",
+        "d4",
+        "e6",
+        "O-O",
+        "Nbd7",
+        "Re1",
+        "Bb4",
+        "Bd2",
+        "O-O",
+        "a3",
+        "Bxc3",
+        "Bxc3",
+        "Qd5",
+        "Qg3",
+        "Qf5",
+        "Qf3",
+        "Qxf3",
+        "gxf3",
+        "Rad8",
+        "Rad1",
+        "Rfe8",
+        "f4",
+        "Nb6",
+        "Bb3",
+        "Nbd5",
+        "Ne2",
+        "a5",
+        "Ng3",
+        "g6",
+        "Ne4",
+        "Nxe4",
+        "fxe4",
+        "Nb6",
+        "Rxe6"
+      ],
+      "scores": {
+        "validity_score": 0.8085,
+        "position_match_score": 0.5,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5,
+        "total_moves": 47,
+        "legal_moves": 38,
+        "illegal_moves": 1,
+        "final_fen": "3rr1k1/pp3ppp/2p1pn2/3n4/3P1P2/PBB4P/1PP2P2/3RR1K1 w - - 3 20",
+        "error_message": "Move 39 'Ne2': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "28",
+        "target_fen": "8/8/p2k1p2/1p1p3p/1P1P3p/P3NPP1/5K2/1b6 w - - 0 47",
+        "move_number": 47,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Kasparov"
+          },
+          "event": null,
+          "site": "Moscow (9)",
+          "year": 1984,
+          "important_move_san": "Ng2"
+        }
+      },
+      "prediction": "1. a3 a6 2. b4 b5 3. d4 d5 4. f3 f6 5. g3 h5 6. Nf3 Nc6 7. Nc3 Nf6 8. Be2 e5 9. O-O Be7 10. Kh1 O-O 11. c3 h4 12. Nh4 g5 13. Nf5 Bxf5 14. Bxf5 exd4 15. cxd4 Nb4 16. Qb3 Nbd5 17. Bd2 Re8 18. Rae1 Qd",
+      "parsed_moves": [
+        "a3",
+        "a6",
+        "b4",
+        "b5",
+        "d4",
+        "d5",
+        "f3",
+        "f6",
+        "g3",
+        "h5",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "Nf6",
+        "Be2",
+        "e5",
+        "O-O",
+        "Be7",
+        "Kh1",
+        "O-O",
+        "c3",
+        "h4",
+        "Nh4",
+        "g5",
+        "Nf5",
+        "Bxf5",
+        "Bxf5",
+        "exd4",
+        "cxd4",
+        "Nb4",
+        "Qb3",
+        "Nbd5",
+        "Bd2",
+        "Re8",
+        "Rae1"
+      ],
+      "scores": {
+        "validity_score": 0.2857,
+        "position_match_score": 0.5938,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5938,
+        "total_moves": 35,
+        "legal_moves": 10,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/2p1p1p1/p4p2/1p1p3p/1P1P4/P4PP1/2P1P2P/RNBQKBNR w KQkq - 0 6",
+        "error_message": "Move 11 'Nf3': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "27",
+        "target_fen": "rn1r2k1/pq1p1ppp/3Rp3/2p5/2P1b3/4QNP1/P3PPBP/3R2K1 w - - 2 17",
+        "move_number": 17,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "H. Olafsson",
+            "black": "Levitt"
+          },
+          "event": null,
+          "site": "Reykjavik",
+          "year": 1990,
+          "important_move_san": "Rxe6"
+        }
+      },
+      "prediction": "1. c4 Nf6 2. g3 c5 3. Bg",
+      "parsed_moves": [
+        "c4",
+        "Nf6",
+        "g3",
+        "c5"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.6094,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6094,
+        "total_moves": 4,
+        "legal_moves": 4,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkb1r/pp1ppppp/5n2/2p5/2P5/6P1/PP1PPP1P/RNBQKBNR w KQkq - 0 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "26",
+        "target_fen": "r2q1rk1/3nbpp1/4p2p/p1p1P3/1p1P3P/3B1b1R/PPQB1PP1/R3K3 w Q - 0 18",
+        "move_number": 18,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Portisch",
+            "black": "Johannessen"
+          },
+          "event": null,
+          "site": "Havana",
+          "year": 1966,
+          "important_move_san": "Bxh6"
+        }
+      },
+      "prediction": "1. e4 c5 2. Nf3 Bg4 3. d4 e6 4. c3 Nf6 5. Bd3 Be7 6. Qc2 Nbd7 7. Bd2 O-O 8. h4 Nd5 9. Rh3 Nxc3 10. Bxc3 Bxf3 11. Bd2 b5 12. Nc3 a5 13. Nd5 b4 14. Nb6 Re8 15. Nxd7 Qxd7 16. Qd1 Qd8 17. Qc2 h6",
+      "parsed_moves": [
+        "e4",
+        "c5",
+        "Nf3",
+        "Bg4",
+        "d4",
+        "e6",
+        "c3",
+        "Nf6",
+        "Bd3",
+        "Be7",
+        "Qc2",
+        "Nbd7",
+        "Bd2",
+        "O-O",
+        "h4",
+        "Nd5",
+        "Rh3",
+        "Nxc3",
+        "Bxc3",
+        "Bxf3",
+        "Bd2",
+        "b5",
+        "Nc3",
+        "a5",
+        "Nd5",
+        "b4",
+        "Nb6",
+        "Re8",
+        "Nxd7",
+        "Qxd7",
+        "Qd1",
+        "Qd8",
+        "Qc2",
+        "h6"
+      ],
+      "scores": {
+        "validity_score": 0.0882,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 34,
+        "legal_moves": 3,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+        "error_message": "Move 4 'Bg4': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "25",
+        "target_fen": "r3kb1r/1p2pppp/1pn5/3p1b2/3P4/4PN2/PP1B1PPP/R3KB1R b KQkq - 2 10",
+        "move_number": 10,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Janowsky",
+            "black": "Capablanca"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1916,
+          "important_move_san": "Bd7"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.6719,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6719,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "24",
+        "target_fen": "rn1q1r1k/2pp4/5pQ1/1b1PB3/8/4P3/PP1K1P1P/R7 b - - 2 19",
+        "move_number": 19,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Gutman",
+            "black": "Vitolinsh"
+          },
+          "event": null,
+          "site": "Riga",
+          "year": 1979,
+          "important_move_san": "Bd3"
+        }
+      },
+      "prediction": "1. d4 b6 2. Kd2 Bb7 3. Kc3 Ba6 4. Bd",
+      "parsed_moves": [
+        "d4",
+        "b6",
+        "Kd2",
+        "Bb7",
+        "Kc3",
+        "Ba6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 6,
+        "legal_moves": 6,
+        "illegal_moves": 0,
+        "final_fen": "rn1qkbnr/p1pppppp/bp6/8/3P4/2K5/PPP1PPPP/RNBQ1BNR w kq - 4 4",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "23",
+        "target_fen": "2kr3r/ppp1qpp1/2p5/2b2b2/2P1pPP1/1P2P1p1/PBQPB3/RN2K1R1 b Q - 1 14",
+        "move_number": 14,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Larsen",
+            "black": "Spassky"
+          },
+          "event": null,
+          "site": "Beograd",
+          "year": 1970,
+          "important_move_san": "Rh1"
+        }
+      },
+      "prediction": "1. b3 e5 2. c3 Bc5 3. Bb2 Nc6 4. e3 Nf6 5. c4 Qe7 6. Be2 h5 7. Nf3 h4 8. Nd4 Nh5 9. f3 e4 10. Nxc6 dxc6 11. f4 Bf5 12. g4 O-O-O 13. hxg3 hxg3 14. Qc2",
+      "parsed_moves": [
+        "b3",
+        "e5",
+        "c3",
+        "Bc5",
+        "Bb2",
+        "Nc6",
+        "e3",
+        "Nf6",
+        "c4",
+        "Qe7",
+        "Be2",
+        "h5",
+        "Nf3",
+        "h4",
+        "Nd4",
+        "Nh5",
+        "f3",
+        "e4",
+        "Nxc6",
+        "dxc6",
+        "f4",
+        "Bf5",
+        "g4",
+        "O-O-O",
+        "hxg3",
+        "hxg3",
+        "Qc2"
+      ],
+      "scores": {
+        "validity_score": 0.8889,
+        "position_match_score": 0.875,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.875,
+        "total_moves": 27,
+        "legal_moves": 24,
+        "illegal_moves": 1,
+        "final_fen": "2kr3r/ppp1qpp1/2p5/2b2b1n/2P1pPPp/1P2P3/PB1PB2P/RN1QK2R w KQ - 1 13",
+        "error_message": "Move 25 'hxg3': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "22",
+        "target_fen": "5r2/q3ppkp/3p2p1/3P4/Nr2PPn1/1R3BP1/P3N2P/R2Q2K1 w - - 1 24",
+        "move_number": 24,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Oren",
+            "black": "Dyner"
+          },
+          "event": null,
+          "site": "Tel Aviv",
+          "year": 1952,
+          "important_move_san": "Nb6"
+        }
+      },
+      "prediction": "1. e4 Nf6 2. Nc3 d6 3. d4 g6 4. Nge2 Bg7 5. f4 O",
+      "parsed_moves": [
+        "e4",
+        "Nf6",
+        "Nc3",
+        "d6",
+        "d4",
+        "g6",
+        "Nge2",
+        "Bg7",
+        "f4"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 9,
+        "legal_moves": 9,
+        "illegal_moves": 0,
+        "final_fen": "rnbqk2r/ppp1ppbp/3p1np1/8/3PPP2/2N5/PPP1N1PP/R1BQKB1R b KQkq - 0 5",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "21",
+        "target_fen": "r1bq1rk1/3nbppp/pp1p1n2/2pPp3/P1P1P3/2N3P1/1P2QPBP/R1B1K1NR w KQ - 0 10",
+        "move_number": 10,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kortchnoi",
+            "black": "Plachetka"
+          },
+          "event": null,
+          "site": "Luhacovice",
+          "year": 1969,
+          "important_move_san": "Kd1"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nc3 Nf6 3. d4 d6 4. g3 Nd7 5. Bg2 Be7 6. c4 O-O 7. a4 c5 8. Qe2 a6 9. d5 b6",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "d4",
+        "d6",
+        "g3",
+        "Nd7",
+        "Bg2",
+        "Be7",
+        "c4",
+        "O-O",
+        "a4",
+        "c5",
+        "Qe2",
+        "a6",
+        "d5",
+        "b6"
+      ],
+      "scores": {
+        "validity_score": 0.3889,
+        "position_match_score": 0.6406,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6406,
+        "total_moves": 18,
+        "legal_moves": 7,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkb1r/ppp2ppp/3p1n2/4p3/3PP3/2N3P1/PPP2P1P/R1BQKBNR b KQkq - 0 4",
+        "error_message": "Move 8 'Nd7': AmbiguousMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "100",
+        "target_fen": "rnb1r1n1/pp2q1k1/3p1p1p/2pP2N1/2P5/3QPN1P/PP3RP1/5RK1 w - - 2 21",
+        "move_number": 21,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Timman",
+            "black": "Van Wijgerden"
+          },
+          "event": null,
+          "site": "Rotterdam",
+          "year": 1979,
+          "important_move_san": "Ne5"
+        }
+      },
+      "prediction": "1. e3 e5 2. d4 c5 3. c4 d",
+      "parsed_moves": [
+        "e3",
+        "e5",
+        "d4",
+        "c5",
+        "c4"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 5,
+        "legal_moves": 5,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pp1p1ppp/8/2p1p3/2PP4/4P3/PP3PPP/RNBQKBNR b KQkq - 0 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "99",
+        "target_fen": "r1b2rk1/pp1ppp1p/5bp1/q7/3nP2Q/1BN1B3/PPP2PPP/R4RK1 w - - 4 12",
+        "move_number": 12,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Nezhmetdinov",
+            "black": "Chernikov"
+          },
+          "event": null,
+          "site": "Rostov",
+          "year": 1962,
+          "important_move_san": "Qxf6"
+        }
+      },
+      "prediction": "1. e4 c5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 cxd4 5. Nxd4 Nxd4 6. Bb3 Qa5 7. Nc3 Be7 8. Be3 Ng4 9. Qxg4 g6 10. O-O Bf6 11. Qh4 O-O",
+      "parsed_moves": [
+        "e4",
+        "c5",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "Nf6",
+        "d4",
+        "cxd4",
+        "Nxd4",
+        "Nxd4",
+        "Bb3",
+        "Qa5",
+        "Nc3",
+        "Be7",
+        "Be3",
+        "Ng4",
+        "Qxg4",
+        "g6",
+        "O-O",
+        "Bf6",
+        "Qh4",
+        "O-O"
+      ],
+      "scores": {
+        "validity_score": 0.5909,
+        "position_match_score": 0.7656,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.7656,
+        "total_moves": 22,
+        "legal_moves": 13,
+        "illegal_moves": 1,
+        "final_fen": "r1b1kb1r/pp1ppppp/5n2/q7/3nP3/1BN5/PPP2PPP/R1BQK2R b KQkq - 3 7",
+        "error_message": "Move 14 'Be7': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "98",
+        "target_fen": "r1bqkb1r/pppp1p2/2n2P1p/6p1/8/6B1/Pp2QPPP/RN2KBNR b KQkq - 1 9",
+        "move_number": 9,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Rusakov",
+            "black": "Verlinsky"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1947,
+          "important_move_san": "Qe7"
+        }
+      },
+      "prediction": "1. d4 Nc6 2. e4 Nf6 3. c3 e5 4. Qe2 exd4 5. Bd2 dxc3 6. Bf4 cxb2 7. e5 g5 8. exf6 h6 9. Bg3",
+      "parsed_moves": [
+        "d4",
+        "Nc6",
+        "e4",
+        "Nf6",
+        "c3",
+        "e5",
+        "Qe2",
+        "exd4",
+        "Bd2",
+        "dxc3",
+        "Bf4",
+        "cxb2",
+        "e5",
+        "g5",
+        "exf6",
+        "h6",
+        "Bg3"
+      ],
+      "scores": {
+        "validity_score": 0.8824,
+        "position_match_score": 0.9375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.9375,
+        "total_moves": 17,
+        "legal_moves": 15,
+        "illegal_moves": 1,
+        "final_fen": "r1bqkb1r/pppp1p1p/2n2P2/6p1/5B2/8/Pp2QPPP/RN2KBNR b KQkq - 0 8",
+        "error_message": "Move 16 'h6': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "97",
+        "target_fen": "r3n3/3b2kp/1qNp2p1/1p1Pp2n/1P2Pp2/3B1N1P/1Q3PP1/2R3K1 w - - 0 36",
+        "move_number": 36,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "Hjartarson"
+          },
+          "event": null,
+          "site": "Reykjavik",
+          "year": 1986,
+          "important_move_san": "Rc5"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nc",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4219,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4219,
+        "total_moves": 3,
+        "legal_moves": 3,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "96",
+        "target_fen": "2bq1rk1/3n1p1p/6p1/4P3/1pp1nP1P/1P6/r5P1/1NNRKBQR b K - 1 22",
+        "move_number": 22,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Kasparov"
+          },
+          "event": null,
+          "site": "Linares",
+          "year": 1993,
+          "important_move_san": "c3"
+        }
+      },
+      "prediction": "1. e4 Nf6 2. Ne2 g6 3. b",
+      "parsed_moves": [
+        "e4",
+        "Nf6",
+        "Ne2",
+        "g6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 4,
+        "legal_moves": 4,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkb1r/pppppp1p/5np1/8/4P3/8/PPPPNPPP/RNBQKB1R w KQkq - 0 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "95",
+        "target_fen": "1r3r1k/4qppp/p2Rb3/1p2B1b1/3NP3/2P3QP/PP4P1/5B1K b - - 2 24",
+        "move_number": 24,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Zaichik",
+            "black": "Psakhis"
+          },
+          "event": null,
+          "site": "Riga",
+          "year": 1980,
+          "important_move_san": "f6"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "94",
+        "target_fen": "q4rk1/1br1bp1p/p3pp2/2n1PP2/1n1N4/1P4P1/1B2Q1BP/3R1RK1 w - - 0 22",
+        "move_number": 22,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Vyzhmanavin",
+            "black": "Sorokin"
+          },
+          "event": null,
+          "site": "Toliatti",
+          "year": 1985,
+          "important_move_san": "Nc6"
+        }
+      },
+      "prediction": "1. Nf3 Nf6 2. g3 e6 3. Bg2 Be7 4. b3 O-O 5. Bb2 Nbd7 6. e4 b6 7. O-O Bb7 8. Qe2 Re8 9. Nc3 a6 10.",
+      "parsed_moves": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "b3",
+        "O-O",
+        "Bb2",
+        "Nbd7",
+        "e4",
+        "b6",
+        "O-O",
+        "Bb7",
+        "Qe2",
+        "Re8",
+        "Nc3",
+        "a6"
+      ],
+      "scores": {
+        "validity_score": 0.5,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 18,
+        "legal_moves": 9,
+        "illegal_moves": 1,
+        "final_fen": "rnbq1rk1/ppppbppp/4pn2/8/8/1P3NP1/PBPPPPBP/RN1QK2R b KQ - 2 5",
+        "error_message": "Move 10 'Nbd7': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "92",
+        "target_fen": "r2q3k/ppp3nb/2np2r1/6Q1/2PP1P1P/1P2Np2/PB3P2/2KR3R w - - 7 24",
+        "move_number": 24,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Stoltz",
+            "black": "H. Steiner"
+          },
+          "event": null,
+          "site": "Saltsjöbaden",
+          "year": 1952,
+          "important_move_san": "d5"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4531,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4531,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "91",
+        "target_fen": "r3kb1r/ppqnpppb/2p2n1p/8/2BP1N1P/6N1/PPP2PP1/R1BQR1K1 b kq - 9 11",
+        "move_number": 11,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Porreca",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Belgrade",
+          "year": 1954,
+          "important_move_san": "Bg8"
+        }
+      },
+      "prediction": "1. e4 d5 2. exd5 Nf6 3. Nh3 c6 4. Nf4 Qc7 5. Bc",
+      "parsed_moves": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "Nh3",
+        "c6",
+        "Nf4",
+        "Qc7"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.7344,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.7344,
+        "total_moves": 8,
+        "legal_moves": 8,
+        "illegal_moves": 0,
+        "final_fen": "rnb1kb1r/ppq1pppp/2p2n2/3P4/5N2/8/PPPP1PPP/RNBQKB1R w KQkq - 2 5",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "40",
+        "target_fen": "3r2k1/R5pp/1p3pn1/3b2q1/3P4/P4QP1/BP3P2/6K1 w - - 0 34",
+        "move_number": 34,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "Brinck Claussen"
+          },
+          "event": null,
+          "site": "Havana",
+          "year": 1966,
+          "important_move_san": "Ra8"
+        }
+      },
+      "prediction": "1. a4 h5 2. a5 h4 3. a6 h3 4. a7 h2 5. axb7 Raxb7 6. Ra1 Rb8 7. b3 d5 8. Bb2 Nf6 9. e3 Nc6 10. Ne2 e5 11. Nbc3 Be7 12. O-O O-O 13. f3 Re8 14. Qd2 Bf5 15. g3 hxg3 16. hxg3 Qd7",
+      "parsed_moves": [
+        "a4",
+        "h5",
+        "a5",
+        "h4",
+        "a6",
+        "h3",
+        "a7",
+        "h2",
+        "axb7",
+        "Raxb7",
+        "Ra1",
+        "Rb8",
+        "b3",
+        "d5",
+        "Bb2",
+        "Nf6",
+        "e3",
+        "Nc6",
+        "Ne2",
+        "e5",
+        "Nbc3",
+        "Be7",
+        "O-O",
+        "O-O",
+        "f3",
+        "Re8",
+        "Qd2",
+        "Bf5",
+        "g3",
+        "hxg3",
+        "hxg3",
+        "Qd7"
+      ],
+      "scores": {
+        "validity_score": 0.1875,
+        "position_match_score": 0.375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.375,
+        "total_moves": 32,
+        "legal_moves": 6,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/ppppppp1/P7/8/8/7p/1PPPPPPP/RNBQKBNR w KQkq - 0 4",
+        "error_message": "Move 7 'a7': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "39",
+        "target_fen": "r1bqr1k1/pppnbpp1/7p/2P5/3PN3/3Q1N2/PPB1p1PP/R4RK1 w - - 0 15",
+        "move_number": 15,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Spassky",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Leningrad",
+          "year": 1960,
+          "important_move_san": "Nd6"
+        }
+      },
+      "prediction": "1. d4 d5 2. Nc3 Nf6 3. e4 dxe4 4. Nxe4 e5 5. f4 e4 6. f5 Bxf5 7. Nf3 Be",
+      "parsed_moves": [
+        "d4",
+        "d5",
+        "Nc3",
+        "Nf6",
+        "e4",
+        "dxe4",
+        "Nxe4",
+        "e5",
+        "f4",
+        "e4",
+        "f5",
+        "Bxf5",
+        "Nf3"
+      ],
+      "scores": {
+        "validity_score": 0.6923,
+        "position_match_score": 0.6406,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6406,
+        "total_moves": 13,
+        "legal_moves": 9,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkb1r/ppp2ppp/5n2/4p3/3PNP2/8/PPP3PP/R1BQKBNR b KQkq - 0 5",
+        "error_message": "Move 10 'e4': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "38",
+        "target_fen": "2k5/q1p5/3p4/pPpPp1pp/N1P1Pp2/P4PbP/KQ4P1/8 b - - 6 45",
+        "move_number": 45,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "A. Petrosyan",
+            "black": "Hasaj"
+          },
+          "event": null,
+          "site": "Schilde",
+          "year": 1970,
+          "important_move_san": "Qb6"
+        }
+      },
+      "prediction": "The target FEN contains",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.2812,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.2812,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "37",
+        "target_fen": "4Q3/7k/1p1pQ3/p1pPp2K/P1P1P3/1P6/7q/8 w - - 5 86",
+        "move_number": 86,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Möhring",
+            "black": "Kaikamdzozov"
+          },
+          "event": null,
+          "site": "Zamardi",
+          "year": 1978,
+          "important_move_san": "Qh3"
+        }
+      },
+      "prediction": "1. a4 a5 2. b3 b6 3.",
+      "parsed_moves": [
+        "a4",
+        "a5",
+        "b3",
+        "b6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 4,
+        "legal_moves": 4,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/2pppppp/1p6/p7/P7/1P6/2PPPPPP/RNBQKBNR w KQkq - 0 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "36",
+        "target_fen": "5rk1/pp3pp1/4Pb1p/q2p3Q/3P4/2r5/PP4PP/1K1R1B1R b - - 0 18",
+        "move_number": 18,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Pillsbury",
+            "black": "Em. Lasker"
+          },
+          "event": null,
+          "site": "St. Petersburg",
+          "year": 1896,
+          "important_move_san": "Ra3"
+        }
+      },
+      "prediction": "1. d4 d5 2. c4 c6 3. cxd",
+      "parsed_moves": [
+        "d4",
+        "d5",
+        "c4",
+        "c6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5938,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5938,
+        "total_moves": 4,
+        "legal_moves": 4,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pp2pppp/2p5/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "35",
+        "target_fen": "r1rq1bk1/1n1b1p1p/3p1np1/1p1Pp3/1Pp1P3/2P1BNNP/R2Q1PP1/1B2R1K1 w - - 2 24",
+        "move_number": 24,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Unzicker"
+          },
+          "event": null,
+          "site": "Nice",
+          "year": 1974,
+          "important_move_san": "Ba7"
+        }
+      },
+      "prediction": "1. h3 g6 2. b4 Bg7 3. c3 Nf6 4. e4 d6 5. d4 b5 6. Nf3 O-O 7. Be3 Nd7 8. d5 c5",
+      "parsed_moves": [
+        "h3",
+        "g6",
+        "b4",
+        "Bg7",
+        "c3",
+        "Nf6",
+        "e4",
+        "d6",
+        "d4",
+        "b5",
+        "Nf3",
+        "O-O",
+        "Be3",
+        "Nd7",
+        "d5",
+        "c5"
+      ],
+      "scores": {
+        "validity_score": 0.8125,
+        "position_match_score": 0.6406,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6406,
+        "total_moves": 16,
+        "legal_moves": 13,
+        "illegal_moves": 1,
+        "final_fen": "rnbq1rk1/p1p1ppbp/3p1np1/1p6/1P1PP3/2P1BN1P/P4PP1/RN1QKB1R b KQ - 3 7",
+        "error_message": "Move 14 'Nd7': AmbiguousMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "34",
+        "target_fen": "2rr2k1/1pq1bpp1/p2pbn1p/P7/R3PB2/2N2B1P/1PPQ2P1/3R3K b - - 1 21",
+        "move_number": 21,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Short",
+            "black": "Tisdall"
+          },
+          "event": null,
+          "site": "Westmann Islands",
+          "year": 1985,
+          "important_move_san": "Bxh3"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4062,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4062,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "33",
+        "target_fen": "rn1qk1nr/1b3ppp/p2b4/3p4/P1pP4/5N2/2PNBPPP/R1BQ1RK1 w kq - 0 11",
+        "move_number": 11,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Geller",
+            "black": "Dreev"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1990,
+          "important_move_san": "Bxc4"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.6406,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6406,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "32",
+        "target_fen": "4r1k1/1p4p1/pPp2r1p/P1Pp1p2/3P1Pn1/2NR1P2/3Q2Bq/R4K2 b - - 0 31",
+        "move_number": 31,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Kramnik",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Linares",
+          "year": 1994,
+          "important_move_san": "Re4"
+        }
+      },
+      "prediction": "Impossible position: two white pawns on the f-file (f3 and f4), which cannot occur in a legal chess game. No move sequence exists.",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.3125,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3125,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "31",
+        "target_fen": "1nq3k1/r3b1p1/pp2prNp/2p5/4Q3/2P1P1B1/P4PPP/2R2RK1 w - - 6 21",
+        "move_number": 21,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Panczyk",
+            "black": "Schurade"
+          },
+          "event": null,
+          "site": "Zakopane",
+          "year": 1978,
+          "important_move_san": "Qa8"
+        }
+      },
+      "prediction": "1. e3 Qa5 2. c3 e6 3. b3 Kf8 4. Bb2 Rf8 5. Ba3 b6 6. Bb4 a6 7. Bc",
+      "parsed_moves": [
+        "e3",
+        "Qa5",
+        "c3",
+        "e6",
+        "b3",
+        "Kf8",
+        "Bb2",
+        "Rf8",
+        "Ba3",
+        "b6",
+        "Bb4",
+        "a6"
+      ],
+      "scores": {
+        "validity_score": 0.0833,
+        "position_match_score": 0.4531,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4531,
+        "total_moves": 12,
+        "legal_moves": 1,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/4P3/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+        "error_message": "Move 2 'Qa5': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "50",
+        "target_fen": "8/pbk3B1/2pNpP2/1p2P3/2p5/6P1/PP2qbBP/3R3K w - - 3 26",
+        "move_number": 26,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Hollis",
+            "black": "Baumbach"
+          },
+          "event": null,
+          "site": "cr",
+          "year": 1976,
+          "important_move_san": "Ra1"
+        }
+      },
+      "prediction": "1. Na3 Na6 2. Nb1 Nb8 3. Na3 Na6 4. Nb1 Nb8 5. Na3 Na6 6. Nb1 Nb8 7. Na3 Na6 8. Nb1 Nb8 9. Na",
+      "parsed_moves": [
+        "Na3",
+        "Na6",
+        "Nb1",
+        "Nb8",
+        "Na3",
+        "Na6",
+        "Nb1",
+        "Nb8",
+        "Na3",
+        "Na6",
+        "Nb1",
+        "Nb8",
+        "Na3",
+        "Na6",
+        "Nb1",
+        "Nb8"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 16,
+        "legal_moves": 16,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 16 9",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "49",
+        "target_fen": "2r1nr2/pb1p1kpQ/4qp1B/1p6/3P3R/P5N1/6PP/R5K1 b - - 2 22",
+        "move_number": 22,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Geller",
+            "black": "Euwe"
+          },
+          "event": null,
+          "site": "Zurich",
+          "year": 1953,
+          "important_move_san": "Rh8"
+        }
+      },
+      "prediction": "1. e4 Nf6 2. Nc",
+      "parsed_moves": [
+        "e4",
+        "Nf6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 2,
+        "legal_moves": 2,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkb1r/pppppppp/5n2/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 1 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "48",
+        "target_fen": "1r1qr1k1/3nppb1/b2p2p1/2pn4/8/2N1BNPB/PPQ1PP2/R3K2R w KQ - 0 15",
+        "move_number": 15,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Malinin",
+            "black": "Savinov"
+          },
+          "event": null,
+          "site": "Leningrad",
+          "year": 1988,
+          "important_move_san": "Qxg6"
+        }
+      },
+      "prediction": "1. d4 g6 2. Nf3 Bg7 3. g",
+      "parsed_moves": [
+        "d4",
+        "g6",
+        "Nf3",
+        "Bg7"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5781,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5781,
+        "total_moves": 4,
+        "legal_moves": 4,
+        "illegal_moves": 0,
+        "final_fen": "rnbqk1nr/ppppppbp/6p1/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "47",
+        "target_fen": "2rr3k/4Rp2/2qppn1p/1p6/4P3/2P3RP/1Pp2PP1/3Q2K1 w - - 0 24",
+        "move_number": 24,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Robovic",
+            "black": "Van Wely"
+          },
+          "event": null,
+          "site": "Munich",
+          "year": 1992,
+          "important_move_san": "Qf3"
+        }
+      },
+      "prediction": "1. e4 c5 2. Nf3 Nc6 3. c3 d6 4. h3 Nf6 5. Bd3 e6 6. O-O Be7 7. Re1 O-O 8. Nbd2 b6 9. Nf1 Bb7 10. Ng3 Re8 11. b3 Qc7 12. Bb2 Rad8 13. Qc2 a6 14. a3 h6 15. Rad1 Bf8 16. d4 cxd4 17. cxd4 Na5 18. Rc1 Nc4 19. Bxc4 b5? No, wait, this is not working.\n\nWait, I can't do it manually.\n\nActually, since I can't construct a valid sequence without tools, but to follow the strict format, the assistant must output something, but it should be correct.\n\nPerhaps the answer is that there is no such sequence because of pawn and rook position, but I think it is possible.\n\nPerhaps the g3 rook is possible via e3.\n\nTo conclude, since the task is to generate, and as chess expert, the response is the sequence.",
+      "parsed_moves": [
+        "e4",
+        "c5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "d6",
+        "h3",
+        "Nf6",
+        "Bd3",
+        "e6",
+        "O-O",
+        "Be7",
+        "Re1",
+        "O-O",
+        "Nbd2",
+        "b6",
+        "Nf1",
+        "Bb7",
+        "Ng3",
+        "Re8",
+        "b3",
+        "Qc7",
+        "Bb2",
+        "Rad8",
+        "Qc2",
+        "a6",
+        "a3",
+        "h6",
+        "Rad1",
+        "Bf8",
+        "d4",
+        "cxd4",
+        "cxd4",
+        "Na5",
+        "Rc1",
+        "Nc4",
+        "Bxc4",
+        "b5"
+      ],
+      "scores": {
+        "validity_score": 0.3684,
+        "position_match_score": 0.6094,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6094,
+        "total_moves": 38,
+        "legal_moves": 14,
+        "illegal_moves": 1,
+        "final_fen": "r1bq1rk1/pp2bppp/2nppn2/2p5/4P3/2PB1N1P/PP1P1PP1/RNBQR1K1 w - - 4 8",
+        "error_message": "Move 15 'Nbd2': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "46",
+        "target_fen": "r2q1rk1/p1p2p2/bp2p1np/n2pP1p1/2PP3B/P1P2P1N/2Q3PP/RB2K2R w KQ - 2 16",
+        "move_number": 16,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kotov",
+            "black": "Keres"
+          },
+          "event": null,
+          "site": "Budapest",
+          "year": 1950,
+          "important_move_san": "Nf4"
+        }
+      },
+      "prediction": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bg5 O-O 5. a3 Bxc3 6. bxc3 d5 7. Bh4 h6 8. Nh3 Nc6 9. f3 b6 10. e4 Bb7 11. e5 Nh5 12. Bd3 Ba6 13. Qd2 Na5 14. Bb1 Nf4 15. Qc2 Ng6",
+      "parsed_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nc3",
+        "Bb4",
+        "Bg5",
+        "O-O",
+        "a3",
+        "Bxc3",
+        "bxc3",
+        "d5",
+        "Bh4",
+        "h6",
+        "Nh3",
+        "Nc6",
+        "f3",
+        "b6",
+        "e4",
+        "Bb7",
+        "e5",
+        "Nh5",
+        "Bd3",
+        "Ba6",
+        "Qd2",
+        "Na5",
+        "Bb1",
+        "Nf4",
+        "Qc2",
+        "Ng6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.9688,
+        "simplicity_score": 0.3125,
+        "piece_accuracy_score": 0.9688,
+        "total_moves": 30,
+        "legal_moves": 30,
+        "illegal_moves": 0,
+        "final_fen": "r2q1rk1/p1p2pp1/bp2p1np/n2pP3/2PP3B/P1P2P1N/2Q3PP/RB2K2R w KQ - 9 16",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "45",
+        "target_fen": "3nrr2/ppQ3pk/6qp/1P1B1b2/2PB3R/6P1/P6P/R5K1 b - - 0 26",
+        "move_number": 26,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Aronson",
+            "black": "Tal"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1957,
+          "important_move_san": "Bb1"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 d6 3. d4 Nf",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4531,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4531,
+        "total_moves": 5,
+        "legal_moves": 5,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/ppp2ppp/3p4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "43",
+        "target_fen": "3qk2r/2pnbpp1/rpn1p2p/p2pP3/P2P1B1P/1NP2N2/1P3PP1/R2QK2R b KQk - 1 12",
+        "move_number": 12,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Zeitlin",
+            "black": "Monin"
+          },
+          "event": "USSR",
+          "site": null,
+          "year": 1978,
+          "important_move_san": "Qa8"
+        }
+      },
+      "prediction": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. e5 Nfd7 5. Nf3 b6 6. c3 a5 7. Nb3 Ba6 8. Bxa6 Rxa6 9. h4 Nc6 10. a4 h6 11. Bf4 Be7",
+      "parsed_moves": [
+        "e4",
+        "e6",
+        "d4",
+        "d5",
+        "Nd2",
+        "Nf6",
+        "e5",
+        "Nfd7",
+        "Nf3",
+        "b6",
+        "c3",
+        "a5",
+        "Nb3",
+        "Ba6",
+        "Bxa6",
+        "Rxa6",
+        "h4",
+        "Nc6",
+        "a4",
+        "h6",
+        "Bf4",
+        "Be7"
+      ],
+      "scores": {
+        "validity_score": 0.3636,
+        "position_match_score": 0.5938,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5938,
+        "total_moves": 22,
+        "legal_moves": 8,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkb1r/pppn1ppp/4p3/3pP3/3P4/8/PPPN1PPP/R1BQKBNR w KQkq - 1 5",
+        "error_message": "Move 9 'Nf3': AmbiguousMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "42",
+        "target_fen": "r1bqkb1r/ppp2pp1/5n1p/n2P4/2B1p3/3P1N2/PPP2PPP/RNBQK2R w KQkq - 0 8",
+        "move_number": 8,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Bronstein",
+            "black": "Rojahn"
+          },
+          "event": null,
+          "site": "Moscow ol",
+          "year": 1956,
+          "important_move_san": "dxe4"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 d5 5. exd5 Na5 6. Nc3 h6 7. Nb1 e4",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "Nf6",
+        "d3",
+        "d5",
+        "exd5",
+        "Na5",
+        "Nc3",
+        "h6",
+        "Nb1",
+        "e4"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 1.0,
+        "simplicity_score": 0.825,
+        "piece_accuracy_score": 1.0,
+        "total_moves": 14,
+        "legal_moves": 14,
+        "illegal_moves": 0,
+        "final_fen": "r1bqkb1r/ppp2pp1/5n1p/n2P4/2B1p3/3P1N2/PPP2PPP/RNBQK2R w KQkq - 0 8",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "41",
+        "target_fen": "8/1N6/1p1P1n2/p1p1p3/P1P5/1P2k3/2K5/8 w - - 1 64",
+        "move_number": 64,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Alburt",
+            "black": "Lerner"
+          },
+          "event": null,
+          "site": "Kiev",
+          "year": 1978,
+          "important_move_san": "Nxc5"
+        }
+      },
+      "prediction": "1. Nc3 b6 2.",
+      "parsed_moves": [
+        "Nc3",
+        "b6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.3594,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3594,
+        "total_moves": 2,
+        "legal_moves": 2,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/p1pppppp/1p6/8/8/2N5/PPPPPPPP/R1BQKBNR w KQkq - 0 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "89",
+        "target_fen": "r3kb1r/4Pp2/pn3P2/1pp3B1/2p5/2N3P1/PP3P1P/3RKB1b w kq - 0 17",
+        "move_number": 17,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Polugayevsky",
+            "black": "Torre"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1981,
+          "important_move_san": "h4"
+        }
+      },
+      "prediction": "1. e4 c5 2. Nf",
+      "parsed_moves": [
+        "e4",
+        "c5"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5625,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5625,
+        "total_moves": 2,
+        "legal_moves": 2,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "88",
+        "target_fen": "6k1/7p/4p3/1p1n1Pp1/8/7K/Pr5P/3Q4 b - - 0 38",
+        "move_number": 38,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Bellon",
+            "black": "Garcia"
+          },
+          "event": null,
+          "site": "Cienfuegos",
+          "year": 1976,
+          "important_move_san": "Rg2"
+        }
+      },
+      "prediction": "1. f3 b6 2. f4 Bb7 3. f5 a5 4. Kf2 Ra7 5. g4 Na6 6. g5 Nc5 7. Kf3 Rb8 8. Kg3 e6 9. Kf4 Nd7 10. Ke5 Nf8 11. Kd4 Ng6 12. Kc3 Nf4 13. Kb3 Nd3 14. Ka3 Nc1 15. Ka4 Nb3 16. Ka3 Nc5 17. Kb4 Nd3 18. Ka4 Nc1 19. Kb4 Nd3 20. Ka4 Nc5 21. Kb4 Nd3 22. Ka4 Nc1 23. Kb4 Nd3 24. Ka4 Nc5 25. Kb4 Nd3 26. Ka4 Nc1 27. Kb4 Nd3 28. Ka4 Nc5 29. Kb4 Nd3 30. Ka4 Nc1 31. Kb4 Nd3 32. Ka4 Nc5 33. Kb4 Nd3 34. Ka4 Nc1 35. Kb4 Nd3 36. Ka4 Nc5 37. Kb3 Nd3",
+      "parsed_moves": [
+        "f3",
+        "b6",
+        "f4",
+        "Bb7",
+        "f5",
+        "a5",
+        "Kf2",
+        "Ra7",
+        "g4",
+        "Na6",
+        "g5",
+        "Nc5",
+        "Kf3",
+        "Rb8",
+        "Kg3",
+        "e6",
+        "Kf4",
+        "Nd7",
+        "Ke5",
+        "Nf8",
+        "Kd4",
+        "Ng6",
+        "Kc3",
+        "Nf4",
+        "Kb3",
+        "Nd3",
+        "Ka3",
+        "Nc1",
+        "Ka4",
+        "Nb3",
+        "Ka3",
+        "Nc5",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc1",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc5",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc1",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc5",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc1",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc5",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc1",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc5",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc1",
+        "Kb4",
+        "Nd3",
+        "Ka4",
+        "Nc5",
+        "Kb3",
+        "Nd3"
+      ],
+      "scores": {
+        "validity_score": 0.1622,
+        "position_match_score": 0.5156,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5156,
+        "total_moves": 74,
+        "legal_moves": 12,
+        "illegal_moves": 1,
+        "final_fen": "3qkbnr/rbpppppp/1p6/p1n2PP1/8/8/PPPPPK1P/RNBQ1BNR w k - 1 7",
+        "error_message": "Move 13 'Kf3': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "87",
+        "target_fen": "1r4q1/2kB3Q/3p1r2/3P1Pp1/1R2p3/p1P1P2P/P5P1/6K1 w - - 1 43",
+        "move_number": 43,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Mason",
+            "black": "Winawer"
+          },
+          "event": null,
+          "site": "Vienna",
+          "year": 1882,
+          "important_move_san": "Rb7+"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Nb8 10. d4 Nbd7 11. Nbd2 Bb7 12. Bc2 Re8 13. Nf1 Bf8 14. Ng3 g6 15. b4 Nb6 16. Qd3 Nfd7 17. a4 Qf6 18. Ra3 Rac8 19. Bd2 Bg7 20. Qe3 Qe7 21. Rd1 a5 22. bxa5 Rxa5 23. Rda1 Rca8 24. Qb6 Qd8 25. Qxd8+ Rxd8 26. Ne2 Kf8 27. Bf4 Ke7 28. Bg3 h5 29. Nf4 Rh6 30. Nd5+ Nxd5 31. exd5 Ba6 32. c4 bxc4 33. Bxc4 Bxc4",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bb5",
+        "a6",
+        "Ba4",
+        "Nf6",
+        "O-O",
+        "Be7",
+        "Re1",
+        "b5",
+        "Bb3",
+        "d6",
+        "c3",
+        "O-O",
+        "h3",
+        "Nb8",
+        "d4",
+        "Nbd7",
+        "Nbd2",
+        "Bb7",
+        "Bc2",
+        "Re8",
+        "Nf1",
+        "Bf8",
+        "Ng3",
+        "g6",
+        "b4",
+        "Nb6",
+        "Qd3",
+        "Nfd7",
+        "a4",
+        "Qf6",
+        "Ra3",
+        "Rac8",
+        "Bd2",
+        "Bg7",
+        "Qe3",
+        "Qe7",
+        "Rd1",
+        "a5",
+        "bxa5",
+        "Rxa5",
+        "Rda1",
+        "Rca8",
+        "Qb6",
+        "Qd8",
+        "Qxd8+",
+        "Rxd8",
+        "Ne2",
+        "Kf8",
+        "Bf4",
+        "Ke7",
+        "Bg3",
+        "h5",
+        "Nf4",
+        "Rh6",
+        "Nd5+",
+        "Nxd5",
+        "exd5",
+        "Ba6",
+        "c4",
+        "bxc4",
+        "Bxc4",
+        "Bxc4"
+      ],
+      "scores": {
+        "validity_score": 0.6515,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 66,
+        "legal_moves": 43,
+        "illegal_moves": 1,
+        "final_fen": "2r1r1k1/1bpnqpbp/1n1p2p1/Pp2p3/P2PP3/R1P1QNNP/2BB1PP1/3R2K1 b - - 0 22",
+        "error_message": "Move 44 'Rxa5': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "86",
+        "target_fen": "4rrk1/1bpR1p2/1pq1pQp1/p3P2p/P1PR3P/5N2/2P2PP1/6K1 w - - 0 31",
+        "move_number": 31,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Short",
+            "black": "Timman"
+          },
+          "event": null,
+          "site": "Tilburg",
+          "year": 1991,
+          "important_move_san": "Kh2"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Bd3 d5 7. exd5 Nxd5 8. Nxc6 bxc6 9. Bd2 O-O 10. O-O Re8 11. Qf3 Bxc3 12. bxc3 Rb",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "d4",
+        "exd4",
+        "Nxd4",
+        "Nf6",
+        "Nc3",
+        "Bb4",
+        "Bd3",
+        "d5",
+        "exd5",
+        "Nxd5",
+        "Nxc6",
+        "bxc6",
+        "Bd2",
+        "O-O",
+        "O-O",
+        "Re8",
+        "Qf3",
+        "Bxc3",
+        "bxc3"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 23,
+        "legal_moves": 23,
+        "illegal_moves": 0,
+        "final_fen": "r1bqr1k1/p1p2ppp/2p5/3n4/8/2PB1Q2/P1PB1PPP/R4RK1 b - - 0 12",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "85",
+        "target_fen": "r3qr1k/pp3pbp/2pn4/7Q/3pP3/2NB3P/PPP3P1/R4RK1 w - - 0 19",
+        "move_number": 19,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Fischer",
+            "black": "Benko"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1963,
+          "important_move_san": "Rf6"
+        }
+      },
+      "prediction": "1. e4 e5 2. d4 ex",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "d4"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5781,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5781,
+        "total_moves": 3,
+        "legal_moves": 3,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppp1ppp/8/4p3/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "84",
+        "target_fen": "6k1/4pp1p/3p2p1/2pPP2n/1qN2P1P/1P1Q1KPr/8/6R1 b - - 2 40",
+        "move_number": 40,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Pachman",
+            "black": "Timman"
+          },
+          "event": null,
+          "site": "Geneve",
+          "year": 1978,
+          "important_move_san": "Qe1"
+        }
+      },
+      "prediction": "1. b3 a6 2. e4 b5 3. d4 Bb7 4. f4 c5 5. g3 d6 6. h4 g6 7. Nf",
+      "parsed_moves": [
+        "b3",
+        "a6",
+        "e4",
+        "b5",
+        "d4",
+        "Bb7",
+        "f4",
+        "c5",
+        "g3",
+        "d6",
+        "h4",
+        "g6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 12,
+        "legal_moves": 12,
+        "illegal_moves": 0,
+        "final_fen": "rn1qkbnr/1b2pp1p/p2p2p1/1pp5/3PPP1P/1P4P1/P1P5/RNBQKBNR w KQkq - 0 7",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "83",
+        "target_fen": "r2q3k/bppbnQpp/p7/6B1/3Pp3/2P5/PP3PPP/RN4K1 b - - 0 15",
+        "move_number": 15,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Neikirch",
+            "black": "Radulov"
+          },
+          "event": null,
+          "site": "Sinaya",
+          "year": 1964,
+          "important_move_san": "Bc5"
+        }
+      },
+      "prediction": "1. e4 d5 2. exd5 Qxd5 3. d4 Qd8 4. c3 Bc",
+      "parsed_moves": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "d4",
+        "Qd8",
+        "c3"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.7031,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.7031,
+        "total_moves": 7,
+        "legal_moves": 7,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/ppp1pppp/8/8/3P4/2P5/PP3PPP/RNBQKBNR b KQkq - 0 4",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "82",
+        "target_fen": "r2qk2r/ppp2p2/3p1n1p/5bp1/1bPQ3P/2N3B1/PP2PPP1/2R1KB1R b Kkq - 0 11",
+        "move_number": 11,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Keres",
+            "black": "Richter"
+          },
+          "event": null,
+          "site": "Munich",
+          "year": 1942,
+          "important_move_san": "Kd7"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5781,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5781,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "70",
+        "target_fen": "1r4nk/1p1qb2p/3p1r2/p1pPp3/2P1Pp2/5P1P/PP1QNBRK/5R2 b - - 3 30",
+        "move_number": 30,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Averbakh",
+            "black": "Kotov"
+          },
+          "event": null,
+          "site": "Zurich",
+          "year": 1953,
+          "important_move_san": "Qxh3+"
+        }
+      },
+      "prediction": "1. h3 a6 2. f3 a5 3. e4 e5 4. c4 c5",
+      "parsed_moves": [
+        "h3",
+        "a6",
+        "f3",
+        "a5",
+        "e4",
+        "e5",
+        "c4",
+        "c5"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5625,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5625,
+        "total_moves": 8,
+        "legal_moves": 8,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/1p1p1ppp/8/p1p1p3/2P1P3/5P1P/PP1P2P1/RNBQKBNR w KQkq - 0 5",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "69",
+        "target_fen": "q3rn1k/2QR4/pp2pp2/8/P1P5/1P4N1/6n1/6K1 w - - 6 50",
+        "move_number": 50,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Csom"
+          },
+          "event": null,
+          "site": "Bad Lauterberg",
+          "year": 1977,
+          "important_move_san": "Nf5"
+        }
+      },
+      "prediction": "1. Na3 Na6 2. Nb",
+      "parsed_moves": [
+        "Na3",
+        "Na6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.3906,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.3906,
+        "total_moves": 2,
+        "legal_moves": 2,
+        "illegal_moves": 0,
+        "final_fen": "r1bqkbnr/pppppppp/n7/8/8/N7/PPPPPPPP/R1BQKBNR w KQkq - 2 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "68",
+        "target_fen": "r4r1k/4RBb1/n7/6p1/1q1PP1b1/p4NB1/5PP1/3Q1RK1 w - - 1 23",
+        "move_number": 23,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Gelfand",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Polanica Zdroj",
+          "year": 1998,
+          "important_move_san": "Rd7"
+        }
+      },
+      "prediction": "1. e4 Na6 2. Nf",
+      "parsed_moves": [
+        "e4",
+        "Na6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 2,
+        "legal_moves": 2,
+        "illegal_moves": 0,
+        "final_fen": "r1bqkbnr/pppppppp/n7/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 1 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "67",
+        "target_fen": "r6r/ppN1k1pp/2n1bn2/6B1/2B5/q4p2/PPP2PPP/2KR3R w - - 2 16",
+        "move_number": 16,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "Lutikov"
+          },
+          "event": null,
+          "site": "Tallinn",
+          "year": 1964,
+          "important_move_san": "Rhe1"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.5938,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5938,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "66",
+        "target_fen": "r1b1k2r/p2qppbp/1pN3pn/2p1P3/8/2N4P/PPP2PP1/R1BQR1K1 w kq - 2 13",
+        "move_number": 13,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kholmov",
+            "black": "Keres"
+          },
+          "event": null,
+          "site": "Tbilisi",
+          "year": 1959,
+          "important_move_san": "Nxe7"
+        }
+      },
+      "prediction": "1. e4 c5 2. Nf3 Nc6 3. Bb5 g6 4. O-O Bg7 5. Nc3 Nh6 6. h3 b6 7. Nd4 Nf5 8. Bxc6 dxc6 9. Nxc6 Nh6 10. e5 Qd7 11. d4 Qxd4 12. Rfe1 Qd7",
+      "parsed_moves": [
+        "e4",
+        "c5",
+        "Nf3",
+        "Nc6",
+        "Bb5",
+        "g6",
+        "O-O",
+        "Bg7",
+        "Nc3",
+        "Nh6",
+        "h3",
+        "b6",
+        "Nd4",
+        "Nf5",
+        "Bxc6",
+        "dxc6",
+        "Nxc6",
+        "Nh6",
+        "e5",
+        "Qd7",
+        "d4",
+        "Qxd4",
+        "Rfe1",
+        "Qd7"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 1.0,
+        "simplicity_score": 0.7,
+        "piece_accuracy_score": 1.0,
+        "total_moves": 24,
+        "legal_moves": 24,
+        "illegal_moves": 0,
+        "final_fen": "r1b1k2r/p2qppbp/1pN3pn/2p1P3/8/2N4P/PPP2PP1/R1BQR1K1 w kq - 2 13",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "65",
+        "target_fen": "r3kb1r/pp1n2pp/2p1p3/3p1p2/1q1P1P1B/2N1PQ2/PPP3PP/4RRK1 w kq - 2 14",
+        "move_number": 14,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Richter",
+            "black": "Baratz"
+          },
+          "event": null,
+          "site": "Prague",
+          "year": 1931,
+          "important_move_san": "e4"
+        }
+      },
+      "prediction": "1. Nf3 Bg4 2. d4 d5 3. e3 Bxf3 4. Qxf3 Nbd7 5. Nc3 c6 6. Bg5 e6 7. Bh4 Qa5 8. Bd3 Nf6 9. O-O Ne4 10. Qh5 Nd6 11. Rae1 Nb5 12. Bxb5 Qxb5 13. Qf3 Qb4",
+      "parsed_moves": [
+        "Nf3",
+        "Bg4",
+        "d4",
+        "d5",
+        "e3",
+        "Bxf3",
+        "Qxf3",
+        "Nbd7",
+        "Nc3",
+        "c6",
+        "Bg5",
+        "e6",
+        "Bh4",
+        "Qa5",
+        "Bd3",
+        "Nf6",
+        "O-O",
+        "Ne4",
+        "Qh5",
+        "Nd6",
+        "Rae1",
+        "Nb5",
+        "Bxb5",
+        "Qxb5",
+        "Qf3",
+        "Qb4"
+      ],
+      "scores": {
+        "validity_score": 0.0385,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 26,
+        "legal_moves": 1,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1",
+        "error_message": "Move 2 'Bg4': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "64",
+        "target_fen": "r3r1k1/1pq2pp1/2p2n2/1PNn4/2QN2b1/6P1/3RPP2/2R3KB b - - 0 28",
+        "move_number": 28,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Réti",
+            "black": "Alekhine"
+          },
+          "event": null,
+          "site": "Baden-Baden",
+          "year": 1925,
+          "important_move_san": "Re3"
+        }
+      },
+      "prediction": "1. b3 e5 2. Bb2 Nc6 3. c4 Nf6 4. Nc3 d5 5. cxd5 Nxd5 6. Nf3 Bf5 7. g3 e4 8. Nd4 Nxc3 9. bxc3 Be7 10. Bg2 O-O 11. O-O Re8 12. Qc2 Qd7 13. f3 exf3 14. Bxf3 Rad8",
+      "parsed_moves": [
+        "b3",
+        "e5",
+        "Bb2",
+        "Nc6",
+        "c4",
+        "Nf6",
+        "Nc3",
+        "d5",
+        "cxd5",
+        "Nxd5",
+        "Nf3",
+        "Bf5",
+        "g3",
+        "e4",
+        "Nd4",
+        "Nxc3",
+        "bxc3",
+        "Be7",
+        "Bg2",
+        "O-O",
+        "O-O",
+        "Re8",
+        "Qc2",
+        "Qd7",
+        "f3",
+        "exf3",
+        "Bxf3",
+        "Rad8"
+      ],
+      "scores": {
+        "validity_score": 0.5714,
+        "position_match_score": 0.5312,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5312,
+        "total_moves": 28,
+        "legal_moves": 16,
+        "illegal_moves": 1,
+        "final_fen": "r2qkb1r/ppp2ppp/2n5/5b2/3Np3/1Pn3P1/PB1PPP1P/R2QKB1R w KQkq - 0 9",
+        "error_message": "Move 17 'bxc3': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "63",
+        "target_fen": "r1r1q3/1kbn2p1/p2Bp1p1/1p1n1pP1/2NP1P2/1R2P2P/R5B1/1Q4K1 b - - 7 35",
+        "move_number": 35,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Kasparov",
+            "black": "Petrosyan"
+          },
+          "event": null,
+          "site": "Tilburg",
+          "year": 1981,
+          "important_move_san": "Kc6"
+        }
+      },
+      "prediction": "1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. O-O Bf5 5. d3 e6 6. Nbd2 Nbd7 7. e4 dxe4 8. dxe4 Bg6 9. Qe2 Be7 10. h4 O-O 11. Nh2 Qc7 12. f4 Rad8 13. Ndf3 h6 14. h5 Bh7 15. g4 c5 16. g5 hxg5 17. fxg5 Nh5 18. Ng4 Ng3 19. Qe3 cxd4 20. Nxd4 Nc5",
+      "parsed_moves": [
+        "Nf3",
+        "d5",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "c6",
+        "O-O",
+        "Bf5",
+        "d3",
+        "e6",
+        "Nbd2",
+        "Nbd7",
+        "e4",
+        "dxe4",
+        "dxe4",
+        "Bg6",
+        "Qe2",
+        "Be7",
+        "h4",
+        "O-O",
+        "Nh2",
+        "Qc7",
+        "f4",
+        "Rad8",
+        "Ndf3",
+        "h6",
+        "h5",
+        "Bh7",
+        "g4",
+        "c5",
+        "g5",
+        "hxg5",
+        "fxg5",
+        "Nh5",
+        "Ng4",
+        "Ng3",
+        "Qe3",
+        "cxd4",
+        "Nxd4",
+        "Nc5"
+      ],
+      "scores": {
+        "validity_score": 0.925,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 40,
+        "legal_moves": 37,
+        "illegal_moves": 1,
+        "final_fen": "3r1rk1/ppqnbppb/4p3/2p3P1/4P1N1/4QNn1/PPP3B1/R1B2RK1 b - - 3 19",
+        "error_message": "Move 38 'cxd4': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "20",
+        "target_fen": "r2qkb1r/pb1p1p1p/1pn2np1/2p1p3/2P1P3/2NP1NP1/PP3PBP/R1BQ1RK1 w kq - 0 9",
+        "move_number": 9,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Granda Zuniga",
+            "black": "Seirawan"
+          },
+          "event": null,
+          "site": "Buenos Aires",
+          "year": 1993,
+          "important_move_san": "Nxe5"
+        }
+      },
+      "prediction": "1. Nf3 c6 2. g3 c5 3. Bg2 Nc6 4. O-O Nf6 5. c4 b6 6. d3 Bb7 7. Nc3 g6 8. e4 e5",
+      "parsed_moves": [
+        "Nf3",
+        "c6",
+        "g3",
+        "c5",
+        "Bg2",
+        "Nc6",
+        "O-O",
+        "Nf6",
+        "c4",
+        "b6",
+        "d3",
+        "Bb7",
+        "Nc3",
+        "g6",
+        "e4",
+        "e5"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 1.0,
+        "simplicity_score": 0.8,
+        "piece_accuracy_score": 1.0,
+        "total_moves": 16,
+        "legal_moves": 16,
+        "illegal_moves": 0,
+        "final_fen": "r2qkb1r/pb1p1p1p/1pn2np1/2p1p3/2P1P3/2NP1NP1/PP3PBP/R1BQ1RK1 w kq - 0 9",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "19",
+        "target_fen": "r3kbnr/p1pp1qpp/b1n1P3/6N1/1p6/8/Pp3PPP/RNBQR1K1 b kq - 0 12",
+        "move_number": 12,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "T. Espig",
+            "black": "Möhring"
+          },
+          "event": null,
+          "site": "Leipzig",
+          "year": 1973,
+          "important_move_san": "O-O-O"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.7031,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.7031,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "18",
+        "target_fen": "r2qk2r/1b3ppp/p2p1b2/2nNp3/1R2P3/2P5/1PN2PPP/3QKB1R w Kkq - 3 17",
+        "move_number": 17,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kasparov",
+            "black": "Shirov"
+          },
+          "event": null,
+          "site": "Horgen",
+          "year": 1994,
+          "important_move_san": "Rxb7"
+        }
+      },
+      "prediction": "1. e4 e5 2. Na3 d6 3. a4 Nbd7 4. Nc2 a6 5. c3 b5 6. Ra2 Nf6 7. Ra3 bxa4 8. Rxa4 c5 9. dxc5 Ndxc5 10. Rb4 Be7 11. Nh3 Bb7 12. Nf4 Nd5 13. Nxd5 Ra7 14. Bg5 Bxg5 15. f3 Bf6 16. Qd2 Ra8",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Na3",
+        "d6",
+        "a4",
+        "Nbd7",
+        "Nc2",
+        "a6",
+        "c3",
+        "b5",
+        "Ra2",
+        "Nf6",
+        "Ra3",
+        "bxa4",
+        "Rxa4",
+        "c5",
+        "dxc5",
+        "Ndxc5",
+        "Rb4",
+        "Be7",
+        "Nh3",
+        "Bb7",
+        "Nf4",
+        "Nd5",
+        "Nxd5",
+        "Ra7",
+        "Bg5",
+        "Bxg5",
+        "f3",
+        "Bf6",
+        "Qd2",
+        "Ra8"
+      ],
+      "scores": {
+        "validity_score": 0.125,
+        "position_match_score": 0.6875,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6875,
+        "total_moves": 32,
+        "legal_moves": 4,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/N7/PPPP1PPP/R1BQKBNR w KQkq - 0 3",
+        "error_message": "Move 5 'a4': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "17",
+        "target_fen": "r2q1rk1/pp2bpp1/4p2p/2pPB2P/2P3n1/3Q2N1/PP3PP1/2KR3R w - - 1 17",
+        "move_number": 17,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Karpov",
+            "black": "Hübner"
+          },
+          "event": null,
+          "site": "Tilburg",
+          "year": 1982,
+          "important_move_san": "Bxg7"
+        }
+      },
+      "prediction": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Ne2 d",
+      "parsed_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "e6",
+        "Ne2"
+      ],
+      "scores": {
+        "validity_score": 0.8571,
+        "position_match_score": 0.6094,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6094,
+        "total_moves": 7,
+        "legal_moves": 6,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkb1r/pp1p1ppp/4pn2/2pP4/2P5/8/PP2PPPP/RNBQKBNR w KQkq - 0 4",
+        "error_message": "Move 7 'Ne2': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "16",
+        "target_fen": "7k/1p1P2pp/p7/3P4/1Q5P/5pPK/PP3r2/1q5B b - - 1 37",
+        "move_number": 37,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Kamsky",
+            "black": "J. Polgar"
+          },
+          "event": null,
+          "site": "Buenos Aires",
+          "year": 1994,
+          "important_move_san": "h5"
+        }
+      },
+      "prediction": "1. d4 f5 2. d5 e6 3. dxe6 fxe6 4. d4 d5 5. c4 c6 6. cxd5 cxd5 7. d4 Nf6 8. Nf3 Nc6 9. Nc3 Bb4 10. Bd2 O-O 11. Bd3 Re8 12. O-O Bxc3 13. Bxc3 Rxe2 14. Bxe2 Qxd4 15. Qxd4 Nxd4 16. Bxd4 a6 17. Rac1 b5 18. h4 Bb7 19. g3 g6 20. Kg2 Kg7",
+      "parsed_moves": [
+        "d4",
+        "f5",
+        "d5",
+        "e6",
+        "dxe6",
+        "fxe6",
+        "d4",
+        "d5",
+        "c4",
+        "c6",
+        "cxd5",
+        "cxd5",
+        "d4",
+        "Nf6",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "Bb4",
+        "Bd2",
+        "O-O",
+        "Bd3",
+        "Re8",
+        "O-O",
+        "Bxc3",
+        "Bxc3",
+        "Rxe2",
+        "Bxe2",
+        "Qxd4",
+        "Qxd4",
+        "Nxd4",
+        "Bxd4",
+        "a6",
+        "Rac1",
+        "b5",
+        "h4",
+        "Bb7",
+        "g3",
+        "g6",
+        "Kg2",
+        "Kg7"
+      ],
+      "scores": {
+        "validity_score": 0.125,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 40,
+        "legal_moves": 5,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/pppp2pp/4P3/5p2/8/8/PPP1PPPP/RNBQKBNR b KQkq - 0 3",
+        "error_message": "Move 6 'fxe6': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "15",
+        "target_fen": "rnb1kr2/pp1p1pQp/6q1/4PpB1/1P6/8/1PP2PPP/2KR3R w q - 2 15",
+        "move_number": 15,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tisdall",
+            "black": "Lee"
+          },
+          "event": null,
+          "site": "London",
+          "year": 1981,
+          "important_move_san": "e6"
+        }
+      },
+      "prediction": "1. a3 Nf6 2. d4 c5 3. Bg5 Nd5 4. e4",
+      "parsed_moves": [
+        "a3",
+        "Nf6",
+        "d4",
+        "c5",
+        "Bg5",
+        "Nd5",
+        "e4"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.6719,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6719,
+        "total_moves": 7,
+        "legal_moves": 7,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkb1r/pp1ppppp/8/2pn2B1/3PP3/P7/1PP2PPP/RN1QKBNR b KQkq - 0 4",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "14",
+        "target_fen": "5r2/7k/1pPP3P/8/4p3/3p4/P4R1P/7K b - - 0 48",
+        "move_number": 48,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Gligoric",
+            "black": "Stein"
+          },
+          "event": null,
+          "site": "Lvov",
+          "year": 1962,
+          "important_move_san": "e3"
+        }
+      },
+      "prediction": "The position is illegal and cannot be reached from the starting position. A white pawn on d6 and a black pawn on d3 cannot coexist on",
+      "parsed_moves": [
+        "d6",
+        "d3"
+      ],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 2,
+        "legal_moves": 0,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": "Move 1 'd6': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "13",
+        "target_fen": "1nbk1b1r/r3pQpp/pq2P3/1p1P2B1/2p5/2P5/5PPP/R3KB1R b KQ - 0 15",
+        "move_number": 15,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Sosonko",
+            "black": "Rivas"
+          },
+          "event": null,
+          "site": "Amsterdam",
+          "year": 1978,
+          "important_move_san": "Rd7"
+        }
+      },
+      "prediction": "1. c3 c5 2. d4 Qa5 3. e4 Qb4 4. Bg5 Qxb2 5. Nc3 Qxa2 6. Nf3 b5 7. Ne5 a6 8. Nxd7 Bxd7 9. Na4 Qxa4 10. Qf3 Nf6 11. d5 Ra7 12. e5 Kd8 13. e6 Qa5 14. Qxf6 Qb6 15. Qxf7",
+      "parsed_moves": [
+        "c3",
+        "c5",
+        "d4",
+        "Qa5",
+        "e4",
+        "Qb4",
+        "Bg5",
+        "Qxb2",
+        "Nc3",
+        "Qxa2",
+        "Nf3",
+        "b5",
+        "Ne5",
+        "a6",
+        "Nxd7",
+        "Bxd7",
+        "Na4",
+        "Qxa4",
+        "Qf3",
+        "Nf6",
+        "d5",
+        "Ra7",
+        "e5",
+        "Kd8",
+        "e6",
+        "Qa5",
+        "Qxf6",
+        "Qb6",
+        "Qxf7"
+      ],
+      "scores": {
+        "validity_score": 0.2759,
+        "position_match_score": 0.6562,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6562,
+        "total_moves": 29,
+        "legal_moves": 8,
+        "illegal_moves": 1,
+        "final_fen": "rnb1kbnr/pp1ppppp/8/2p3B1/3PP3/2P5/Pq3PPP/RN1QKBNR w KQkq - 0 5",
+        "error_message": "Move 9 'Nc3': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "12",
+        "target_fen": "k4b1r/p3pppp/B1p2n2/3rB1N1/7q/8/PPP2P2/R2Q1RK1 w - - 1 18",
+        "move_number": 18,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Rossolimo",
+            "black": "Livingstone"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1961,
+          "important_move_san": "c4"
+        }
+      },
+      "prediction": "1. e4 c6 2. Bc4 b5 3. Bxb5 d5 4. exd5 Qxd5 5. Ba6 Nf6 6. Nf3",
+      "parsed_moves": [
+        "e4",
+        "c6",
+        "Bc4",
+        "b5",
+        "Bxb5",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Ba6",
+        "Nf6",
+        "Nf3"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.7188,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.7188,
+        "total_moves": 11,
+        "legal_moves": 11,
+        "illegal_moves": 0,
+        "final_fen": "rnb1kb1r/p3pppp/B1p2n2/3q4/8/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 6",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "11",
+        "target_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "move_number": 1,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Simagin",
+            "black": "Bronstein"
+          },
+          "event": null,
+          "site": "Moscow",
+          "year": 1947,
+          "important_move_san": "Bg5"
+        }
+      },
+      "prediction": "",
+      "parsed_moves": [],
+      "scores": {
+        "validity_score": 0.0,
+        "position_match_score": 1.0,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 1.0,
+        "total_moves": 0,
+        "legal_moves": 0,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "80",
+        "target_fen": "r4rk1/pp5p/4b3/q2pp3/3PN3/P5Qp/1P3PP1/2R3K1 b - - 1 23",
+        "move_number": 23,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Taimanov",
+            "black": "Larsen"
+          },
+          "event": null,
+          "site": "Vinkovci",
+          "year": 1970,
+          "important_move_san": "Bg4"
+        }
+      },
+      "prediction": "1. e4 c6 2. d4 d",
+      "parsed_moves": [
+        "e4",
+        "c6",
+        "d4"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5156,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5156,
+        "total_moves": 3,
+        "legal_moves": 3,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "79",
+        "target_fen": "r3r1k1/pp3pbp/1qp3p1/2B5/2BP2b1/Q1n2N2/P4PPP/3R1K1R b - - 3 17",
+        "move_number": 17,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "D.Byrne",
+            "black": "Fischer"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1956,
+          "important_move_san": "Be6"
+        }
+      },
+      "prediction": "1. e4 g6 2. Nf3 Bg",
+      "parsed_moves": [
+        "e4",
+        "g6",
+        "Nf3"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5469,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5469,
+        "total_moves": 3,
+        "legal_moves": 3,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/pppppp1p/6p1/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "78",
+        "target_fen": "r6k/pQ3pb1/2NBr2p/5N2/2PP1pn1/4p3/P3P1Bq/R2R1K2 b - - 4 28",
+        "move_number": 28,
+        "side_to_move": "black",
+        "metadata": {
+          "players": {
+            "white": "Ivanchuk",
+            "black": "Yusupov"
+          },
+          "event": null,
+          "site": "Brussels",
+          "year": 1991,
+          "important_move_san": "Rg6"
+        }
+      },
+      "prediction": "1. c4 Nf6 2. Qb3 e6 3. Qxb7 Rb8 4. d4 h5 5. Nc3 h4 6. Nf3 h3 7. Be2 d5 8. O-O-O Be7 9. f4 g5 10. f5 gxf4 11. Bxf4 hxg2 12. Bxg2 Qd7 13. Rhg1 Bc5 14. Na4 Ba7 15. b4 b6 16. b5 Bb7 17. Nb2 O-O-O 18. Na3 Kb8 19. Nc2 Ka8 20. Nb4 Ne5 21. Nbd3 Nxd3 22. exd3 Nc6 23. Rde1 Rh5 24. Re3 Bc5 25. Rd3 Ba5 26. Kf1 Rb4 27. Nd2",
+      "parsed_moves": [
+        "c4",
+        "Nf6",
+        "Qb3",
+        "e6",
+        "Qxb7",
+        "Rb8",
+        "d4",
+        "h5",
+        "Nc3",
+        "h4",
+        "Nf3",
+        "h3",
+        "Be2",
+        "d5",
+        "O-O-O",
+        "Be7",
+        "f4",
+        "g5",
+        "f5",
+        "gxf4",
+        "Bxf4",
+        "hxg2",
+        "Bxg2",
+        "Qd7",
+        "Rhg1",
+        "Bc5",
+        "Na4",
+        "Ba7",
+        "b4",
+        "b6",
+        "b5",
+        "Bb7",
+        "Nb2",
+        "O-O-O",
+        "Na3",
+        "Kb8",
+        "Nc2",
+        "Ka8",
+        "Nb4",
+        "Ne5",
+        "Nbd3",
+        "Nxd3",
+        "exd3",
+        "Nc6",
+        "Rde1",
+        "Rh5",
+        "Re3",
+        "Bc5",
+        "Rd3",
+        "Ba5",
+        "Kf1",
+        "Rb4",
+        "Nd2"
+      ],
+      "scores": {
+        "validity_score": 0.0943,
+        "position_match_score": 0.5,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5,
+        "total_moves": 53,
+        "legal_moves": 5,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkb1r/pQpp1ppp/4pn2/8/2P5/8/PP1PPPPP/RNB1KBNR b KQkq - 0 3",
+        "error_message": "Move 6 'Rb8': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "77",
+        "target_fen": "5q2/3P1P2/4P3/5K2/4N3/P2k4/1p1N4/8 w - - 1 66",
+        "move_number": 66,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Janowsky",
+            "black": "Ed. Lasker"
+          },
+          "event": null,
+          "site": "New York",
+          "year": 1924,
+          "important_move_san": "a4"
+        }
+      },
+      "prediction": "1. e4 c5 2. Bc4 c4 3. a3 f5 4. f4 e5 5. d4 d5 6. exf5 c3",
+      "parsed_moves": [
+        "e4",
+        "c5",
+        "Bc4",
+        "c4",
+        "a3",
+        "f5",
+        "f4",
+        "e5",
+        "d4",
+        "d5",
+        "exf5",
+        "c3"
+      ],
+      "scores": {
+        "validity_score": 0.25,
+        "position_match_score": 0.4375,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4375,
+        "total_moves": 12,
+        "legal_moves": 3,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/pp1ppppp/8/2p5/2B1P3/8/PPPP1PPP/RNBQK1NR b KQkq - 1 2",
+        "error_message": "Move 4 'c4': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "74",
+        "target_fen": "r1bq1rk1/pppnbpp1/4pn1p/3p2B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 8",
+        "move_number": 8,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kasparov",
+            "black": "Portisch"
+          },
+          "event": null,
+          "site": "Brussels",
+          "year": 1986,
+          "important_move_san": "cxd5"
+        }
+      },
+      "prediction": "1. d4 Nf6 2. Nf3 e6 3. c4 d5 4. Nc3 Be7 5. Bg5 Nbd7 6. e3 O-O 7. Qc2 h6",
+      "parsed_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "c4",
+        "d5",
+        "Nc3",
+        "Be7",
+        "Bg5",
+        "Nbd7",
+        "e3",
+        "O-O",
+        "Qc2",
+        "h6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 1.0,
+        "simplicity_score": 0.825,
+        "piece_accuracy_score": 1.0,
+        "total_moves": 14,
+        "legal_moves": 14,
+        "illegal_moves": 0,
+        "final_fen": "r1bq1rk1/pppnbpp1/4pn1p/3p2B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 8",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "72",
+        "target_fen": "7b/2rNqp1k/p6p/1p6/4nN1P/P2QP3/1P4R1/1K6 w - - 3 40",
+        "move_number": 40,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Timman",
+            "black": "Hübner"
+          },
+          "event": null,
+          "site": "Wijk aan Zee",
+          "year": 1982,
+          "important_move_san": "Ne6"
+        }
+      },
+      "prediction": "1. a3 a6 2. h4 h6 3. e",
+      "parsed_moves": [
+        "a3",
+        "a6",
+        "h4",
+        "h6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5,
+        "total_moves": 4,
+        "legal_moves": 4,
+        "illegal_moves": 0,
+        "final_fen": "rnbqkbnr/1pppppp1/p6p/8/7P/P7/1PPPPPP1/RNBQKBNR w KQkq - 0 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "71",
+        "target_fen": "2R2nk1/p4qp1/5pNp/2r1pQ1P/4P3/8/3p1PPK/8 w - - 0 46",
+        "move_number": 46,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Kengis",
+            "black": "Gufeld"
+          },
+          "event": "USSR",
+          "site": null,
+          "year": 1983,
+          "important_move_san": "Qe6"
+        }
+      },
+      "prediction": "1. h4 d5 2. h5 d4 3. e4 d3 4. Rh3 d2 5. Rh6 Nf6 6. Nf3 Nc6 7. Bc4 e5 8. Ng5 Be7 9. Qf3 h6 10. Ne6 Qe7 11. Nf4 g5 12. Nd5 Qd6 13. Nxc7+ Kd8 14. Nxa8 b5 15. Bb3 Bb7 16. O-O Rae8 17. Re1 f5 18. Rxe5 fxe4 19. Rxd6 Bxd6 20. Qxe4 Re7 21. Nc3 a5 22. Ne2 Bc5 23. d3 g4 24. Bg5 hxg5 25. Qxg4 Kc8 26. Rd1 Kb8 27. Qf5 Ka7 28. Qd5 Rb7 29. c3 a4 30. Bc2 b4 31. cxb4 Bxb4 32. a3 Bxa3 33. bxa3 Rxa3 34. Ng3 Rb2 35. Nf5 Rxc2 36. Qxc2 Ra2 37. Qd1 Qg5 38. Qe2 Rb8 39. Rb1 Rxb1+ 40. Qxb1 Qd5 41. Qe4 Qxe4 42. dxe4 Kxa8 43. Kf1 Kb8 44. Ke2 Kc8 45. Kd3",
+      "parsed_moves": [
+        "h4",
+        "d5",
+        "h5",
+        "d4",
+        "e4",
+        "d3",
+        "Rh3",
+        "d2",
+        "Rh6",
+        "Nf6",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "e5",
+        "Ng5",
+        "Be7",
+        "Qf3",
+        "h6",
+        "Ne6",
+        "Qe7",
+        "Nf4",
+        "g5",
+        "Nd5",
+        "Qd6",
+        "Nxc7+",
+        "Kd8",
+        "Nxa8",
+        "b5",
+        "Bb3",
+        "Bb7",
+        "O-O",
+        "Rae8",
+        "Re1",
+        "f5",
+        "Rxe5",
+        "fxe4",
+        "Rxd6",
+        "Bxd6",
+        "Qxe4",
+        "Re7",
+        "Nc3",
+        "a5",
+        "Ne2",
+        "Bc5",
+        "d3",
+        "g4",
+        "Bg5",
+        "hxg5",
+        "Qxg4",
+        "Kc8",
+        "Rd1",
+        "Kb8",
+        "Qf5",
+        "Ka7",
+        "Qd5",
+        "Rb7",
+        "c3",
+        "a4",
+        "Bc2",
+        "b4",
+        "cxb4",
+        "Bxb4",
+        "a3",
+        "Bxa3",
+        "bxa3",
+        "Rxa3",
+        "Ng3",
+        "Rb2",
+        "Nf5",
+        "Rxc2",
+        "Qxc2",
+        "Ra2",
+        "Qd1",
+        "Qg5",
+        "Qe2",
+        "Rb8",
+        "Rb1",
+        "Rxb1+",
+        "Qxb1",
+        "Qd5",
+        "Qe4",
+        "Qxe4",
+        "dxe4",
+        "Kxa8",
+        "Kf1",
+        "Kb8",
+        "Ke2",
+        "Kc8",
+        "Kd3"
+      ],
+      "scores": {
+        "validity_score": 0.0787,
+        "position_match_score": 0.4844,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4844,
+        "total_moves": 89,
+        "legal_moves": 7,
+        "illegal_moves": 1,
+        "final_fen": "rnbqkbnr/ppp1pppp/8/7P/4P3/3p3R/PPPP1PP1/RNBQKBN1 b Qkq - 1 4",
+        "error_message": "Move 8 'd2': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "110",
+        "target_fen": "2r1k3/1p1bppb1/p2p1np1/q3n1P1/3NP3/2N1BP2/PPPQB3/1K1R3r w - - 0 16",
+        "move_number": 16,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Tal",
+            "black": "NN"
+          },
+          "event": "simul",
+          "site": "Stuttgart",
+          "year": 1958,
+          "important_move_san": "gxf6"
+        }
+      },
+      "prediction": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 h5 7. Bxh5 g6 8. Be2 Bg7 9. Rd1 Bd7 10. g4 Nbc6 11. Kd2 Rc8 12. Kc1 Rh4 13. Kb1 Rxh2 14. Qd2 Rxh1 15. g5 Ne5",
+      "parsed_moves": [
+        "e4",
+        "c5",
+        "Nf3",
+        "d6",
+        "d4",
+        "cxd4",
+        "Nxd4",
+        "Nf6",
+        "Nc3",
+        "a6",
+        "Be2",
+        "h5",
+        "Bxh5",
+        "g6",
+        "Be2",
+        "Bg7",
+        "Rd1",
+        "Bd7",
+        "g4",
+        "Nbc6",
+        "Kd2",
+        "Rc8",
+        "Kc1",
+        "Rh4",
+        "Kb1",
+        "Rxh2",
+        "Qd2",
+        "Rxh1",
+        "g5",
+        "Ne5"
+      ],
+      "scores": {
+        "validity_score": 0.5333,
+        "position_match_score": 0.6719,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.6719,
+        "total_moves": 30,
+        "legal_moves": 16,
+        "illegal_moves": 1,
+        "final_fen": "rnbqk2r/1p2ppb1/p2p1np1/8/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 2 9",
+        "error_message": "Move 17 'Rd1': IllegalMoveError"
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "109",
+        "target_fen": "r1r3k1/p3bppp/2bp3Q/q2pP1P1/1p1BP3/8/PPP1B2P/2KR2R1 w - - 1 19",
+        "move_number": 19,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Ostapenko",
+            "black": "Kurkin"
+          },
+          "event": "USSR",
+          "site": null,
+          "year": 1970,
+          "important_move_san": "e6"
+        }
+      },
+      "prediction": "1. e4 c5 2. Nc3 Nc6 3. Nf",
+      "parsed_moves": [
+        "e4",
+        "c5",
+        "Nc3",
+        "Nc6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.5156,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.5156,
+        "total_moves": 4,
+        "legal_moves": 4,
+        "illegal_moves": 0,
+        "final_fen": "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "sample_id": "107",
+        "target_fen": "r4b1r/p1P3pp/1pN1pqb1/1Bkp1p2/P3n2Q/7P/2P3KB/7R w - - 4 26",
+        "move_number": 26,
+        "side_to_move": "white",
+        "metadata": {
+          "players": {
+            "white": "Braga",
+            "black": "Timman"
+          },
+          "event": null,
+          "site": "Mar del Plata",
+          "year": 1982,
+          "important_move_san": "Nb8"
+        }
+      },
+      "prediction": "1. e4 e5 2. Nf3 Nc6 3. Bb",
+      "parsed_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6"
+      ],
+      "scores": {
+        "validity_score": 1.0,
+        "position_match_score": 0.4531,
+        "simplicity_score": 0.0,
+        "piece_accuracy_score": 0.4531,
+        "total_moves": 4,
+        "legal_moves": 4,
+        "illegal_moves": 0,
+        "final_fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+        "error_message": ""
+      },
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    }
+  ]
+}
