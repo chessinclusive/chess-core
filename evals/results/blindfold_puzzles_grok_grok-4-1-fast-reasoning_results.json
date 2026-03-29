@@ -3,13 +3,13 @@
     "dataset": "blindfold_puzzles",
     "predictor_model": "grok:grok-4-1-fast-reasoning",
     "judge_model": "azure:gpt-5.3-chat",
-    "total_samples": 19,
-    "absolute_correct": 9,
-    "absolute_incorrect": 10,
+    "total_samples": 22,
+    "absolute_correct": 11,
+    "absolute_incorrect": 11,
     "absolute_hallucination": 0,
-    "absolute_accuracy": 0.47368421052631576,
-    "probabilistic_mean": 0.4789473684210526,
-    "probabilistic_median": 0.3
+    "absolute_accuracy": 0.5,
+    "probabilistic_mean": 0.49090909090909096,
+    "probabilistic_median": 0.7
   },
   "results": [
     {
@@ -314,6 +314,54 @@
       "absolute_score": 0,
       "probabilistic_score": 0.0,
       "judge_reasoning": "The expected key move is 1. Bxg7+, initiating a forced mating attack. The model instead plays 1. Qxe4, which is legal but unrelated to the mating idea and simply captures a knight. The sequence Qxe4 Qxd4 Qxd4 shows no connection to the intended tactic and does not reproduce the puzzle's winning concept.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "20",
+        "input_position": "1r1q2k1/pp4np/2b2n2/P2p1N2/5P2/Q1BP2P1/1P4BP/6K1 w - - 1 0",
+        "expected_answer": "Nh6+ Kh8 Nf7+ Kg8 Nxd8",
+        "metadata": {
+          "players": "Isam Ortiz vs Miora Andriamasoandro, Batumi, 2018"
+        }
+      },
+      "prediction": "Nh6+ Kh8 Nf7+",
+      "absolute_score": 1,
+      "probabilistic_score": 0.9,
+      "judge_reasoning": "The model's first move Nh6+ matches the expected solution exactly. The continuation Nh6+ Kh8 Nf7+ also matches the beginning of the correct tactical sequence, though it stops before completing the full line (Kg8 Nxd8). The key tactical idea is correctly identified.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "21",
+        "input_position": "2b3k1/p1q3pp/8/2p5/3bQr2/PR6/4P1BP/3R3K w - - 1 0",
+        "expected_answer": "Qe8+ Rf8 Bd5+",
+        "metadata": {
+          "players": "Andreea-Marioara Cosman vs Tuvshintogs Batchimeg, Batumi, 2018"
+        }
+      },
+      "prediction": "Qe8+ Rf8 Qxf8+ Kxf8 Rf1+",
+      "absolute_score": 1,
+      "probabilistic_score": 0.7,
+      "judge_reasoning": "The model's first move Qe8+ matches the expected key move. After ...Rf8, the ground truth continues with Bd5+, while the model plays Qxf8+ followed by Rf1+. This is a different continuation but consists of legal moves and still reflects a tactical attacking idea after the correct initial move. Since the critical first move is correct but the continuation diverges from the intended tactic, partial credit is appropriate.",
+      "predictor_model": "grok:grok-4-1-fast-reasoning"
+    },
+    {
+      "sample": {
+        "dataset": "blindfold_puzzles",
+        "sample_id": "22",
+        "input_position": "2rr1k2/1p2qpp1/p3b2p/2pp4/4n2Q/2P1P1P1/PP1R1PPN/1B1R2K1 w - - 1 0",
+        "expected_answer": "Bxe4 dxe4 Rxd8+",
+        "metadata": {
+          "players": "Katrina Blackman vs Binta Sy Mame, Batumi, 2018"
+        }
+      },
+      "prediction": "Qxe7+ Kxe7 Rxd5",
+      "absolute_score": 0,
+      "probabilistic_score": 0.1,
+      "judge_reasoning": "The expected first move is Bxe4, initiating the tactic that leads to Rxd8+. The model instead plays Qxe7+, which is legal but blunders the queen after Kxe7 and does not pursue the puzzle’s tactical idea. The line does not achieve the same goal and is significantly inferior.",
       "predictor_model": "grok:grok-4-1-fast-reasoning"
     }
   ]
